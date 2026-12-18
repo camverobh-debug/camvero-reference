@@ -74,5 +74,59 @@
    "media/pool-22.jpg",
    "media/pool-23.jpg"
   ]
+ },
+ "ba": {
+  "list": [
+   [
+    "media/ba/0-a.jpg",
+    "media/ba/0-b.jpg"
+   ],
+   [
+    "media/ba/1-a.jpg",
+    "media/ba/1-b.jpg"
+   ],
+   [
+    "media/ba/2-a.jpg",
+    "media/ba/2-b.jpg"
+   ],
+   [
+    "media/ba/3-a.jpg",
+    "media/ba/3-b.jpg"
+   ],
+   [
+    "media/ba/4-a.jpg",
+    "media/ba/4-b.jpg"
+   ],
+   [
+    "media/ba/5-a.jpg",
+    "media/ba/5-b.jpg"
+   ]
+  ],
+  "notes": [
+   [
+    "ورشة بناء السفن: موازنة البياض، رفع الظلال، وتدفئة الخشب.",
+    "Boat workshop: white balance, lifted shadows, warmer wood."
+   ],
+   [
+    "النجّارة: تعريض أوضح للوجه وتباين أنعم.",
+    "Carpentry: clearer exposure on the face, softer contrast."
+   ],
+   [
+    "بورتريه في الورشة: بشرة أنظف وإضاءة أدفأ.",
+    "Workshop portrait: cleaner skin and warmer light."
+   ],
+   [
+    "النشر بالمنشار: ألوان أعمق وتفاصيل أوضح في الخشب.",
+    "Sawing: deeper color and clearer wood detail."
+   ],
+   [
+    "بورتريه قريب: قص، تعريض، وتصحيح لون البشرة.",
+    "Close portrait: crop, exposure and skin correction."
+   ],
+   [
+    "صورة جماعية: ألوان الخلفية أغنى والوجوه متوازنة.",
+    "Group photo: richer background color, balanced faces."
+   ]
+  ]
  }
 }

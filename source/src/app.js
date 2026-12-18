@@ -34,7 +34,7 @@ tplP:['هياكل جاهزة للنسخ أو التنزيل','Ready structures t
 glP:['المصطلحات بالعربية والإنجليزية مع تعريف مختصر','Terms in Arabic and English with short definitions'],
 cmpP:['أين تجد كل شيء في البرنامجين، ومتى تختار كل واحد','Where everything lives in each app, and when to pick each'],
 keysP:['خريطة تفاعلية لاختصارات البرنامج','Interactive map of the app shortcuts'],
-chg:['تغيير الصورة','Change image'],
+chg:['تغيير الصورة','Change image'],practiceH:['تطبيق حي','Live practice'],labT:['مختبر التلوين','Color lab'],exT:['أمثلة قبل وبعد','Before & after'],toolsT:['أدوات عملية','Practical tools'],drillT:['مدرّب الاختصارات','Shortcut trainer'],
 rc:['التحكم عن بعد','Remote control'],rcP:['تحكم كامل بالكمبيوتر من الجوال أو الآيباد أو من كمبيوتر آخر، عبر الإنترنت: بث الشاشة، الماوس، لوحة المفاتيح، ولوحات أزرار بريمير ودافنشي.','Full control of your computer from a phone, iPad or another computer, over the internet: live screen, mouse, keyboard, and Premiere and Resolve button panels.'],
 rcOpen:['افتح واجهة التحكم','Open remote control'],rcUrl:['رابط واجهة التحكم','Remote control link'],rcUrlP:['الصق رابط واجهة التحكم هنا مرة واحدة، ويُحفظ على هذا الجهاز.','Paste the remote control link here once; it is saved on this device.'],
 rcSave:['حفظ الرابط','Save link'],rcNoUrl:['أضف رابط واجهة التحكم أولاً','Add the remote control link first'],rcSteps:['طريقة التشغيل','How to start'],
@@ -111,6 +111,11 @@ ${tp.map(t=>`<a class="nav" href="#/t/${t.id}" data-r="/t/${t.id}">${ic(TIC[t.id
 <a class="nav" href="#/checks" data-r="/checks">${ic('check')}${u('checks')}</a>
 <a class="nav" href="#/tpl" data-r="/tpl">${ic('file')}${u('tpl')}</a>
 <a class="nav" href="#/quiz" data-r="/quiz">${ic('quiz')}${u('quiz')}</a>
+<h6>${u('practiceH')}</h6>
+<a class="nav" href="#/lab" data-r="/lab">${ic('palette')}${u('labT')}</a>
+<a class="nav" href="#/examples" data-r="/examples">${ic('layers')}${u('exT')}</a>
+<a class="nav" href="#/tools" data-r="/tools">${ic('bolt')}${u('toolsT')}</a>
+<a class="nav" href="#/drill" data-r="/drill">${ic('kb')}${u('drillT')}</a>
 <h6>${u('both')}</h6>
 <a class="nav" href="#/compare" data-r="/compare">${ic('cmp')}${u('compare')}</a>
 <a class="nav" href="#/glossary" data-r="/glossary">${ic('book')}${u('glossary')}</a>
@@ -156,6 +161,7 @@ return `<div class="crumb"><a href="#/">${u('home')}</a>${ic(en()?'chev':'chevl'
 <div class="filters" style="margin-top:-4px"><span class="chip l${e.level}">${u('l'+e.level)}</span><span class="chip">${esc(e.ver||PROGN[e.prog])}</span><span class="chip">${esc(topicName(e.prog,e.topic))}</span></div>
 <section class="blk" id="ov"><h2>${ic('info')}${u('overview')}</h2>${(t.p||[]).map(p=>`<p>${esc(p)}</p>`).join('')}</section>
 <section class="blk" id="st"><h2>${ic('list')}${u('steps')}</h2><ol class="steps">${(t.s||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol></section>
+${(window.CV?.hooks.entry||[]).map(f=>f(e)).join('')}
 ${keys?`<section class="blk" id="ky"><h2>${ic('kb')}${u('keysT')}</h2><table class="kt">${keys}</table></section>`:''}
 ${t.x?`<section class="blk task" id="pr"><h2>${ic('bolt')}${u('practice')}</h2><p>${esc(t.x)}</p></section>`:''}
 ${t.w&&t.w.length?`<section class="blk" id="mi"><h2>${ic('alert')}${u('mistakes')}</h2><ul class="warn">${t.w.map(w=>`<li>${esc(w)}</li>`).join('')}</ul></section>`:''}
@@ -207,7 +213,7 @@ P.updates=()=>ph(u('updates'),'')+C.changelog.map(c=>`<div class="blk"><h2>${ic(
 /* router */
 function route(){const h=(location.hash.slice(1)||'/').split('/').filter(Boolean);const [a,b]=h;let html;
 if(!a)html=P.home();else if(a=='t')html=P.t(b);else if(a=='e')html=P.e(b);else if(P[a])html=P[a]();else html=P.home();
-$('#main').innerHTML=html;markNav();document.body.classList.remove('nav-open');if(!route.keep)window.scrollTo(0,0);route.keep=false}
+$('#main').innerHTML=html;markNav();try{(window.CV?.hooks.after||[]).forEach(f=>f(h))}catch(e){console.error(e)}document.body.classList.remove('nav-open');if(!route.keep)window.scrollTo(0,0);route.keep=false}
 const rerender=()=>{route.keep=true;const y=scrollY;route();scrollTo(0,y)};
 /* search */
 const norm=s=>String(s||'').toLowerCase().replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي');
@@ -262,5 +268,6 @@ if(ev.key=='Enter'){ev.preventDefault();pick(si)}});
 document.addEventListener('mouseover',ev=>{const v=ev.target.closest('.card')?.querySelector('video');if(v)v.play().catch(()=>{})});
 document.addEventListener('mouseout',ev=>{const v=ev.target.closest('.card')?.querySelector('video');if(v&&!ev.relatedTarget?.closest?.('.card'))v.pause()});
 window.addEventListener('hashchange',route);
+window.CV={P,U,u,ic,esc,st,toast:m=>toast(m),media,C,E,EID,tx,topicName,rerender:()=>rerender(),route:()=>route(),L,en,prog:()=>prog,setProg:p=>{prog=p;st.set('prog',p);shell()},idbPut,OVR,shrink,hooks:{entry:[],after:[]}};
 (async()=>{await idb();await idbAll();shell();route()})();
 })();
