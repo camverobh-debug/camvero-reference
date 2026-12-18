@@ -1,0 +1,50 @@
+{
+ "id": "dv-key",
+ "prog": "dv",
+ "topic": "mask",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "الكروما: 3D Keyer و Delta Keyer",
+  "g": "إزالة الشاشة الخضراء بحواف نظيفة.",
+  "p": [
+   "في Color: Qualifier 3D ارسم خطاً على الأخضر، ثم Alpha Output واعكس. في Fusion: Delta Keyer هو الأقوى: Background Color بالقطارة، ثم Matte: Threshold Low و High، و Clean Foreground/Background، و Spill.",
+   "اعرض الماسك أبيض وأسود (Matte view) وتأكد من النقاء."
+  ],
+  "s": [
+   "Fusion: MediaIn > Delta Keyer > Merge فوق خلفية.",
+   "القطارة على الأخضر.",
+   "Matte: Threshold Low 0.1 و High 0.8.",
+   "Erode/Dilate -0.001 لتنظيف الحافة.",
+   "طابق الإضاءة في Color."
+  ],
+  "x": "ضع نفسك في مشهد جديد.",
+  "w": [
+   "إضاءة غير متساوية",
+   "حواف خضراء لم تُعالج"
+  ]
+ },
+ "en": {
+  "t": "Keying: 3D Keyer and Delta Keyer",
+  "g": "Green screen removal with clean edges.",
+  "p": [
+   "In Color: the 3D Qualifier, draw a stroke on the green, then Alpha Output and invert. In Fusion: Delta Keyer is the strongest: Background Color with the eyedropper, then Matte: Threshold Low and High, Clean Foreground/Background, and Spill.",
+   "View the matte in black and white and make sure it is pure."
+  ],
+  "s": [
+   "Fusion: MediaIn > Delta Keyer > Merge over a background.",
+   "Eyedropper on the green.",
+   "Matte: Threshold Low 0.1 and High 0.8.",
+   "Erode/Dilate -0.001 to clean the edge.",
+   "Match lighting in Color."
+  ],
+  "x": "Place yourself in a new scene.",
+  "w": [
+   "Uneven lighting",
+   "Untreated green edges"
+  ]
+ },
+ "keys": [],
+ "diagram": null,
+ "media": []
+}

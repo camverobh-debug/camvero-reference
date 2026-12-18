@@ -1,0 +1,56 @@
+{
+ "id": "looks",
+ "prog": "pr",
+ "topic": "color",
+ "level": 3,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "صناعة اللوك: Teal & Orange، فيلم، Bleach Bypass، ليل، أبيض وأسود",
+  "g": "تبني لوكات سينمائية من الصفر وتعرف منطق كل واحد.",
+  "p": [
+   "اللوك = منحنى تباين + توزيع ألوان بين الظلال والإضاءات + معالجة التشبع + ملمس. الـ Teal & Orange يعمل لأن البرتقالي (البشرة) والسماوي متقابلان على دائرة الألوان، فيزيد الفصل بين الشخص والخلفية.",
+   "لوك الفيلم: رفع الأسود قليلاً (Faded Film 10 إلى 20)، تنعيم الإضاءات العالية (Highlights سالب، Roll-off في المنحنى)، ظلال مائلة للسماوي أو الأخضر، إضاءات دافئة، تشبع أقل في الأطراف، وحبيبات.",
+   "Bleach Bypass: تشبع منخفض (50)، تباين عالٍ، وظلال قاسية. Day for Night: تعريض -1.5 إلى -2، حرارة زرقاء، تشبع 40، وإضاءات منخفضة جداً. أبيض وأسود: Saturation 0، ثم تحكم بسطوع كل لون قبل إزالة التشبع عبر Hue vs Luma.",
+   "كل هذه اللوكات موجودة كإعدادات جاهزة في محاكي التلوين لتراها وتعدلها، ويمكنك تصديرها كـ .cube لاستخدامها في بريمير."
+  ],
+  "s": [
+   "جرّب كل Preset في المحاكي وشاهد ماذا يحدث في السكوبات.",
+   "في Lumetri: S-Curve خفيف، ثم Shadow Tint سماوي و Highlight Tint برتقالي.",
+   "Hue vs Sat: قلل تشبع الأخضر لنظافة اللوك.",
+   "صدّر اللوك كـ .cube من المحاكي، واستورده في Creative > Look.",
+   "استخدم Styles في Color Mode كنقطة بداية."
+  ],
+  "x": "اصنع 3 لوكات مختلفة لنفس المشهد (دافئ، بارد، فيلم) واطلب من صديق اختيار الأنسب للقصة.",
+  "w": [
+   "لوك قوي على تصحيح خاطئ",
+   "Teal & Orange مبالغ يجعل البشرة صناعية",
+   "LUT إبداعي بشدة 100% دائماً"
+  ]
+ },
+ "en": {
+  "t": "Building looks: teal and orange, film, bleach bypass, night, black and white",
+  "g": "Build cinematic looks from scratch and understand the logic of each.",
+  "p": [
+   "A look = a contrast curve + color split between shadows and highlights + saturation treatment + texture. Teal and orange works because orange (skin) and cyan are opposite on the color wheel, increasing separation between the person and the background.",
+   "Film look: slightly lifted blacks (Faded Film 10 to 20), soft highlights (negative Highlights, roll-off in the curve), cyan or green shadows, warm highlights, less saturation at the extremes, and grain.",
+   "Bleach bypass: low saturation (50), high contrast, and hard shadows. Day for night: exposure -1.5 to -2, blue temperature, saturation 40, and very low highlights. Black and white: Saturation 0, then control each color's brightness before desaturating with Hue vs Luma.",
+   "All these looks are presets in the color simulator so you can see and adjust them, and export them as .cube for Premiere."
+  ],
+  "s": [
+   "Try each preset in the simulator and watch the scopes.",
+   "In Lumetri: a light S-curve, then Shadow Tint cyan and Highlight Tint orange.",
+   "Hue vs Sat: lower green saturation for a cleaner look.",
+   "Export the look as .cube from the simulator and load it in Creative > Look.",
+   "Use Styles in Color Mode as a starting point."
+  ],
+  "x": "Make 3 different looks for the same scene (warm, cold, film) and ask a friend which suits the story.",
+  "w": [
+   "A strong look on a wrong correction",
+   "Overdone teal and orange makes skin look synthetic",
+   "A creative LUT always at 100%"
+  ]
+ },
+ "keys": [],
+ "diagram": "wheel",
+ "media": []
+}

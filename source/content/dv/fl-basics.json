@@ -1,0 +1,60 @@
+{
+ "id": "fl-basics",
+ "prog": "dv",
+ "topic": "audio",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "Fairlight: صوت نظيف بمعايير البث",
+  "g": "حوار واضح، موسيقى متوازنة، و -14 LUFS.",
+  "p": [
+   "Fairlight صفحة صوت احترافية كاملة. الترتيب: Voice Isolation (Studio) لإزالة الضجيج، ثم EQ، ثم Dynamics (Compressor)، ثم Limiter على الـ Bus. Dialogue Leveler يوازن مستوى الكلام تلقائياً.",
+   "الإصدار 21 أضاف تنظيم المسارات في Folders، و 6 Band Clip EQ على كل مقطع، و EQ and Level Matcher لمطابقة صوت ميكروفونين، و Chain FX.",
+   "القياس: Loudness Meter في Fairlight، الهدف -14 LUFS ليوتيوب والسوشال و True Peak -1."
+  ],
+  "s": [
+   "Shift+7 لصفحة Fairlight.",
+   "Inspector على الحوار: Voice Isolation 50 إلى 70.",
+   "Mixer > EQ: Low Cut 80 Hz.",
+   "Dynamics: Compressor Ratio 3:1، Threshold حتى -4 إلى -6 dB تخفيض.",
+   "الموسيقى: Ducking بـ Sidechain من مسار الحوار، أو مستوى أقل بـ -18 dB.",
+   "Bus 1: Limiter عند -1 dBTP، وراقب Loudness."
+  ],
+  "x": "تسجيل جوال صاخب يصبح نظيفاً بموسيقى و -14 LUFS.",
+  "w": [
+   "Voice Isolation 100% فيصبح الصوت صناعياً",
+   "الموسيقى فوق الكلام"
+  ]
+ },
+ "en": {
+  "t": "Fairlight: clean audio to broadcast standards",
+  "g": "Clear dialogue, balanced music, and -14 LUFS.",
+  "p": [
+   "Fairlight is a complete pro audio page. The order: Voice Isolation (Studio) to remove noise, then EQ, then Dynamics (compressor), then a Limiter on the bus. Dialogue Leveler balances speech levels automatically.",
+   "Version 21 added track folders, a 6-band clip EQ on every clip, an EQ and Level Matcher to match two microphones, and Chain FX.",
+   "Metering: the Loudness meter in Fairlight, target -14 LUFS for YouTube and social with -1 True Peak."
+  ],
+  "s": [
+   "Shift+7 for the Fairlight page.",
+   "Inspector on dialogue: Voice Isolation 50 to 70.",
+   "Mixer > EQ: Low Cut 80 Hz.",
+   "Dynamics: Compressor Ratio 3:1, Threshold for 4 to 6 dB of reduction.",
+   "Music: ducking with a sidechain from the dialogue track, or simply -18 dB lower.",
+   "Bus 1: Limiter at -1 dBTP, and watch loudness."
+  ],
+  "x": "A noisy phone recording becomes clean, with music, at -14 LUFS.",
+  "w": [
+   "Voice Isolation at 100% sounds synthetic",
+   "Music over the speech"
+  ]
+ },
+ "keys": [
+  [
+   "Shift+7",
+   "صفحة Fairlight",
+   "Fairlight page"
+  ]
+ ],
+ "diagram": "loud",
+ "media": []
+}

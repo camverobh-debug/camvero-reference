@@ -1,0 +1,56 @@
+{
+ "id": "dv-speed",
+ "prog": "dv",
+ "topic": "edit",
+ "level": 1,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "السرعة: Retime و Speed Warp و Speed Ramp",
+  "g": "حركة بطيئة ناعمة وتسارع على الإيقاع.",
+  "p": [
+   "Ctrl+R يفتح Retime Controls على اللقطة: اختر سرعة ثابتة من القائمة، أو أضف Speed Points لتقسيم اللقطة لسرعات مختلفة. Retime Curve يعطي منحنى ناعماً بين السرعات.",
+   "جودة الإبطاء: Inspector > Retime and Scaling > Retime Process: Optical Flow، و Motion Estimation: Speed Warp (Studio) لأفضل نتيجة بالذكاء الاصطناعي.",
+   "لقطات 60 أو 120 إطاراً: Clip Attributes > Frame Rate إلى سرعة التايملاين لحركة بطيئة نظيفة."
+  ],
+  "s": [
+   "حدد اللقطة واضغط Ctrl+R.",
+   "ضع الرأس حيث تبدأ الحركة، واختر Add Speed Point من سهم السرعة.",
+   "اختر للقسم الأوسط 400% وللأخير 30%.",
+   "كليك يمين > Retime Curve واسحب النقاط لتنعيم الانتقال.",
+   "Inspector: Retime Process Optical Flow و Speed Warp."
+  ],
+  "x": "Speed Ramp على ضربة الموسيقى: 100% ثم 400% ثم 30%.",
+  "w": [
+   "Speed Warp على الماء والدخان فيحدث تشوه"
+  ]
+ },
+ "en": {
+  "t": "Speed: Retime, Speed Warp and speed ramps",
+  "g": "Smooth slow motion and acceleration on the beat.",
+  "p": [
+   "Ctrl+R opens Retime Controls on the clip: pick a constant speed from the menu, or add Speed Points to split the clip into different speeds. The Retime Curve gives a smooth curve between speeds.",
+   "Slow-motion quality: Inspector > Retime and Scaling > Retime Process: Optical Flow, and Motion Estimation: Speed Warp (Studio) for the best AI result.",
+   "60 or 120 fps clips: Clip Attributes > Frame Rate set to the timeline rate for clean slow motion."
+  ],
+  "s": [
+   "Select the clip and press Ctrl+R.",
+   "Place the playhead where the move starts and choose Add Speed Point from the speed arrow.",
+   "Set the middle section to 400% and the last to 30%.",
+   "Right-click > Retime Curve and drag points to smooth the transition.",
+   "Inspector: Retime Process Optical Flow and Speed Warp."
+  ],
+  "x": "A speed ramp on the music hit: 100%, then 400%, then 30%.",
+  "w": [
+   "Speed Warp on water and smoke causes artifacts"
+  ]
+ },
+ "keys": [
+  [
+   "Ctrl+R",
+   "Retime Controls",
+   "Retime Controls"
+  ]
+ ],
+ "diagram": "ease",
+ "media": []
+}

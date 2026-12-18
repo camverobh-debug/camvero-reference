@@ -1,0 +1,64 @@
+{
+ "id": "adj",
+ "prog": "pr",
+ "topic": "fx",
+ "level": 1,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "طبقات التعديل والحركة Keyframes و Easing",
+  "g": "تتحكم في الحركة بمنحنيات ناعمة وتطبق المؤثر على عدة لقطات مرة واحدة.",
+  "p": [
+   "كل مؤثر في بريمير له ساعة توقيت (Toggle animation). أول ضغطة تنشئ كي فريم. الحركة الاحترافية لا تكون خطية: كليك يمين على الكي فريم > Temporal Interpolation > Ease In / Ease Out، ثم افتح منحنى Velocity واسحب المقابض.",
+   "طبقة التعديل (File > New > Adjustment Layer) تطبق ما عليها على كل ما تحتها. استخدمها للتلوين العام، الانتقالات، الاهتزاز، والمؤثرات المتكررة."
+  ],
+  "s": [
+   "ضع Scale = 100 عند البداية و 110 بعد ثانيتين، ثم اجعل الكي فريمات Ease.",
+   "افتح سهم Scale في Effect Controls لترى المنحنى، واسحب المقابض لتسارع قوي في البداية وتباطؤ طويل في النهاية.",
+   "أنشئ طبقة تعديل وضعها فوق مشهد كامل، وأضف عليها Gaussian Blur بسيط لتجربة المفهوم.",
+   "استخدم Properties panel للتعديلات السريعة، و Effect Controls للمنحنيات."
+  ],
+  "x": "حرك عنواناً من خارج الشاشة إلى المنتصف بمنحنى Ease Out قوي (أول 20% من الوقت يقطع 80% من المسافة).",
+  "w": [
+   "الكي فريمات الخطية التي تجعل الحركة آلية",
+   "وضع مؤثر ثقيل على كل لقطة بدل طبقة تعديل واحدة"
+  ]
+ },
+ "en": {
+  "t": "Adjustment layers, keyframes and easing",
+  "g": "Control motion with smooth curves and apply effects to many clips at once.",
+  "p": [
+   "Every effect in Premiere has a stopwatch (Toggle animation). The first click creates a keyframe. Pro motion is never linear: right-click a keyframe > Temporal Interpolation > Ease In / Ease Out, then open the Velocity graph and pull the handles.",
+   "An adjustment layer (File > New > Adjustment Layer) applies its effects to everything below it. Use it for global grading, transitions, shake and repeated effects."
+  ],
+  "s": [
+   "Set Scale = 100 at the start and 110 after two seconds, then make the keyframes Ease.",
+   "Open the Scale twirl in Effect Controls to see the graph, and pull the handles for a strong start and a long slow ending.",
+   "Create an adjustment layer over a whole scene and add a light Gaussian Blur to test the concept.",
+   "Use the Properties panel for quick changes, and Effect Controls for curves."
+  ],
+  "x": "Move a title from off-screen to center with a strong Ease Out (the first 20% of the time covers 80% of the distance).",
+  "w": [
+   "Linear keyframes that make motion robotic",
+   "A heavy effect on every clip instead of one adjustment layer"
+  ]
+ },
+ "keys": [
+  [
+   "Shift+5",
+   "Effect Controls",
+   "Effect Controls"
+  ],
+  [
+   "Ctrl+Alt+V",
+   "لصق الخصائص",
+   "Paste attributes"
+  ],
+  [
+   "Alt+سحب",
+   "نسخ طبقة",
+   "Duplicate layer"
+  ]
+ ],
+ "diagram": "ease",
+ "media": []
+}

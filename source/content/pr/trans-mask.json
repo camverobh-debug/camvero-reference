@@ -1,0 +1,54 @@
+{
+ "id": "trans-mask",
+ "prog": "pr",
+ "topic": "trans",
+ "level": 1,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "انتقالات الماسك والقطع المتطابق Match Cut",
+  "g": "انتقالات ذكية تمر عبر جسم في المشهد أو تطابق الشكل والحركة.",
+  "p": [
+   "Object Wipe: شخص أو عمود يمر أمام الكاميرا. ارسم ماسك على الجسم يتتبعه إطاراً بإطار، والمشهد الثاني يظهر خلفه.",
+   "Match Cut: طابق الشكل (دائرة بدائرة)، أو اتجاه الحركة، أو حجم الإطار. لا تحتاج أي مؤثر، فقط ترتيب ذكي."
+  ],
+  "s": [
+   "ضع اللقطة الثانية على V1 والأولى فوقها على V2.",
+   "على V2 أضف Opacity > Pen Mask وارسم حدود الجسم المار.",
+   "فعّل Inverted حسب الاتجاه، واضبط Mask Feather على 5 إلى 15.",
+   "حرّك الماسك بكي فريمات Mask Path كل إطارين، أو استخدم Object Mask لتحديد الجسم تلقائياً.",
+   "أضف Motion Blur خفيف بطبقة تعديل لإخفاء الحافة."
+  ],
+  "x": "صوّر لقطتين: يدك تغطي العدسة في الأولى وتبتعد في الثانية، وصِلهما بانتقال ماسك.",
+  "w": [
+   "ماسك بلا Feather تظهر حافته حادة"
+  ]
+ },
+ "en": {
+  "t": "Mask transitions and match cuts",
+  "g": "Smart transitions that pass through an object in the scene or match shape and motion.",
+  "p": [
+   "Object Wipe: a person or pole passes in front of the camera. Draw a mask on the object and animate it frame by frame, and the second scene appears behind it.",
+   "Match Cut: match shape (circle to circle), direction of motion, or framing. It needs no effect, only smart ordering."
+  ],
+  "s": [
+   "Put clip B on V1 and clip A above it on V2.",
+   "On V2 add Opacity > Pen Mask and draw the edge of the passing object.",
+   "Enable Inverted as needed and set Mask Feather to 5 to 15.",
+   "Animate the mask with Mask Path keyframes every two frames, or use Object Mask to select the object automatically.",
+   "Add light motion blur with an adjustment layer to hide the edge."
+  ],
+  "x": "Film two shots: your hand covers the lens in the first and moves away in the second, and join them with a mask transition.",
+  "w": [
+   "A mask with no feather shows a hard edge"
+  ]
+ },
+ "keys": [
+  [
+   "Ctrl+Alt+V",
+   "لصق الخصائص",
+   "Paste attributes"
+  ]
+ ],
+ "diagram": null,
+ "media": []
+}

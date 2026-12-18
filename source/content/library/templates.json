@@ -1,0 +1,87 @@
+{
+ "pr": [
+  {
+   "id": "folders",
+   "f": "project-structure.txt",
+   "n": [
+    "هيكل مجلدات المشروع",
+    "Project folder structure"
+   ],
+   "t": "PROJECT_NAME_2026/\n├── 01_PROJECT/        ملفات بريمير والنسخ الاحتياطية\n│   └── Auto-Save/\n├── 02_FOOTAGE/\n│   ├── A-CAM/\n│   ├── B-CAM/\n│   ├── DRONE/\n│   └── PROXY/\n├── 03_AUDIO/\n│   ├── DIALOGUE/\n│   ├── MUSIC/\n│   └── SFX/\n├── 04_GFX/            خطوط، شعارات، MOGRT\n├── 05_STOCK/\n├── 06_REFERENCE/      لقطات مرجعية ومود بورد\n├── 07_COLOR/\n│   ├── LUTs/\n│   ├── STILLS/\n│   └── PRESETS/\n├── 08_EXPORT/\n│   ├── REVIEW/\n│   ├── MASTER/\n│   └── SOCIAL/\n└── 09_DOCS/           سكريبت، ملاحظات العميل، فواتير\n\nتسمية الملفات: 2026-12-16_CLIENT_PROJECT_v03.prproj\nتسمية التصدير: CLIENT_PROJECT_16x9_v03_REVIEW.mp4"
+  },
+  {
+   "id": "stack",
+   "f": "grade-stack.txt",
+   "n": [
+    "قالب ترتيب التلوين (Grade Stack)",
+    "Grade stack template"
+   ],
+   "t": "قالب ترتيب التلوين في بريمير\n=================================\nعلى كل كليب (Effect Controls، من الأعلى للأسفل):\n 01 DENOISE        (Neat Video أو Median خفيف، فقط عند الحاجة)\n 02 INPUT          (Lumetri: Input LUT فقط إذا لم تحول إدارة الألوان اللقطة)\n 03 BALANCE        (Lumetri Basic: White Balance، Temp، Tint)\n 04 EXPOSURE       (Lumetri: Exposure، Contrast، Highlights، Shadows، Whites، Blacks)\n 05 SECONDARY      (Lumetri HSL Secondary أو Curves Hue vs Sat/Hue/Luma)\n 06 SKIN           (Lumetri مع Object Mask أو HSL على البشرة)\n 07 WINDOWS        (Lumetri مع Ellipse/Pen Mask متتبع: إضاءة الوجه، تعتيم الخلفية)\n\nعلى مستوى Sequence (Color Mode) أو طبقة تعديل فوق المشهد:\n 08 SCENE MATCH    (Group في Color Mode)\n 09 LOOK           (Style أو Lumetri Creative: Look، Shadow/Highlight Tint)\n\nطبقة تعديل في أعلى التسلسل:\n 10 FINISH         (Vignette، Grain بـ Overlay، Sharpen خفيف)\n\nقواعد يوسف:\n- صحّح ثم أبدع.\n- اسم لكل Lumetri (كليك يمين > Rename).\n- لا تحويل مزدوج.\n- راجع بالسكوبات قبل العين."
+  },
+  {
+   "id": "skins",
+   "f": "color-reference.txt",
+   "n": [
+    "مرجع أرقام التلوين",
+    "Color numbers reference"
+   ],
+   "t": "مرجع سريع (SDR Rec.709)\n--------------------------------\nالأسود العميق:           0 - 5 IRE\nالظلال بتفاصيل:          5 - 25 IRE\nالبشرة الفاتحة:          60 - 75 IRE\nالبشرة المتوسطة:         45 - 65 IRE\nالبشرة الداكنة:          30 - 50 IRE\nالسماء:                  65 - 85 IRE\nالأبيض المهم:            90 - 100 IRE\nالبث التلفزيوني:         لا يتجاوز 100 IRE\n\nVectorscope: البشرة على Skin Tone Line (بين الأحمر والأصفر).\nParade محايد: القنوات الثلاث متساوية في المناطق الرمادية والبيضاء.\n\nالصوت:\nيوتيوب/إنستغرام/تيك توك  -14 LUFS، TP -1 dBTP\nبودكاست                  -16 LUFS\nتلفزيون أوروبا            -23 LUFS (EBU R128)\nتلفزيون أمريكا            -24 LKFS (ATSC A/85)"
+  },
+  {
+   "id": "brief",
+   "f": "client-brief.txt",
+   "n": [
+    "نموذج ملخص العميل (Brief)",
+    "Client brief template"
+   ],
+   "t": "ملخص المشروع\n-------------\nالعميل:\nالهدف من الفيديو:\nالجمهور:\nالمنصة والمقاسات:   16:9 / 9:16 / 1:1\nالمدة:\nالشعور المطلوب (3 كلمات):\nمراجع بصرية (روابط):\nمراجع صوتية:\nالهوية: الخطوط والألوان والشعار\nالترجمة واللغات:\nعدد جولات التعديل:\nموعد المسودة الأولى:\nموعد التسليم النهائي:\nصيغ التسليم:"
+  },
+  {
+   "id": "review",
+   "f": "team-review.txt",
+   "n": [
+    "نموذج مراجعة الفريق",
+    "Team review template"
+   ],
+   "t": "مراجعة النسخة vXX\n------------------\nفيصل (القصة):    هل كل لقطة تخدم المعنى؟ أين يضعف الإيقاع العاطفي؟\nريم (المونتاج):  القطعات، J/L Cuts، القفزات، التزامن، الإيقاع الموسيقي.\nيوسف (اللون):    الأسود/الأبيض، تطابق اللقطات، البشرة، الـ Loudness.\nلمى (الجمهور):   الثانية الأولى، الترجمة، النص على الشاشة، مقاسات المنصة.\n\nصيغة الملاحظة:  [00:00:12:05] - من - الملاحظة - الأولوية (عالية/متوسطة/منخفضة)"
+  }
+ ],
+ "dv": [
+  {
+   "id": "folders",
+   "f": "resolve-project-structure.txt",
+   "n": [
+    "هيكل مشروع دافنشي",
+    "Resolve project structure"
+   ],
+   "t": "PROJECT_NAME_2026/\n├── 01_PROJECT/      .drp exports + .dra archives\n├── 02_FOOTAGE/      A-CAM / B-CAM / DRONE / BRAW\n├── 03_AUDIO/        DIALOGUE / MUSIC / SFX\n├── 04_GFX/          fonts, logos, Fusion macros (.setting)\n├── 05_STOCK/\n├── 06_REFERENCE/    reference stills\n├── 07_COLOR/        LUTs / PowerGrades / STILLS (.dpx)\n├── 08_CACHE/        CacheClip + Proxy (fast SSD)\n├── 09_EXPORT/       REVIEW / MASTER / SOCIAL\n└── 10_DOCS/\n\nProject:  2026-12-16_CLIENT_PROJECT_v03.drp\nExport:   CLIENT_PROJECT_16x9_v03_REVIEW.mp4"
+  },
+  {
+   "id": "tree",
+   "f": "resolve-node-tree.txt",
+   "n": [
+    "قالب شجرة العقد",
+    "Node tree template"
+   ],
+   "t": "CAMVERO.BH node tree (DaVinci Resolve)\n=======================================\nGroup Pre-Clip:   01 CST IN (if not RCM)\nClip:\n  01 NR            Temporal 2f + UltraNR (cache ON)\n  02 BALANCE       Offset / Temp / Tint\n  03 EXPOSURE      Lift / Gamma / Gain / Contrast + Pivot\n  04 CURVES        Custom + HSL curves\n  05 ┬ SKIN        (Parallel) 3D Qualifier on skin\n     └ SKY         (Parallel) Qualifier / Gradient on sky\n  06 FACE LIGHT    Circle window, tracked, Gain +0.1\n  07 BG DIM        Outside node (Alt+O), Gain 0.85\nGroup Post-Clip:  08 LOOK  Film Look Creator / creative LUT (Key Out 0.6)\nTimeline:         09 GRAIN + VIGNETTE\nOutput:           10 CST OUT (if not RCM)\n\nRules: correct then create. Label every node. Scopes before eyes."
+  },
+  {
+   "id": "skins",
+   "f": "color-reference.txt",
+   "n": [
+    "مرجع أرقام التلوين",
+    "Color numbers reference"
+   ],
+   "t": "Black 0-5 | Shadows 5-25 | Light skin 60-75 | Medium 45-65 | Dark 30-50\nSky 65-85 | Important white 90-100 | Broadcast max 100\nVectorscope: skin on the Skin Tone Indicator.\nAudio: Social -14 LUFS TP -1 | Podcast -16 | EBU -23 | ATSC -24"
+  },
+  {
+   "id": "fusion",
+   "f": "lower-third-fusion.txt",
+   "n": [
+    "ملاحظات Lower Third في Fusion",
+    "Fusion lower third notes"
+   ],
+   "t": "Fusion lower third (build steps)\nMediaIn1 ─┐\n          Merge1 ─ Merge2 ─ MediaOut1\nRectangle1 → Background1 (brand color) ┘      │\nText1 (Text+, Follower: opacity + offset, delay 2) ┘\nAnimate Rectangle1 Width 0 → 0.4 (Ease Out, 12 frames)\nText appears from frame 6\nSave: select nodes > Macro > Create Macro > publish StyledText + Color"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "key",
+ "prog": "pr",
+ "topic": "mask",
+ "level": 2,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "الكروما Ultra Key و Track Matte",
+  "g": "تزيل الشاشة الخضراء بحواف نظيفة وتدخل الفيديو داخل النص أو الشكل.",
+  "p": [
+   "Ultra Key: اختر Key Color بالقطارة، ثم Setting: Aggressive، ثم في Matte Generation اضبط Transparency و Highlight و Shadow، وفي Matte Cleanup اضبط Choke و Soften، وفي Spill Suppression أزل الأخضر عن الحواف.",
+   "اعرض Output: Alpha Channel لترى القناع أبيض وأسود. الأبيض يجب أن يكون أبيض صافياً والأسود أسود صافياً.",
+   "Track Matte Key: يجعل طبقة تظهر من خلال شكل طبقة أخرى (فيديو داخل نص). الإصدارات الحديثة تسمح بالمطابقة مع أي مسار مباشرة."
+  ],
+  "s": [
+   "Ultra Key > القطارة على الأخضر.",
+   "Output: Alpha Channel واضبط Pedestal و Choke.",
+   "أعد Output: Composite وصحح Spill.",
+   "طابق الإضاءة: لوّن الشخص بـ Lumetri ليطابق حرارة الخلفية الجديدة.",
+   "Track Matte: ضع النص فوق الفيديو، وعلى الفيديو أضف Track Matte Key واختر مسار النص و Composite Using: Matte Alpha."
+  ],
+  "x": "صوّر أمام قطعة قماش خضراء، وضع نفسك في مشهد جديد، ثم اكتب اسمك بفيديو البحر داخل الحروف.",
+  "w": [
+   "إضاءة غير متساوية على الخلفية الخضراء",
+   "Choke مبالغ يأكل الشعر"
+  ]
+ },
+ "en": {
+  "t": "Chroma key with Ultra Key, and Track Matte",
+  "g": "Remove green screen with clean edges and put video inside text or shapes.",
+  "p": [
+   "Ultra Key: pick the Key Color with the eyedropper, set Setting: Aggressive, then in Matte Generation adjust Transparency, Highlight and Shadow, in Matte Cleanup adjust Choke and Soften, and in Spill Suppression remove green from the edges.",
+   "View Output: Alpha Channel to see the matte in black and white. White must be pure white and black pure black.",
+   "Track Matte Key makes a layer show through the shape of another layer (video inside text). Recent versions let you match any track directly."
+  ],
+  "s": [
+   "Ultra Key > eyedropper on the green.",
+   "Output: Alpha Channel and adjust Pedestal and Choke.",
+   "Back to Output: Composite and fix spill.",
+   "Match lighting: grade the subject with Lumetri to match the new background temperature.",
+   "Track Matte: put text above the video, add Track Matte Key to the video, choose the text track and Composite Using: Matte Alpha."
+  ],
+  "x": "Film in front of green fabric, place yourself in a new scene, then write your name with ocean video inside the letters.",
+  "w": [
+   "Uneven light on the green screen",
+   "Too much Choke eats the hair"
+  ]
+ },
+ "keys": [],
+ "diagram": null,
+ "media": []
+}

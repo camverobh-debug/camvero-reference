@@ -1,0 +1,105 @@
+{
+ "id": "trim",
+ "prog": "pr",
+ "topic": "edit",
+ "level": 1,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "التشذيب الاحترافي: Ripple و Roll و Slip و Slide",
+  "g": "تعدّل أي قطع دون أن تترك فراغات أو تكسر التزامن.",
+  "p": [
+   "هناك أربع أدوات تشذيب، وكل واحدة تجيب عن سؤال مختلف. Ripple (B): أطوّل أو أقصّر لقطة وأدفع كل ما بعدها. Rolling (N): أحرك نقطة القطع بين لقطتين دون تغيير المدة الكلية. Slip (Y): أغيّر المحتوى داخل اللقطة دون تحريكها. Slide (U): أحرك اللقطة بين جارتيها.",
+   "السر الحقيقي هو Q و W: ضع رأس التشغيل حيث تريد، واضغط Q ليقص من بداية اللقطة حتى الرأس، أو W من الرأس حتى نهايتها، ويغلق الفراغ تلقائياً. هذا وحده يضاعف سرعتك.",
+   "للتشذيب الدقيق بالإطار حدّد نقطة القطع ثم استخدم Ctrl+Left/Right لإطار واحد و Ctrl+Shift+Left/Right لخمسة إطارات."
+  ],
+  "s": [
+   "شاهد العرض المتحرك أعلى الدرس وافهم الفرق بين الأدوات الأربع.",
+   "في التايملاين ضع الرأس على كلمة زائدة، اضغط Q أو W.",
+   "استخدم Trim Mode: حدد نقطة القطع واضغط T لترى الإطارين جنباً إلى جنب.",
+   "جرب J/K/L أثناء Trim Mode لتشذيب حي أثناء التشغيل (Dynamic Trimming).",
+   "استخدم Alt+سحب لتشذيب الفيديو فقط دون الصوت لعمل J-Cut و L-Cut."
+  ],
+  "x": "خذ مقابلة 3 دقائق وقلّصها إلى 60 ثانية باستخدام Q و W فقط، ثم حسّن الإيقاع بـ N، واصنع 3 قطعات J-Cut.",
+  "w": [
+   "استخدام Razor ثم Delete ثم سحب يدوي لإغلاق الفراغ",
+   "عمل Slip بالسحب العادي فتتحرك اللقطة من مكانها",
+   "نسيان Sync Lock فيخرج الصوت عن التزامن في المسارات الأخرى"
+  ]
+ },
+ "en": {
+  "t": "Pro trimming: Ripple, Roll, Slip and Slide",
+  "g": "Adjust any cut without leaving gaps or breaking sync.",
+  "p": [
+   "There are four trim tools and each answers a different question. Ripple (B): lengthen or shorten a clip and push everything after it. Rolling (N): move the cut between two clips without changing total length. Slip (Y): change the content inside a clip without moving it. Slide (U): move a clip between its neighbors.",
+   "The real secret is Q and W: put the playhead where you want, press Q to cut from the clip start to the playhead, or W from the playhead to the clip end, and the gap closes automatically. This alone doubles your speed.",
+   "For frame-accurate trimming select the edit point and use Ctrl+Left/Right for one frame and Ctrl+Shift+Left/Right for five frames."
+  ],
+  "s": [
+   "Watch the demo above and understand the difference between the four tools.",
+   "In the timeline put the playhead on an extra word and press Q or W.",
+   "Use Trim Mode: select an edit point and press T to see both frames side by side.",
+   "Try J/K/L in Trim Mode to trim live while playing (Dynamic Trimming).",
+   "Alt+drag to trim video only, without audio, for J-cuts and L-cuts."
+  ],
+  "x": "Take a 3-minute interview and cut it to 60 seconds with Q and W only, improve the rhythm with N, and make 3 J-cuts.",
+  "w": [
+   "Razor, then Delete, then dragging to close the gap",
+   "Slipping by dragging normally so the clip moves",
+   "Forgetting Sync Lock so audio on other tracks drifts out of sync"
+  ]
+ },
+ "keys": [
+  [
+   "B",
+   "Ripple Edit",
+   "Ripple Edit"
+  ],
+  [
+   "N",
+   "Rolling Edit",
+   "Rolling Edit"
+  ],
+  [
+   "Y",
+   "Slip",
+   "Slip"
+  ],
+  [
+   "U",
+   "Slide",
+   "Slide"
+  ],
+  [
+   "Q",
+   "قص البداية حتى الرأس",
+   "Trim start to playhead"
+  ],
+  [
+   "W",
+   "قص النهاية من الرأس",
+   "Trim end from playhead"
+  ],
+  [
+   "T",
+   "Trim Mode",
+   "Trim Mode"
+  ],
+  [
+   "Ctrl+K",
+   "قطع عند الرأس",
+   "Cut at playhead"
+  ],
+  [
+   "Ctrl+Shift+K",
+   "قطع كل المسارات",
+   "Cut all tracks"
+  ],
+  [
+   "Shift+Delete",
+   "حذف مع إغلاق الفراغ",
+   "Delete and close gap"
+  ]
+ ],
+ "diagram": "trim",
+ "media": []
+}

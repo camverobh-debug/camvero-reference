@@ -1,0 +1,101 @@
+{
+ "pr": [
+  {
+   "id": "base",
+   "ar": "الأساس وسير العمل",
+   "en": "Workflow & setup"
+  },
+  {
+   "id": "edit",
+   "ar": "المونتاج الاحترافي",
+   "en": "Pro editing"
+  },
+  {
+   "id": "trans",
+   "ar": "الانتقالات",
+   "en": "Transitions"
+  },
+  {
+   "id": "fx",
+   "ar": "المؤثرات",
+   "en": "Effects"
+  },
+  {
+   "id": "mask",
+   "ar": "الماسكات والتتبع",
+   "en": "Masks & tracking"
+  },
+  {
+   "id": "text",
+   "ar": "النصوص والجرافيك",
+   "en": "Text & graphics"
+  },
+  {
+   "id": "audio",
+   "ar": "الصوت",
+   "en": "Audio"
+  },
+  {
+   "id": "color",
+   "ar": "التلوين الشامل",
+   "en": "Color grading"
+  },
+  {
+   "id": "out",
+   "ar": "التصدير والتسليم",
+   "en": "Export & delivery"
+  }
+ ],
+ "dv": [
+  {
+   "id": "base",
+   "ar": "الأساس وسير العمل",
+   "en": "Workflow & setup"
+  },
+  {
+   "id": "edit",
+   "ar": "المونتاج الاحترافي",
+   "en": "Pro editing"
+  },
+  {
+   "id": "trans",
+   "ar": "الانتقالات",
+   "en": "Transitions"
+  },
+  {
+   "id": "fx",
+   "ar": "المؤثرات",
+   "en": "Effects"
+  },
+  {
+   "id": "mask",
+   "ar": "الماسكات والتتبع",
+   "en": "Masks & tracking"
+  },
+  {
+   "id": "fusion",
+   "ar": "Fusion",
+   "en": "Fusion"
+  },
+  {
+   "id": "text",
+   "ar": "النصوص والترجمة",
+   "en": "Text & captions"
+  },
+  {
+   "id": "audio",
+   "ar": "Fairlight الصوت",
+   "en": "Fairlight audio"
+  },
+  {
+   "id": "color",
+   "ar": "التلوين الشامل",
+   "en": "Color grading"
+  },
+  {
+   "id": "out",
+   "ar": "التسليم Deliver",
+   "en": "Deliver"
+  }
+ ]
+}

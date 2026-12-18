@@ -1,0 +1,48 @@
+{
+ "id": "fu-text",
+ "prog": "dv",
+ "topic": "fusion",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "Text+ والجرافيك المتحرك في Fusion",
+  "g": "عناوين متحركة احترافية حرفاً بحرف.",
+  "p": [
+   "Text+ في Fusion له Follower لتحريك كل حرف بتأخير، و Shading Elements للحدود والظلال. Krokodove (21) يضيف أشكالاً وخلفيات وجرافيك جاهز.",
+   "احفظ العنوان كـ Macro مع Publish للخصائص المهمة، ليظهر في Edit كـ Title قابل للتعديل."
+  ],
+  "s": [
+   "Text+ واكتب العنوان.",
+   "Modifiers: كليك يمين على Styled Text > Follower.",
+   "في Follower: Opacity 0 إلى 1 و Offset من الأسفل، Delay بين الحروف 2.",
+   "أضف Shading Element 2 للحدود.",
+   "احفظ: Macro > Create Macro، وانشر Styled Text و Color."
+  ],
+  "x": "عنوان يدخل حرفاً بحرف بهويتك محفوظ كقالب.",
+  "w": [
+   "حركة مبالغ فيها"
+  ]
+ },
+ "en": {
+  "t": "Text+ and motion graphics in Fusion",
+  "g": "Professional animated titles, letter by letter.",
+  "p": [
+   "Text+ in Fusion has a Follower to animate each character with a delay, and Shading Elements for outlines and shadows. Krokodove (21) adds ready shapes, backgrounds and graphics.",
+   "Save the title as a Macro and publish the important controls, so it appears in Edit as an editable title."
+  ],
+  "s": [
+   "Text+ and type the title.",
+   "Modifiers: right-click Styled Text > Follower.",
+   "In the Follower: Opacity 0 to 1 and an offset from below, Delay between characters 2.",
+   "Add Shading Element 2 for an outline.",
+   "Save: Macro > Create Macro, publishing Styled Text and Color."
+  ],
+  "x": "A title entering letter by letter in your identity, saved as a template.",
+  "w": [
+   "Overdone motion"
+  ]
+ },
+ "keys": [],
+ "diagram": null,
+ "media": []
+}

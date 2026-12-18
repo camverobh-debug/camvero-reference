@@ -1,0 +1,75 @@
+{
+ "id": "fu-basics",
+ "prog": "dv",
+ "topic": "fusion",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "أساسيات Fusion: العقد والدمج",
+  "g": "تفهم منطق العقد وتبني أول تركيبة.",
+  "p": [
+   "Fusion يعمل بالعقد: MediaIn (اللقطة) إلى MediaOut (الناتج). Merge يضع Foreground (أخضر) فوق Background (أصفر). كل أداة لها Inspector، والعرض في Viewer 1 و 2 (اضغط 1 أو 2 على العقدة).",
+   "الأدوات الأساسية: Background، Transform، Merge، Text+، Rectangle و Ellipse و Polygon (ماسكات)، Blur، Glow، Tracker، Planar Tracker، Delta Keyer.",
+   "الإصدار 21 أضاف Krokodove (أكثر من 70 أداة جرافيك) وتحريك بالصوت Audio Driven Animation، ومحرر Macro بعرض Inspector."
+  ],
+  "s": [
+   "ضع الرأس على لقطة واضغط Shift+5.",
+   "Shift+Space واكتب Background، ثم Merge.",
+   "اربط MediaIn بالـ Background للـ Merge والـ Background الجديد بالـ Foreground.",
+   "اضغط 1 على Merge لعرضه.",
+   "أضف Ellipse واربطه بـ Effect Mask للـ Background لعمل دائرة ملونة.",
+   "حرّك Center بكي فريمات."
+  ],
+  "x": "دائرة ملونة تتحرك فوق اللقطة بماسك ناعم.",
+  "w": [
+   "ربط الإدخالات بالعكس (Ctrl+T لتبديلها)",
+   "العمل في Viewer بدون عرض العقدة الصحيحة"
+  ]
+ },
+ "en": {
+  "t": "Fusion basics: nodes and merging",
+  "g": "Understand node logic and build your first composite.",
+  "p": [
+   "Fusion works with nodes: MediaIn (the clip) to MediaOut (the result). Merge puts the Foreground (green input) over the Background (yellow). Every tool has an Inspector, and viewing is in Viewer 1 and 2 (press 1 or 2 on a node).",
+   "Core tools: Background, Transform, Merge, Text+, Rectangle, Ellipse and Polygon (masks), Blur, Glow, Tracker, Planar Tracker, Delta Keyer.",
+   "Version 21 added Krokodove (over 70 graphics tools), audio-driven animation, and a Macro editor with an Inspector view."
+  ],
+  "s": [
+   "Put the playhead on a clip and press Shift+5.",
+   "Shift+Space and type Background, then Merge.",
+   "Connect MediaIn to the Merge background and the new Background to the foreground.",
+   "Press 1 on the Merge to view it.",
+   "Add an Ellipse and connect it to the Background effect mask for a colored circle.",
+   "Animate Center with keyframes."
+  ],
+  "x": "A colored circle moving over the shot with a soft mask.",
+  "w": [
+   "Inputs connected backwards (Ctrl+T swaps them)",
+   "Working in a viewer that is not showing the right node"
+  ]
+ },
+ "keys": [
+  [
+   "Shift+5",
+   "صفحة Fusion",
+   "Fusion page"
+  ],
+  [
+   "Shift+Space",
+   "إضافة أداة",
+   "Select Tool"
+  ],
+  [
+   "1 / 2",
+   "عرض في Viewer 1 أو 2",
+   "View in viewer 1 or 2"
+  ],
+  [
+   "Ctrl+T",
+   "تبديل إدخالي Merge",
+   "Swap Merge inputs"
+  ]
+ ],
+ "diagram": "fusion",
+ "media": []
+}

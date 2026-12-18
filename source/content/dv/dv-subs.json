@@ -1,0 +1,52 @@
+{
+ "id": "dv-subs",
+ "prog": "dv",
+ "topic": "text",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "الترجمة والتفريغ والترجمة المتحركة",
+  "g": "ترجمة تلقائية دقيقة، وكابشن متحرك كلمة بكلمة.",
+  "p": [
+   "Timeline > Create Subtitles from Audio يفرّغ الكلام إلى مسار ترجمة (Studio)، ويدعم لغات كثيرة. الإصدار 20 أضاف AI Animated Subtitles لترجمة متحركة كلمة بكلمة، و IntelliScript لبناء تايملاين من نص.",
+   "اضبط Max Characters per Line و Lines، وصمم الشكل من Track Style ليطبق على كل المقاطع."
+  ],
+  "s": [
+   "Timeline > Create Subtitles from Audio، اختر اللغة.",
+   "Characters per line: 15 للريلز و 32 ليوتيوب.",
+   "راجع النص وصحح.",
+   "Track Style: الخط والظل والموضع.",
+   "للحركة: استخدم Animated Subtitles في الإصدارات الحديثة.",
+   "التصدير: Burn into Video أو ملف SRT منفصل من Deliver."
+  ],
+  "x": "ترجمة عربية كلمة بكلمة لمقطع 60 ثانية.",
+  "w": [
+   "ترجمة بلا تدقيق",
+   "سطرين طويلين في الريلز"
+  ]
+ },
+ "en": {
+  "t": "Captions, transcription and animated subtitles",
+  "g": "Accurate automatic captions, and word-by-word animated captions.",
+  "p": [
+   "Timeline > Create Subtitles from Audio transcribes speech into a subtitle track (Studio), in many languages. Version 20 added AI Animated Subtitles for word-by-word captions, and IntelliScript to build a timeline from a script.",
+   "Set Max Characters per Line and Lines, and design the look in Track Style so it applies to every segment."
+  ],
+  "s": [
+   "Timeline > Create Subtitles from Audio, choose the language.",
+   "Characters per line: 15 for Reels and 32 for YouTube.",
+   "Review and correct the text.",
+   "Track Style: font, shadow and position.",
+   "For motion: use Animated Subtitles in recent versions.",
+   "Export: Burn into Video, or a separate SRT from Deliver."
+  ],
+  "x": "Word-by-word Arabic captions for a 60-second clip.",
+  "w": [
+   "Captions without proofreading",
+   "Two long lines in Reels"
+  ]
+ },
+ "keys": [],
+ "diagram": "safe",
+ "media": []
+}

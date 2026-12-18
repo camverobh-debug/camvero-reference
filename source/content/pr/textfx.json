@@ -1,0 +1,63 @@
+{
+ "id": "textfx",
+ "prog": "pr",
+ "topic": "text",
+ "level": 2,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "مؤثرات النصوص: الكتابة، الكشف، النص الحركي",
+  "g": "تحرّك النص بأساليب احترافية: آلة كاتبة، كشف بالماسك، تكبير على الإيقاع، نص يتتبع جسماً.",
+  "p": [
+   "أغلب حركات النص الاحترافية من 4 أدوات: Transform مع Ease، الماسك، Track Matte، و Typewriter عبر كي فريمات Source Text.",
+   "Kinetic Typography: كل كلمة طبقة، تدخل على الإيقاع بـ Scale من 120 إلى 100 في 4 إطارات مع Motion Blur.",
+   "Text Reveal: ماسك مستطيل على النص يتحرك ليكشفه، أو نص يخرج من خلف خط باستخدام Crop."
+  ],
+  "s": [
+   "Typewriter: في Effect Controls فعّل ساعة Source Text، وأضف حرفاً في كل كي فريم (أو استخدم MOGRT جاهز).",
+   "Reveal: ارسم ماسك مستطيل على النص، وحرّك Mask Path من اليمين لليسار في 12 إطاراً مع Feather 10.",
+   "Kinetic: كل كلمة في مسار، Scale 120 > 100 و Opacity 0 > 100 في 4 إطارات على كل ضربة.",
+   "نص يتبع جسماً: تتبع ماسك على الجسم، ثم انسخ حركته يدوياً بـ Position، أو استخدم After Effects عبر Dynamic Link للتتبع الدقيق.",
+   "نص خلف الشخص: انظر وصفة Text Behind Subject."
+  ],
+  "x": "اصنع Intro 5 ثوانٍ: كلمة كلمة على الإيقاع ثم الاسم يُكشف بالماسك.",
+  "w": [
+   "حركات كثيرة متداخلة",
+   "نسيان Motion Blur في الحركة السريعة"
+  ]
+ },
+ "en": {
+  "t": "Text effects: typewriter, reveal, kinetic type",
+  "g": "Animate text professionally: typewriter, mask reveal, beat-synced zoom, text that follows an object.",
+  "p": [
+   "Most pro text motion comes from four tools: Transform with easing, masks, Track Matte, and typewriter via Source Text keyframes.",
+   "Kinetic typography: each word on its own layer, entering on the beat with Scale 120 to 100 in 4 frames with motion blur.",
+   "Text reveal: a rectangular mask on the text moves to reveal it, or text slides out from behind a line using Crop."
+  ],
+  "s": [
+   "Typewriter: in Effect Controls enable the Source Text stopwatch and add a letter per keyframe (or use a ready MOGRT).",
+   "Reveal: draw a rectangle mask on the text and animate Mask Path across in 12 frames with Feather 10.",
+   "Kinetic: each word on a track, Scale 120 to 100 and Opacity 0 to 100 in 4 frames on each beat.",
+   "Text following an object: track a mask on the object, then copy its motion with Position, or use After Effects via Dynamic Link for precise tracking.",
+   "Text behind a person: see the Text Behind Subject recipe."
+  ],
+  "x": "Make a 5-second intro: word by word on the beat, then the name revealed with a mask.",
+  "w": [
+   "Too many overlapping moves",
+   "Forgetting motion blur on fast moves"
+  ]
+ },
+ "keys": [
+  [
+   "T",
+   "Type",
+   "Type"
+  ],
+  [
+   "Ctrl+Alt+V",
+   "لصق الحركة",
+   "Paste motion"
+  ]
+ ],
+ "diagram": "ease",
+ "media": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "fu-track",
+ "prog": "dv",
+ "topic": "fusion",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "التتبع في Fusion: استبدال الشاشة والنص المتتبع",
+  "g": "تضع صورة داخل شاشة جوال أو نصاً يتبع جسماً.",
+  "p": [
+   "Tracker يتتبع نقطة أو أكثر (Position و Rotation و Scale). Planar Tracker يتتبع سطحاً مستوياً مثل شاشة أو لوحة، ويخرج Corner Pin لاستبدال المحتوى."
+  ],
+  "s": [
+   "Planar Tracker على الشاشة: ارسم Polygon حولها، Track للأمام.",
+   "Operation Mode: Corner Pin، واربط الصورة الجديدة.",
+   "حرّك زوايا Corner Pin لتطابق الشاشة في إطار مرجعي.",
+   "للنص: Tracker على نقطة، ثم Match Move للنص."
+  ],
+  "x": "استبدل شاشة جوال في لقطة متحركة.",
+  "w": [
+   "تتبع منطقة بلا تفاصيل"
+  ]
+ },
+ "en": {
+  "t": "Tracking in Fusion: screen replacement and tracked text",
+  "g": "Put an image inside a phone screen or text that follows an object.",
+  "p": [
+   "The Tracker follows one or more points (Position, Rotation and Scale). The Planar Tracker follows a flat surface like a screen or sign, and outputs a Corner Pin to replace the content."
+  ],
+  "s": [
+   "Planar Tracker on the screen: draw a polygon around it, Track forward.",
+   "Operation Mode: Corner Pin, and connect the new image.",
+   "Move the Corner Pin corners to match the screen on a reference frame.",
+   "For text: a Tracker on a point, then Match Move the text."
+  ],
+  "x": "Replace a phone screen in a moving shot.",
+  "w": [
+   "Tracking an area with no detail"
+  ]
+ },
+ "keys": [],
+ "diagram": "track",
+ "media": []
+}

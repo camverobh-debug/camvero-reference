@@ -1,0 +1,60 @@
+{
+ "id": "sfx",
+ "prog": "pr",
+ "topic": "audio",
+ "level": 2,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "تصميم الصوت: Whoosh و Riser والأجواء",
+  "g": "تضيف طبقة صوتية تجعل المونتاج يُحس، لا يُرى فقط.",
+  "p": [
+   "كل انتقال مرئي يحتاج صوتاً: Whoosh مع Whip Pan، Hit مع Zoom Punch، Riser قبل الذروة، و Impact على الفلاش. هذا يجعل المؤثر مقنعاً.",
+   "الأجواء Ambience تملأ الفراغ: غرفة، شارع، طبيعة. بدونها يبدو القطع بين اللقطات حاداً.",
+   "J-Cut و L-Cut: صوت المشهد القادم يبدأ قبل صورته (J)، أو صوت المشهد السابق يستمر بعد القطع (L)."
+  ],
+  "s": [
+   "ضع مسار A3 للمؤثرات الصوتية و A4 للأجواء.",
+   "Whoosh: ذروته على القطع تماماً، يبدأ قبل القطع بـ 6 إلى 10 إطارات.",
+   "Riser: ينتهي على الذروة، ثم صمت 2 إلى 4 إطارات، ثم Impact.",
+   "Ambience: -28 إلى -22 dB تحت الحوار، مع Crossfade بين المشاهد.",
+   "J-Cut: Alt+سحب طرف الصوت للأمام.",
+   "حدد المؤثرات في Essential Sound كـ SFX لتتعامل معها أدوات Loudness."
+  ],
+  "x": "خذ مونتاج الانتقالات من اليوم الثالث، وأضف صوتاً لكل انتقال، وأجواء مستمرة.",
+  "w": [
+   "Whoosh بعد القطع بدل أن تكون ذروته عليه",
+   "مؤثرات أعلى من الحوار"
+  ]
+ },
+ "en": {
+  "t": "Sound design: whooshes, risers and ambience",
+  "g": "Add a sound layer that makes the edit felt, not just seen.",
+  "p": [
+   "Every visual transition needs sound: a Whoosh with a Whip Pan, a Hit with a Zoom Punch, a Riser before the peak, and an Impact on the flash. That is what sells the effect.",
+   "Ambience fills the space: room, street, nature. Without it the cut between shots feels harsh.",
+   "J-cut and L-cut: the next scene's audio starts before its picture (J), or the previous scene's audio continues after the cut (L)."
+  ],
+  "s": [
+   "Put sound effects on A3 and ambience on A4.",
+   "Whoosh: its peak exactly on the cut, starting 6 to 10 frames before it.",
+   "Riser: ends on the peak, then 2 to 4 frames of silence, then the Impact.",
+   "Ambience: -28 to -22 dB under dialogue, crossfaded between scenes.",
+   "J-cut: Alt+drag the audio edge earlier.",
+   "Tag effects in Essential Sound as SFX so loudness tools handle them."
+  ],
+  "x": "Take the transitions edit from day three, add a sound for every transition, and continuous ambience.",
+  "w": [
+   "A whoosh that peaks after the cut instead of on it",
+   "Effects louder than dialogue"
+  ]
+ },
+ "keys": [
+  [
+   "Alt+سحب",
+   "تشذيب الصوت فقط",
+   "Trim audio only"
+  ]
+ ],
+ "diagram": "loud",
+ "media": []
+}

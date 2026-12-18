@@ -1,0 +1,54 @@
+{
+ "id": "dv-multicam",
+ "prog": "dv",
+ "topic": "edit",
+ "level": 1,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "المالتي كام والمزامنة",
+  "g": "مونتاج بودكاست بعدة كاميرات أثناء التشغيل.",
+  "p": [
+   "حدد اللقطات > كليك يمين > Create New Multicam Clip Using Selected Clips، مع Angle Sync: Sound. ثم ضعها في التايملاين وافتح Multicam في الشاشة.",
+   "الإصدار 20 أضاف AI Multicam SmartSwitch الذي يقطع تلقائياً على المتكلم (Studio). استخدمه كنقطة بداية ثم عدّل يدوياً."
+  ],
+  "s": [
+   "أنشئ Multicam Clip بالمزامنة على الصوت.",
+   "ضعه في التايملاين، وفي الشاشة اختر Multicam.",
+   "شغّل واضغط 1 و 2 و 3 للتبديل.",
+   "أو جرّب SmartSwitch ثم صحّح.",
+   "عند الانتهاء: كليك يمين > Flatten Multicam Clip."
+  ],
+  "x": "بودكاست بكاميرتين وصوت خارجي.",
+  "w": [
+   "التلوين قبل Flatten دون معرفة مكانه"
+  ]
+ },
+ "en": {
+  "t": "Multicam and syncing",
+  "g": "Edit a multi-camera podcast while playing.",
+  "p": [
+   "Select the clips > right-click > Create New Multicam Clip Using Selected Clips, with Angle Sync: Sound. Then put it on the timeline and switch the viewer to Multicam.",
+   "Version 20 added AI Multicam SmartSwitch, which cuts to the speaker automatically (Studio). Use it as a starting point, then refine by hand."
+  ],
+  "s": [
+   "Create a Multicam Clip synced by sound.",
+   "Put it on the timeline, and set the viewer to Multicam.",
+   "Play and press 1, 2, 3 to switch.",
+   "Or try SmartSwitch, then correct.",
+   "When done: right-click > Flatten Multicam Clip."
+  ],
+  "x": "A podcast with two cameras and external audio.",
+  "w": [
+   "Grading before flattening without knowing where the grade lives"
+  ]
+ },
+ "keys": [
+  [
+   "1..9",
+   "اختيار الزاوية",
+   "Choose angle"
+  ]
+ ],
+ "diagram": null,
+ "media": []
+}

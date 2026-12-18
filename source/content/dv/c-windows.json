@@ -1,0 +1,56 @@
+{
+ "id": "c-windows",
+ "prog": "dv",
+ "topic": "color",
+ "level": 3,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "Power Windows والتتبع وإعادة الإضاءة",
+  "g": "توجه العين بالضوء وتتبع النوافذ تلقائياً.",
+  "p": [
+   "Power Windows: Linear و Circle و Polygon و Curve و Gradient. Softness للنعومة. Tracker: Cloud Tracker للمناطق، Point Tracker للنقاط، و IntelliTrack (الإصدار 19) بالذكاء الاصطناعي.",
+   "الوصفات: إضاءة الوجه Circle + Gain 1.1، تعتيم الخلفية بنفس النافذة معكوسة (Outside Node: Alt+O)، تدرج السماء Gradient + Highlights أقل."
+  ],
+  "s": [
+   "عقدة FACE: Circle على الوجه، Soft 1 = 15.",
+   "Gain +0.1 و Contrast قليل.",
+   "Tracker > Track Forward و Backward.",
+   "Alt+O لعقدة خارجية تعكس النافذة: Gain 0.85.",
+   "عقدة SKY: Gradient على السماء، Highlights -20."
+  ],
+  "x": "إضاءة سينمائية لمقابلة مسطحة.",
+  "w": [
+   "حافة نافذة ظاهرة",
+   "نسيان التتبع"
+  ]
+ },
+ "en": {
+  "t": "Power windows, tracking and relighting",
+  "g": "Guide the eye with light and track windows automatically.",
+  "p": [
+   "Power Windows: Linear, Circle, Polygon, Curve and Gradient. Softness for smoothness. Tracker: Cloud Tracker for areas, Point Tracker for points, and IntelliTrack (version 19) with AI.",
+   "Recipes: face light with a Circle + Gain 1.1, background dim with the same window inverted (Outside Node: Alt+O), sky gradient with a Gradient + lower highlights."
+  ],
+  "s": [
+   "FACE node: Circle on the face, Soft 1 = 15.",
+   "Gain +0.1 and a little contrast.",
+   "Tracker > Track Forward and Backward.",
+   "Alt+O for an outside node that inverts the window: Gain 0.85.",
+   "SKY node: Gradient on the sky, Highlights -20."
+  ],
+  "x": "Cinematic lighting for a flat interview.",
+  "w": [
+   "A visible window edge",
+   "Forgetting to track"
+  ]
+ },
+ "keys": [
+  [
+   "Alt+O",
+   "عقدة Outside",
+   "Outside node"
+  ]
+ ],
+ "diagram": "mask",
+ "media": []
+}

@@ -1,0 +1,71 @@
+{
+ "id": "export",
+ "prog": "pr",
+ "topic": "out",
+ "level": 3,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "التصدير لكل منصة",
+  "g": "ملف بأفضل جودة وأصغر حجم لكل وجهة، بلا مفاجآت في الألوان أو الصوت.",
+  "p": [
+   "تبويب Export في بريمير يعرض الوجهات (Media File، YouTube، TikTok...) والإعدادات. للمزيد من التحكم استخدم Media Encoder لطابور تصدير.",
+   "القاعدة: ماستر عالي الجودة أولاً (ProRes 422 HQ أو DNxHR HQX)، ثم نسخ المنصات منه. هكذا لا تعيد الرندر من التايملاين.",
+   "H.264 للتوافق، H.265 (HEVC) لجودة أعلى بحجم أصغر و HDR. استخدم Hardware Encoding للسرعة، و Software VBR 2-Pass لأعلى جودة.",
+   "اختر الإعداد من أداة إعدادات المنصات في قسم الأدوات، وانسخها."
+  ],
+  "s": [
+   "حدد In/Out للفيديو.",
+   "Export > Format H.264 > Preset Match Source - High Bitrate كبداية.",
+   "Video: Bitrate VBR 1 Pass للسرعة أو 2 Pass للجودة، بالقيمة من الأداة.",
+   "Effects tab: Loudness Normalization إلى -14 LUFS و True Peak -1.",
+   "Captions: Burn Captions Into Video للريلز، أو Sidecar SRT ليوتيوب.",
+   "Render at Maximum Depth و Use Maximum Render Quality عند التحجيم.",
+   "صدّر 10 ثوانٍ اختبار قبل الكامل."
+  ],
+  "x": "صدّر نفس المشروع ليوتيوب 4K، وريلز 1080×1920، وماستر ProRes.",
+  "w": [
+   "تصدير ريلز بدقة أفقية مع حواف سوداء",
+   "Bitrate منخفض جداً للمشاهد ذات الحركة",
+   "نسيان Loudness"
+  ]
+ },
+ "en": {
+  "t": "Export for every platform",
+  "g": "The best quality at the smallest size for each destination, with no surprises in color or audio.",
+  "p": [
+   "The Export tab in Premiere shows destinations (Media File, YouTube, TikTok...) and settings. For more control use Media Encoder for an export queue.",
+   "The rule: a high-quality master first (ProRes 422 HQ or DNxHR HQX), then platform versions from it. That way you never re-render from the timeline.",
+   "H.264 for compatibility, H.265 (HEVC) for higher quality at a smaller size and for HDR. Use hardware encoding for speed, and software VBR 2-pass for top quality.",
+   "Pick the settings from the platform presets tool in Tools and copy them."
+  ],
+  "s": [
+   "Set In/Out for the video.",
+   "Export > Format H.264 > Preset Match Source - High Bitrate as a starting point.",
+   "Video: Bitrate VBR 1-pass for speed or 2-pass for quality, with the value from the tool.",
+   "Effects tab: Loudness Normalization to -14 LUFS and True Peak -1.",
+   "Captions: Burn Captions Into Video for Reels, or a sidecar SRT for YouTube.",
+   "Render at Maximum Depth and Use Maximum Render Quality when scaling.",
+   "Export a 10-second test before the full video."
+  ],
+  "x": "Export the same project for YouTube 4K, a 1080×1920 Reel, and a ProRes master.",
+  "w": [
+   "Exporting a Reel in horizontal resolution with black bars",
+   "Bitrate too low for high-motion scenes",
+   "Forgetting loudness"
+  ]
+ },
+ "keys": [
+  [
+   "Ctrl+M",
+   "تصدير",
+   "Export"
+  ],
+  [
+   "Ctrl+Shift+E",
+   "تصدير إطار",
+   "Export frame"
+  ]
+ ],
+ "diagram": null,
+ "media": []
+}

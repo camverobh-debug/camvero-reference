@@ -1,0 +1,71 @@
+{
+ "id": "search",
+ "prog": "pr",
+ "topic": "base",
+ "level": 1,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "البحث الذكي وتنظيم المواد",
+  "g": "تجد أي لقطة في ثوانٍ: بالكلام، بالمحتوى البصري، أو بالـ Metadata.",
+  "p": [
+   "أدوات Media Intelligence في الإصدارات الحديثة تحلل المواد وتسمح بالبحث بلغة طبيعية في لوحة Search: اكتب وصفاً مثل \"شخص يمشي على الشاطئ\" أو ابحث في الكلام المنطوق أو عن لقطات متشابهة بصرياً.",
+   "لا تلغي هذه الأدوات الحاجة للتنظيم. استخدم Labels الألوان: أخضر للقطات المعتمدة، أحمر للمرفوضة، بنفسجي للمواد التي تحتاج تلوين خاص."
+  ],
+  "s": [
+   "حلّل المواد مرة واحدة واترك الجهاز يعمل أثناء الاستراحة.",
+   "استخدم Text-Based Editing: افتح لوحة Text واعمل Transcribe، ثم احذف الكلام من النص فينحذف من التايملاين.",
+   "أنشئ Subclips لأفضل اللحظات (Ctrl+U بعد تحديد In/Out).",
+   "استخدم Search Bins تحفظ نتيجة بحث تتحدث تلقائياً.",
+   "حدد اللقطات المفضلة بعلامة Marker (M) مع ملاحظة."
+  ],
+  "x": "استورد 20 لقطة، ثم جد 5 لقطات بالوصف فقط دون تصفح يدوي. قارن الوقت.",
+  "w": [
+   "الاعتماد على البحث الذكي دون مراجعة: قد يخطئ في التشابه",
+   "حذف المواد غير المستعملة قبل التسليم النهائي"
+  ]
+ },
+ "en": {
+  "t": "Smart search and media organization",
+  "g": "Find any shot in seconds: by speech, by visual content, or by metadata.",
+  "p": [
+   "Media Intelligence analyzes footage and lets you search in natural language in the Search panel: type a description like \"person walking on a beach\", search spoken words, or find visually similar shots.",
+   "These tools do not replace organization. Use color labels: green for approved shots, red for rejected, violet for shots that need special grading."
+  ],
+  "s": [
+   "Analyze media once and let the computer work during your break.",
+   "Use Text-Based Editing: open the Text panel and Transcribe, then delete words in the text and they disappear from the timeline.",
+   "Create subclips for the best moments (Ctrl+U after In/Out).",
+   "Use Search Bins to save a search that updates itself.",
+   "Mark favorites with a Marker (M) and a note."
+  ],
+  "x": "Import 20 shots, then find 5 shots by description only, without browsing. Compare the time.",
+  "w": [
+   "Trusting smart search without checking: similarity can be wrong",
+   "Deleting unused media before final delivery"
+  ]
+ },
+ "keys": [
+  [
+   "Ctrl+U",
+   "Subclip",
+   "Subclip"
+  ],
+  [
+   "M",
+   "Marker",
+   "Marker"
+  ],
+  [
+   "Ctrl+F",
+   "بحث في اللوحة",
+   "Find in panel"
+  ],
+  [
+   "Shift+F",
+   "بحث في التايملاين (حسب إعدادك)",
+   "Find in timeline (depends on setup)"
+  ]
+ ],
+ "diagram": null,
+ "media": []
+}

@@ -1,0 +1,89 @@
+{
+ "id": "tpe",
+ "prog": "pr",
+ "topic": "edit",
+ "level": 1,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "المونتاج من الكيبورد: Three-Point Editing",
+  "g": "تبني تسلسلاً كاملاً من الـ Source Monitor بدون سحب.",
+  "p": [
+   "حدد In و Out في الـ Source، وحدد نقطة واحدة في التايملاين، ثم اضغط , (Insert) أو . (Overwrite). استهدف المسارات بأزرار Source Patching على يسار التايملاين.",
+   "Lift (;) يرفع المقطع ويترك فراغاً، Extract (') يرفعه ويغلق الفراغ. X يحدد مدة اللقطة تحت الرأس تلقائياً."
+  ],
+  "s": [
+   "افتح لقطة في الـ Source (اضغط Shift+2 لتفعيله).",
+   "I و O لتحديد المقطع.",
+   "في التايملاين ضع الرأس، ثم , لإدراجه أو . لكتابته فوق.",
+   "للـ B-roll: فعّل Source Patching على V2، ثم Overwrite.",
+   "استخدم Match Frame (F) لتجد اللقطة الأصلية لأي مقطع."
+  ],
+  "x": "ابنِ تسلسلاً من 15 لقطة B-roll فوق تعليق صوتي دون أن تسحب أي لقطة بالماوس.",
+  "w": [
+   "نسيان استهداف المسار الصحيح فتكتب فوق الحوار"
+  ]
+ },
+ "en": {
+  "t": "Keyboard editing: three-point editing",
+  "g": "Build a full sequence from the Source Monitor without dragging.",
+  "p": [
+   "Set In and Out in the Source, set one point in the timeline, then press , (Insert) or . (Overwrite). Target tracks with the Source Patching buttons on the left of the timeline.",
+   "Lift (;) removes and leaves a gap, Extract (') removes and closes it. X marks the clip under the playhead."
+  ],
+  "s": [
+   "Open a clip in the Source (Shift+2).",
+   "I and O to mark the range.",
+   "In the timeline place the playhead, then , to insert or . to overwrite.",
+   "For B-roll: patch the source to V2, then Overwrite.",
+   "Use Match Frame (F) to find the source of any clip."
+  ],
+  "x": "Build a 15-shot B-roll sequence over a voiceover without dragging a single clip.",
+  "w": [
+   "Forgetting to target the right track and overwriting dialogue"
+  ]
+ },
+ "keys": [
+  [
+   "I / O",
+   "نقطة دخول وخروج",
+   "In / Out"
+  ],
+  [
+   "X",
+   "تحديد اللقطة",
+   "Mark clip"
+  ],
+  [
+   ",",
+   "Insert",
+   "Insert"
+  ],
+  [
+   ".",
+   "Overwrite",
+   "Overwrite"
+  ],
+  [
+   ";",
+   "Lift",
+   "Lift"
+  ],
+  [
+   "'",
+   "Extract",
+   "Extract"
+  ],
+  [
+   "F",
+   "Match Frame",
+   "Match Frame"
+  ],
+  [
+   "Up / Down",
+   "الانتقال بين القطعات",
+   "Previous / next edit"
+  ]
+ ],
+ "diagram": null,
+ "media": []
+}

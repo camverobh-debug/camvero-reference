@@ -1,0 +1,48 @@
+{
+ "id": "noise",
+ "prog": "pr",
+ "topic": "color",
+ "level": 3,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "الضوضاء والحدة والحبيبات",
+  "g": "صورة نظيفة وحادة بلا مبالغة، مع ملمس سينمائي.",
+  "p": [
+   "الضوضاء: بريمير ليس فيه Denoise قوي مثل دافنشي. الخيارات: Median خفيف مع ماسك، Reduce Noise في بعض الإصدارات، أو إضافة Neat Video (الأشهر احترافياً). ضعه أول المؤثرات وقبل أي حدة.",
+   "الحدة: Sharpen في Lumetri (Creative) من 10 إلى 25، أو Unsharp Mask بـ Radius صغير. المبالغة تخلق هالات بيضاء.",
+   "الحبيبات: Noise effect بـ 3 إلى 6% على طبقة تعديل مع Blend Overlay، أو أوفرلي حبيبات حقيقية بـ Blend Overlay أو Soft Light. الحبيبات تخفي الـ Banding في السماء والتدرجات."
+  ],
+  "s": [
+   "Denoise على الكليب أولاً.",
+   "Sharpen خفيف.",
+   "طبقة تعديل في الأعلى: Grain بـ Overlay 30 إلى 50%."
+  ],
+  "x": "لقطة ليلية بـ ISO عالي: نظفها، حدّدها، وأضف حبيبات، وقارن.",
+  "w": [
+   "Denoise بعد Sharpen",
+   "حبيبات قوية تُضغط وتصبح بقعاً في يوتيوب"
+  ]
+ },
+ "en": {
+  "t": "Noise, sharpness and grain",
+  "g": "A clean, sharp image without overdoing it, with a cinematic texture.",
+  "p": [
+   "Noise: Premiere has no denoiser as strong as DaVinci's. Options: light Median with a mask, Reduce Noise in some versions, or the Neat Video plugin (the pro standard). Put it first, before any sharpening.",
+   "Sharpness: Sharpen in Lumetri (Creative) 10 to 25, or Unsharp Mask with a small radius. Overdoing it creates white halos.",
+   "Grain: the Noise effect at 3 to 6% on an adjustment layer with blend Overlay, or a real grain overlay with Overlay or Soft Light. Grain also hides banding in skies and gradients."
+  ],
+  "s": [
+   "Denoise on the clip first.",
+   "Light sharpening.",
+   "A top adjustment layer: grain with Overlay at 30 to 50%."
+  ],
+  "x": "A high-ISO night shot: clean it, sharpen it, add grain, and compare.",
+  "w": [
+   "Denoise after sharpening",
+   "Heavy grain that YouTube compresses into blotches"
+  ]
+ },
+ "keys": [],
+ "diagram": null,
+ "media": []
+}

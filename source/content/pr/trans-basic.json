@@ -1,0 +1,66 @@
+{
+ "id": "trans-basic",
+ "prog": "pr",
+ "topic": "trans",
+ "level": 1,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "الانتقالات الأساسية متى ولماذا",
+  "g": "تعرف متى تستخدم القطع المباشر، ومتى الانتقال، ولماذا.",
+  "p": [
+   "90% من الانتقالات الاحترافية قطعات مباشرة. الانتقال يحمل معنى: Cross Dissolve يعني مرور الزمن، Dip to Black نهاية فصل، Dip to White ذكرى أو صدمة، و Film Dissolve أنعم لأنه يمزج بطريقة خطية.",
+   "الإصدارات الحديثة أضافت مجموعة Film Impact الاحترافية داخل بريمير مباشرة (منذ 26.2)، فيها انتقالات Zoom و Push و Light Leak و Glitch جاهزة. استخدمها بمنطق، لا لمجرد الزينة.",
+   "Morph Cut يخفي القفزات في المقابلات (Jump Cut) بشرط أن تكون الخلفية ثابتة والحركة قليلة. مدته المثالية 6 إلى 12 إطاراً."
+  ],
+  "s": [
+   "Ctrl+D يضيف الانتقال الافتراضي للفيديو، Ctrl+Shift+D للصوت، Shift+D للاثنين على المحدد.",
+   "غيّر الانتقال الافتراضي: كليك يمين عليه في لوحة Effects > Set Selected as Default Transition.",
+   "اضبط المدة الافتراضية: Preferences > Timeline > Video Transition Default Duration = 12 إطاراً.",
+   "للصوت استخدم Constant Power بين المقاطع (2 إلى 4 إطارات) لمنع الطقطقة."
+  ],
+  "x": "افتح مونتاجاً قديماً واحذف كل الانتقالات، ثم أعد إضافة ثلاثة فقط في أماكن لها معنى.",
+  "w": [
+   "استخدام نفس الانتقال المبهرج في كل قطع",
+   "انتقال على لقطة ليس فيها إطارات إضافية (Handles) فيتكرر الإطار الأخير"
+  ]
+ },
+ "en": {
+  "t": "Basic transitions: when and why",
+  "g": "Know when to use a straight cut, when to use a transition, and why.",
+  "p": [
+   "90% of professional transitions are straight cuts. A transition carries meaning: Cross Dissolve means time passing, Dip to Black ends a chapter, Dip to White means memory or shock, and Film Dissolve blends more naturally because it mixes linearly.",
+   "Recent versions bundle the professional Film Impact set directly in Premiere (since 26.2), with ready Zoom, Push, Light Leak and Glitch transitions. Use them with intent, not decoration.",
+   "Morph Cut hides jump cuts in interviews, if the background is static and motion is small. The ideal length is 6 to 12 frames."
+  ],
+  "s": [
+   "Ctrl+D adds the default video transition, Ctrl+Shift+D audio, Shift+D both on the selection.",
+   "Change the default: right-click it in Effects > Set Selected as Default Transition.",
+   "Set the default duration: Preferences > Timeline > Video Transition Default Duration = 12 frames.",
+   "For audio use Constant Power between clips (2 to 4 frames) to avoid clicks."
+  ],
+  "x": "Open an old edit, delete every transition, then add back only three in places where they mean something.",
+  "w": [
+   "Using the same flashy transition on every cut",
+   "A transition on a clip with no handles, so the last frame repeats"
+  ]
+ },
+ "keys": [
+  [
+   "Ctrl+D",
+   "انتقال فيديو افتراضي",
+   "Default video transition"
+  ],
+  [
+   "Ctrl+Shift+D",
+   "انتقال صوت افتراضي",
+   "Default audio transition"
+  ],
+  [
+   "Shift+D",
+   "انتقال للمحدد",
+   "Transition on selection"
+  ]
+ ],
+ "diagram": "xfade",
+ "media": []
+}

@@ -1,0 +1,61 @@
+{
+ "id": "masks",
+ "prog": "pr",
+ "topic": "mask",
+ "level": 2,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "الماسكات: الأشكال، القلم، والريش",
+  "g": "تعزل أي منطقة في الكادر بدقة وتتحكم بحوافها.",
+  "p": [
+   "كل مؤثر في بريمير يقبل ماسك: Ellipse، 4-Point Polygon، أو Pen (الأدوات أعيد تصميمها في الإصدارات الحديثة لتعمل مباشرة في الشاشة). الماسك على Opacity يقص الطبقة، والماسك على Lumetri يحدد أين يعمل التلوين، وهذا هو بديل Power Windows في دافنشي.",
+   "خصائص الماسك: Mask Feather (نعومة الحافة)، Mask Opacity، Mask Expansion (تكبير أو تصغير)، و Inverted لعكس التحديد. يمكنك جمع عدة ماسكات على نفس المؤثر بأوضاع Add و Subtract و Intersect."
+  ],
+  "s": [
+   "أضف Gaussian Blur على لقطة، ثم اضغط أيقونة الإهليلج تحته في Effect Controls.",
+   "اسحب نقاط الماسك في الشاشة، ثم اجعل Feather = 40.",
+   "فعّل Inverted ليصبح التمويه على كل شيء ما عدا المنطقة.",
+   "أضف ماسك ثانٍ بـ Pen وغيّر Mode إلى Subtract لاستثناء منطقة.",
+   "للمسارات المعقدة استخدم Pen: نقرة لنقطة حادة، سحب لنقطة منحنية."
+  ],
+  "x": "اعمل Vignette يدوياً بماسك على Lumetri Exposure -1 معكوس مع Feather 300، وقارنه بـ Vignette الجاهز.",
+  "w": [
+   "Feather قليل جداً فتظهر الحافة",
+   "نسيان أن ماسك Opacity يقص الصورة بينما ماسك المؤثر يحدد المنطقة فقط"
+  ]
+ },
+ "en": {
+  "t": "Masks: shapes, pen and feather",
+  "g": "Isolate any area of the frame precisely and control its edges.",
+  "p": [
+   "Every effect in Premiere accepts a mask: Ellipse, 4-Point Polygon, or Pen (redesigned in recent versions to work directly in the monitor). A mask on Opacity cuts the layer, and a mask on Lumetri defines where the grade works, which is the equivalent of Power Windows in DaVinci.",
+   "Mask properties: Mask Feather (edge softness), Mask Opacity, Mask Expansion, and Inverted. You can combine several masks on one effect with Add, Subtract and Intersect modes."
+  ],
+  "s": [
+   "Add Gaussian Blur to a clip, then click the ellipse icon under it in Effect Controls.",
+   "Drag the mask points in the monitor and set Feather = 40.",
+   "Enable Inverted so the blur affects everything except that area.",
+   "Add a second Pen mask and set Mode to Subtract to exclude an area.",
+   "For complex paths use the Pen: click for a sharp point, drag for a curved one."
+  ],
+  "x": "Make a manual vignette with an inverted mask on Lumetri Exposure -1 with Feather 300, and compare it to the built-in Vignette.",
+  "w": [
+   "Feather too small so the edge shows",
+   "Forgetting that an Opacity mask cuts the image while an effect mask only defines the area"
+  ]
+ },
+ "keys": [
+  [
+   "P",
+   "Pen",
+   "Pen"
+  ],
+  [
+   "Ctrl+Z",
+   "تراجع",
+   "Undo"
+  ]
+ ],
+ "diagram": "mask",
+ "media": []
+}

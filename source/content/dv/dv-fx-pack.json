@@ -1,0 +1,44 @@
+{
+ "id": "dv-fx-pack",
+ "prog": "dv",
+ "topic": "fx",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "المؤثرات الأكثر طلباً في دافنشي",
+  "g": "كل ما يطلبه العملاء بوصفة جاهزة.",
+  "p": [
+   "المكتبة فيها وصفات: Camera Shake، Glitch، VHS، Text Behind Subject، Freeze Frame للتعريف، Clone، Sky Replacement، Blur الوجه المتتبع، Object Removal، Film Look، و Stabilization.",
+   "Text Behind Subject في دافنشي: انسخ اللقطة فوق النص، وفي Color على النسخة Magic Mask مع Alpha Output، فيظهر النص خلفه."
+  ],
+  "s": [
+   "افتح المكتبة وفلتر حسب المجموعة.",
+   "نفّذ وصفة من كل مجموعة.",
+   "احفظ النتائج كـ PowerGrade أو Macro."
+  ],
+  "x": "فيديو استعراضي 30 ثانية بستة مؤثرات.",
+  "w": [
+   "نسيان Alpha Output في الماسك فلا تظهر الشفافية"
+  ]
+ },
+ "en": {
+  "t": "The most requested effects in DaVinci",
+  "g": "Everything clients ask for, with a ready recipe.",
+  "p": [
+   "The library has recipes for: Camera Shake, Glitch, VHS, Text Behind Subject, Freeze Frame intro, Clone, Sky Replacement, tracked face blur, Object Removal, Film Look, and Stabilization.",
+   "Text Behind Subject in DaVinci: copy the shot above the text, and on the copy in Color add a Magic Mask with Alpha Output, so the text appears behind the person."
+  ],
+  "s": [
+   "Open the library and filter by group.",
+   "Do one recipe from each group.",
+   "Save the results as PowerGrades or Macros."
+  ],
+  "x": "A 30-second showcase with six effects.",
+  "w": [
+   "Forgetting Alpha Output on the mask so transparency never appears"
+  ]
+ },
+ "keys": [],
+ "diagram": null,
+ "media": []
+}

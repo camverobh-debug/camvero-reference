@@ -1,0 +1,74 @@
+{
+ "id": "dv-setup",
+ "prog": "dv",
+ "topic": "base",
+ "level": 1,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "إعداد المشروع وقاعدة البيانات والكاش",
+  "g": "مشروع سريع ومنظم لا يضيع منه شيء، ويتسلّم لزميل دون مشاكل.",
+  "p": [
+   "دافنشي يحفظ المشاريع في قاعدة بيانات (Project Library) وليس كملفات منفصلة. اعمل Export Project (.drp) نسخة احتياطية لكل مشروع مهم، واستخدم Project Archive عند التسليم.",
+   "قبل أي شيء: Project Settings (Shift+9). Master Settings لدقة التايملاين وعدد الإطارات (لا يتغير عدد الإطارات بعد إضافة لقطات)، و Color Management، و Image Scaling.",
+   "الأداء: Optimized Media و Proxy للقطات الثقيلة، و Render Cache: Smart حتى يعمل الرندر الخلفي للمؤثرات الثقيلة تلقائياً."
+  ],
+  "s": [
+   "أنشئ هيكل المجلدات من القوالب، وأضف مجلد CACHE على أسرع SSD.",
+   "Preferences > Media Storage: ضع مجلد الكاش على SSD.",
+   "Project Settings > Master Settings: الدقة وعدد الإطارات قبل إضافة أي لقطة.",
+   "Master Settings > Optimized Media and Render Cache: Proxy بصيغة ProRes Proxy أو DNxHR LB، Render Cache Format مماثل.",
+   "Playback > Render Cache > Smart.",
+   "للقطات 4K و LOG: كليك يمين > Generate Proxy Media، وبدّل بها من Playback > Proxy Handling.",
+   "Preferences > Project Save and Load: Live Save و Project Backups كل 10 دقائق."
+  ],
+  "x": "أنشئ مشروعاً جديداً بالإعدادات كاملة، ثم صدّره .drp واستورده على جهاز آخر أو حساب آخر.",
+  "w": [
+   "تغيير عدد الإطارات بعد المونتاج (غير ممكن في التايملاين الرئيسي)",
+   "الكاش على قرص النظام الممتلئ",
+   "عدم تفعيل Live Save"
+  ]
+ },
+ "en": {
+  "t": "Project setup, database and cache",
+  "g": "A fast, organized project that never loses anything and can be handed off cleanly.",
+  "p": [
+   "Resolve stores projects in a database (Project Library), not as separate files. Export a .drp backup of every important project, and use Project Archive for handoff.",
+   "First of all: Project Settings (Shift+9). Master Settings for timeline resolution and frame rate (the frame rate cannot change after clips are added), Color Management, and Image Scaling.",
+   "Performance: Optimized Media and Proxies for heavy footage, and Render Cache: Smart so heavy effects render in the background automatically."
+  ],
+  "s": [
+   "Create the folder structure from Templates and add a CACHE folder on your fastest SSD.",
+   "Preferences > Media Storage: put the cache folder on the SSD.",
+   "Project Settings > Master Settings: resolution and frame rate before adding any clip.",
+   "Master Settings > Optimized Media and Render Cache: ProRes Proxy or DNxHR LB proxies, with a matching render cache format.",
+   "Playback > Render Cache > Smart.",
+   "For 4K and LOG: right-click > Generate Proxy Media, and switch via Playback > Proxy Handling.",
+   "Preferences > Project Save and Load: Live Save and Project Backups every 10 minutes."
+  ],
+  "x": "Create a new project with full settings, then export it as .drp and import it on another machine or account.",
+  "w": [
+   "Changing frame rate after editing (not possible in the main timeline)",
+   "Cache on a full system drive",
+   "Not enabling Live Save"
+  ]
+ },
+ "keys": [
+  [
+   "Shift+9",
+   "إعدادات المشروع",
+   "Project Settings"
+  ],
+  [
+   "Ctrl+S",
+   "حفظ",
+   "Save"
+  ],
+  [
+   "Ctrl+I",
+   "استيراد",
+   "Import"
+  ]
+ ],
+ "diagram": "folders",
+ "media": []
+}

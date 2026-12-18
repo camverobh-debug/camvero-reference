@@ -1,0 +1,59 @@
+{
+ "id": "trans-custom",
+ "prog": "pr",
+ "topic": "trans",
+ "level": 1,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "انتقالات مخصصة: Whip و Zoom و Glitch و Light Leak",
+  "g": "تصنع انتقالاتك بيدك بطبقات التعديل، فتتحكم في كل إطار.",
+  "p": [
+   "أي انتقال احترافي يُبنى على طبقة تعديل Adjustment Layer فوق القطع، مدتها 8 إلى 12 إطاراً مقسومة نصفين على جانبي القطع. هكذا يمكنك نسخه وتعديله في أي مكان.",
+   "المكوّن السري هو Motion Blur: مؤثر Transform داخل بريمير يحتوي Shutter Angle. ألغِ Use Composition's Shutter Angle واجعل الزاوية 180 إلى 360."
+  ],
+  "s": [
+   "انظر الوصفات التفصيلية في مكتبة المؤثرات: Whip Pan، Zoom In Punch، Glitch RGB، Light Leak، Spin.",
+   "Whip Pan: طبقة تعديل + Transform: Position X من 960 إلى 3000 بنهاية اللقطة الأولى، ومن -1000 إلى 960 ببداية الثانية، مع Shutter 360 و Mirror Edges عبر مؤثر Offset أو Replicate.",
+   "Zoom: طبقة تعديل + Transform Scale من 100 إلى 250 في 6 إطارات، ثم في اللقطة الثانية من 250 إلى 100، مع Ease.",
+   "احفظ كل انتقال كـ Preset: كليك يمين على المؤثرات في Effect Controls > Save Preset > اختر Anchor to In Point."
+  ],
+  "x": "اصنع انتقال Whip و Zoom واحفظهما Presets، واستخدمهما في فيديو 20 ثانية على إيقاع موسيقي.",
+  "w": [
+   "نسيان Motion Blur فيظهر الانتقال رخيصاً",
+   "ترك حواف سوداء: استخدم Mirror Edges أو كبّر قليلاً"
+  ]
+ },
+ "en": {
+  "t": "Custom transitions: Whip, Zoom, Glitch and Light Leak",
+  "g": "Build your own transitions with adjustment layers and control every frame.",
+  "p": [
+   "Every pro transition is built on an Adjustment Layer over the cut, 8 to 12 frames long, split across both sides of the cut. That way you can copy and adjust it anywhere.",
+   "The secret ingredient is motion blur: the Transform effect in Premiere has a Shutter Angle. Uncheck Use Composition's Shutter Angle and set 180 to 360."
+  ],
+  "s": [
+   "See the detailed recipes in the Effects library: Whip Pan, Zoom Punch, Glitch RGB, Light Leak, Spin.",
+   "Whip Pan: adjustment layer + Transform: Position X from 960 to 3000 at the end of clip A, and from -1000 to 960 at the start of clip B, with Shutter 360 and mirrored edges via Offset or Replicate.",
+   "Zoom: adjustment layer + Transform Scale 100 to 250 in 6 frames, then 250 to 100 on clip B, with easing.",
+   "Save each transition as a preset: right-click the effects in Effect Controls > Save Preset > Anchor to In Point."
+  ],
+  "x": "Build a Whip and a Zoom transition, save both as presets, and use them in a 20-second video cut to music.",
+  "w": [
+   "Forgetting motion blur so the transition looks cheap",
+   "Leaving black edges: mirror the edges or scale up slightly"
+  ]
+ },
+ "keys": [
+  [
+   "Ctrl+Alt+V",
+   "لصق الخصائص",
+   "Paste attributes"
+  ],
+  [
+   "Alt+سحب",
+   "نسخ طبقة التعديل",
+   "Duplicate adjustment layer"
+  ]
+ ],
+ "diagram": "whip",
+ "media": []
+}

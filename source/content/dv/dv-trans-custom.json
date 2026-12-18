@@ -1,0 +1,58 @@
+{
+ "id": "dv-trans-custom",
+ "prog": "dv",
+ "topic": "trans",
+ "level": 1,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "انتقالات مخصصة: Whip و Zoom و Glitch بـ Fusion",
+  "g": "تبني انتقالاتك وتحفظها لتستخدمها في كل مشروع.",
+  "p": [
+   "أنظف طريقة: Adjustment Clip فوق القطع (من Effects > Effects)، ثم افتحه في Fusion وأضف Transform مع Motion Blur من تبويب Settings. أو استخدم Fusion Transitions الجاهزة وعدّلها.",
+   "احفظ ما تصنعه كـ Macro أو Template في Fusion ليظهر في Effects Library."
+  ],
+  "s": [
+   "ضع Adjustment Clip مدته 10 إطارات على القطع.",
+   "افتحه في Fusion (Shift+5 مع الرأس عليه).",
+   "أضف Transform بين MediaIn و MediaOut.",
+   "Center X من 0.5 إلى 1.5 بمنحنى Ease In، وفي Settings فعّل Motion Blur و Quality 8.",
+   "Zoom: نفس الفكرة على Size من 1 إلى 2.5.",
+   "احفظ: حدد العقد > كليك يمين > Macro > Create Macro."
+  ],
+  "x": "Whip و Zoom محفوظين كـ Macro ومستخدمين في فيديو 20 ثانية.",
+  "w": [
+   "نسيان Motion Blur",
+   "حواف سوداء: استخدم Edges: Mirror في Transform"
+  ]
+ },
+ "en": {
+  "t": "Custom transitions: Whip, Zoom and Glitch with Fusion",
+  "g": "Build your own transitions and save them for every project.",
+  "p": [
+   "The cleanest way: an Adjustment Clip over the cut (from Effects > Effects), then open it in Fusion and add a Transform with Motion Blur from the Settings tab. Or use the ready Fusion Transitions and adjust them.",
+   "Save what you make as a Macro or Template in Fusion so it appears in the Effects Library."
+  ],
+  "s": [
+   "Put a 10-frame Adjustment Clip on the cut.",
+   "Open it in Fusion (Shift+5 with the playhead on it).",
+   "Add a Transform between MediaIn and MediaOut.",
+   "Center X from 0.5 to 1.5 with Ease In, and in Settings enable Motion Blur with Quality 8.",
+   "Zoom: the same idea on Size from 1 to 2.5.",
+   "Save: select the nodes > right-click > Macro > Create Macro."
+  ],
+  "x": "Whip and Zoom saved as macros and used in a 20-second video.",
+  "w": [
+   "Forgetting motion blur",
+   "Black edges: use Edges: Mirror in Transform"
+  ]
+ },
+ "keys": [
+  [
+   "Shift+5",
+   "صفحة Fusion",
+   "Fusion page"
+  ]
+ ],
+ "diagram": "whip",
+ "media": []
+}

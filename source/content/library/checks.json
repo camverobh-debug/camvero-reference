@@ -1,0 +1,268 @@
+{
+ "pr": [
+  {
+   "id": "setup",
+   "n": [
+    "بداية المشروع",
+    "Project start"
+   ],
+   "i": [
+    [
+     "هيكل المجلدات جاهز",
+     "Folder structure ready"
+    ],
+    [
+     "Scratch Disks داخل مجلد المشروع",
+     "Scratch disks inside the project folder"
+    ],
+    [
+     "Auto Save كل 5 دقائق",
+     "Auto Save every 5 minutes"
+    ],
+    [
+     "Proxies للقطات الثقيلة",
+     "Proxies for heavy footage"
+    ],
+    [
+     "إعداد الألوان في Sequence Settings صحيح",
+     "Color setup in Sequence Settings is correct"
+    ],
+    [
+     "اللقطات LOG مكتشفة بشكل صحيح",
+     "LOG clips detected correctly"
+    ],
+    [
+     "الـ Bins مرتبة ومسماة",
+     "Bins organized and named"
+    ],
+    [
+     "الموسيقى مرخصة",
+     "Music licensed"
+    ]
+   ]
+  },
+  {
+   "id": "color",
+   "n": [
+    "جلسة التلوين",
+    "Grading session"
+   ],
+   "i": [
+    [
+     "الشاشة معايرة والسطوع التلقائي مطفأ",
+     "Screen calibrated and auto-brightness off"
+    ],
+    [
+     "إضاءة الغرفة خافتة ومحايدة",
+     "Room light dim and neutral"
+    ],
+    [
+     "السكوبات مفتوحة",
+     "Scopes open"
+    ],
+    [
+     "اللقطة البطلة ملونة أولاً",
+     "Hero shot graded first"
+    ],
+    [
+     "الأسود والأبيض ضمن 0 إلى 100",
+     "Blacks and whites within 0 to 100"
+    ],
+    [
+     "البشرة على الخط",
+     "Skin on the line"
+    ],
+    [
+     "المشهد متطابق بالتشغيل",
+     "Scene matched in playback"
+    ],
+    [
+     "اللوك على مستوى Sequence أو طبقة تعديل",
+     "Look at Sequence level or on an adjustment layer"
+    ],
+    [
+     "لا LUT تحويل مضاعف",
+     "No double conversion LUT"
+    ],
+    [
+     "مقارنة قبل وبعد",
+     "Before and after compared"
+    ]
+   ]
+  },
+  {
+   "id": "qc",
+   "n": [
+    "الفحص قبل التسليم",
+    "Pre-delivery QC"
+   ],
+   "i": [
+    [
+     "شوهد كاملاً بالصوت فقط",
+     "Watched fully with sound only"
+    ],
+    [
+     "شوهد كاملاً بلا صوت",
+     "Watched fully muted"
+    ],
+    [
+     "شوهد على الجوال",
+     "Watched on a phone"
+    ],
+    [
+     "لا إطارات سوداء أو فلاش بين القطعات",
+     "No black frames or flashes between cuts"
+    ],
+    [
+     "لا فراغات في التايملاين",
+     "No gaps in the timeline"
+    ],
+    [
+     "الترجمة مراجعة إملائياً",
+     "Captions proofread"
+    ],
+    [
+     "الأسماء والعناوين صحيحة",
+     "Names and titles correct"
+    ],
+    [
+     "الصوت -14 LUFS والذروة -1",
+     "Audio -14 LUFS and peak -1"
+    ],
+    [
+     "الألوان متطابقة بين اللقطات",
+     "Colors matched between shots"
+    ],
+    [
+     "الثانية الأولى تشد المشاهد",
+     "The first second hooks the viewer"
+    ],
+    [
+     "الصورة المصغرة جاهزة",
+     "Thumbnail ready"
+    ],
+    [
+     "الماستر مؤرشف",
+     "Master archived"
+    ]
+   ]
+  }
+ ],
+ "dv": [
+  {
+   "id": "setup",
+   "n": [
+    "بداية المشروع",
+    "Project start"
+   ],
+   "i": [
+    [
+     "هيكل المجلدات وكاش على SSD",
+     "Folder structure and cache on SSD"
+    ],
+    [
+     "Master Settings: الدقة وعدد الإطارات",
+     "Master Settings: resolution and frame rate"
+    ],
+    [
+     "Color Management: RCM و DWG",
+     "Color Management: RCM and DWG"
+    ],
+    [
+     "Input Color Space لكل كاميرا",
+     "Input Color Space per camera"
+    ],
+    [
+     "Proxy للقطات الثقيلة",
+     "Proxies for heavy footage"
+    ],
+    [
+     "Live Save و Backups",
+     "Live Save and backups"
+    ]
+   ]
+  },
+  {
+   "id": "color",
+   "n": [
+    "جلسة التلوين",
+    "Grading session"
+   ],
+   "i": [
+    [
+     "الشاشة معايرة",
+     "Display calibrated"
+    ],
+    [
+     "السكوبات مفتوحة",
+     "Scopes open"
+    ],
+    [
+     "شجرة العقد المعتمدة",
+     "Approved node tree"
+    ],
+    [
+     "البشرة على الخط",
+     "Skin on the line"
+    ],
+    [
+     "المشهد متطابق بالتشغيل",
+     "Scene matched in playback"
+    ],
+    [
+     "اللوك في Post-Clip",
+     "Look in Post-Clip"
+    ],
+    [
+     "لا تحويل مزدوج",
+     "No double conversion"
+    ],
+    [
+     "NR في أول عقدة",
+     "NR in the first node"
+    ]
+   ]
+  },
+  {
+   "id": "qc",
+   "n": [
+    "الفحص قبل التسليم",
+    "Pre-delivery QC"
+   ],
+   "i": [
+    [
+     "بالصوت فقط",
+     "Sound only pass"
+    ],
+    [
+     "بلا صوت",
+     "Muted pass"
+    ],
+    [
+     "على الجوال",
+     "On a phone"
+    ],
+    [
+     "لا إطارات سوداء",
+     "No black frames"
+    ],
+    [
+     "الترجمة مدققة",
+     "Captions proofread"
+    ],
+    [
+     "-14 LUFS و -1 TP",
+     "-14 LUFS and -1 TP"
+    ],
+    [
+     "Color Space Tag صحيح",
+     "Correct color space tag"
+    ],
+    [
+     "Project Archive محفوظ",
+     "Project archive saved"
+    ]
+   ]
+  }
+ ]
+}

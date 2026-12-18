@@ -1,0 +1,58 @@
+{
+ "id": "captions",
+ "prog": "pr",
+ "topic": "text",
+ "level": 2,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "الترجمة والكابشن المتحرك",
+  "g": "ترجمة دقيقة بنقرة، وكابشن متحرك كلمة بكلمة يرفع مدة المشاهدة.",
+  "p": [
+   "80% من مشاهدات السوشال بدون صوت. الترجمة ليست إضافة، هي جزء من المونتاج.",
+   "Speech to Text في بريمير يحوّل الكلام إلى نص بلغات كثيرة منها العربية، ثم Create Captions يحوله إلى مسار ترجمة. Translate Captions يترجم المسار للغات أخرى.",
+   "الكابشن المتحرك: كلمة أو كلمتان على الشاشة، الكلمة الحالية بلون الهوية، في منتصف الثلث السفلي فوق منطقة أزرار المنصة."
+  ],
+  "s": [
+   "Window > Text > Transcript > Transcribe، واختر اللغة.",
+   "صحح الأخطاء في النص قبل إنشاء الترجمة.",
+   "Create Captions: Maximum length 32 حرفاً، Lines: Single للريلز و Double ليوتيوب، Minimum duration 1 ثانية.",
+   "اختر شكل الترجمة من Properties واحفظه Track Style لتطبيقه على كل المقاطع.",
+   "للكلمة بكلمة: اختصر طول السطر إلى 12 إلى 15 حرفاً، ولوّن الكلمة المهمة يدوياً.",
+   "ترجم: Captions > Translate واختر اللغة الثانية لمسار مستقل.",
+   "صدّر: Burn Captions Into Video للريلز، أو Sidecar SRT ليوتيوب."
+  ],
+  "x": "فرّغ مقطع كلام 60 ثانية، اصنع ترجمة عربية كلمة بكلمة، ومسار إنجليزي مترجم.",
+  "w": [
+   "ترجمة بلا تدقيق إملائي",
+   "ترجمة فوق أزرار المنصة",
+   "سطرين طويلين في الريلز"
+  ]
+ },
+ "en": {
+  "t": "Captions and animated subtitles",
+  "g": "Accurate captions in one click, and word-by-word animated captions that raise watch time.",
+  "p": [
+   "80% of social views are muted. Captions are not an extra, they are part of the edit.",
+   "Speech to Text in Premiere converts speech to text in many languages including Arabic, then Create Captions turns it into a caption track. Translate Captions translates the track to other languages.",
+   "Animated captions: one or two words on screen, the current word in your brand color, centered in the lower third above the platform buttons."
+  ],
+  "s": [
+   "Window > Text > Transcript > Transcribe, and choose the language.",
+   "Fix errors in the text before creating captions.",
+   "Create Captions: Maximum length 32 characters, Lines: Single for Reels and Double for YouTube, Minimum duration 1 second.",
+   "Choose the caption look in Properties and save it as a Track Style to apply to all segments.",
+   "For word by word: shorten the line to 12 to 15 characters and color the key word manually.",
+   "Translate: Captions > Translate and choose the second language for a separate track.",
+   "Export: Burn Captions Into Video for Reels, or a sidecar SRT for YouTube."
+  ],
+  "x": "Transcribe a 60-second talk, make Arabic word-by-word captions, and a translated English track.",
+  "w": [
+   "Captions without proofreading",
+   "Captions over the platform buttons",
+   "Two long lines in Reels"
+  ]
+ },
+ "keys": [],
+ "diagram": "safe",
+ "media": []
+}

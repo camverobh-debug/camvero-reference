@@ -1,0 +1,60 @@
+{
+ "id": "cm",
+ "prog": "pr",
+ "topic": "color",
+ "level": 2,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "إدارة الألوان: الأساس الذي يبنى عليه كل شيء",
+  "g": "تفهم رحلة اللون من الكاميرا إلى الشاشة إلى المنصة، وتضبطها مرة واحدة صحيحة.",
+  "p": [
+   "كل صورة لها مساحة لونية (Gamut: كم لوناً) ومنحنى نقل (Gamma أو Transfer: كيف توزع الإضاءة). لقطات LOG مثل S-Log3 و V-Log و C-Log3 و Apple Log تبدو باهتة لأن منحناها مضغوط لحفظ أكبر مدى ديناميكي، وتحتاج تحويلاً إلى Rec.709 للعرض.",
+   "بريمير الحديث فيه إدارة ألوان على مستوى التسلسل: في Sequence Settings > Color تختار إعداد الألوان (Color Setup)، ومساحة العمل Working Color Space، ومساحة الإخراج Output. الإعداد الموصى به للقطات LOG و RAW هو الإعداد ذو المدى الواسع Wide Gamut مع إخراج Rec.709 للـ SDR، مع تفعيل اكتشاف LOG التلقائي و Tone Mapping.",
+   "للقطة معينة: كليك يمين > Modify > Interpret Footage > Color Management، وغيّر Color Space Override إذا لم يكتشف البرنامج نوعها، أو استخدم LUT التحويل من الشركة المصنعة كـ Input LUT.",
+   "مشكلة الماك الشهيرة: الفيديو يبدو أفتح بعد التصدير في QuickTime والمتصفحات. السبب اختلاف Gamma 2.4 و 1.96. تأكد أن Display Color Management مفعل في Preferences، واعرف أن المشاهد على الماك سيرى الصورة أفتح قليلاً. لا تصحح بشكل عشوائي.",
+   "ملاحظة على الأسماء: أسماء الخيارات تتغير بين الإصدارات قليلاً. ابحث عن المفاهيم: مساحة عمل واسعة، إخراج Rec.709 أو Rec.2100، اكتشاف LOG، Tone Mapping."
+  ],
+  "s": [
+   "افتح Sequence > Sequence Settings > Color.",
+   "اختر إعداد Wide Gamut مع إخراج SDR Rec.709 للمشاريع التي فيها LOG أو RAW، أو Direct Rec.709 إذا كانت كل اللقطات Rec.709 عادية (الجوال العادي).",
+   "فعّل Auto Detect Log و Auto Tone Map.",
+   "تحقق من لقطة LOG: كليك يمين > Modify > Interpret Footage، تأكد من المساحة المكتشفة.",
+   "في Preferences فعّل Display Color Management.",
+   "اختبر: صدّر 10 ثوانٍ وافتحها على الجوال والماك والويندوز."
+  ],
+  "x": "استورد لقطة LOG، وقارن 3 طرق: إدارة الألوان التلقائية، LUT الشركة يدوياً، والتصحيح اليدوي بلا تحويل. لاحظ أيها يحافظ على الإضاءة العالية.",
+  "w": [
+   "وضع LUT تحويل فوق لقطة حولها البرنامج تلقائياً، فيصبح التحويل مضاعفاً ومحروقاً",
+   "التلوين على شاشة لابتوب بسطوع تلقائي",
+   "تصحيح الصورة لتبدو جيدة في QuickTime فقط"
+  ]
+ },
+ "en": {
+  "t": "Color management: the foundation of everything",
+  "g": "Understand the journey of color from camera to screen to platform, and set it correctly once.",
+  "p": [
+   "Every image has a color space (gamut: how many colors) and a transfer curve (gamma: how brightness is distributed). LOG footage like S-Log3, V-Log, C-Log3 and Apple Log looks flat because its curve is compressed to keep maximum dynamic range, and needs conversion to Rec.709 for viewing.",
+   "Modern Premiere has sequence-level color management: in Sequence Settings > Color you choose the Color Setup, the Working Color Space, and the Output. For LOG and RAW footage the recommended setup is a Wide Gamut working space with Rec.709 SDR output, with automatic LOG detection and tone mapping enabled.",
+   "For a specific clip: right-click > Modify > Interpret Footage > Color Management, and change the Color Space Override if Premiere did not detect it, or use the manufacturer's conversion LUT as an Input LUT.",
+   "The famous Mac issue: video looks lighter after export in QuickTime and browsers. The cause is the 2.4 vs 1.96 gamma difference. Make sure Display Color Management is enabled in Preferences, and know Mac viewers will see the image slightly lighter. Do not correct randomly.",
+   "About names: option names change slightly between versions. Look for the concepts: wide working space, Rec.709 or Rec.2100 output, LOG detection, tone mapping."
+  ],
+  "s": [
+   "Open Sequence > Sequence Settings > Color.",
+   "Choose a Wide Gamut setup with SDR Rec.709 output for projects with LOG or RAW, or Direct Rec.709 if all footage is normal Rec.709 (a regular phone).",
+   "Enable automatic LOG detection and tone mapping.",
+   "Check a LOG clip: right-click > Modify > Interpret Footage, and verify the detected space.",
+   "In Preferences enable Display Color Management.",
+   "Test: export 10 seconds and view it on a phone, a Mac and a Windows PC."
+  ],
+  "x": "Import a LOG clip and compare 3 methods: automatic color management, the manufacturer LUT by hand, and manual correction without conversion. Note which one preserves highlights.",
+  "w": [
+   "Adding a conversion LUT on a clip Premiere already converted, doubling the transform and burning the image",
+   "Grading on a laptop with auto-brightness",
+   "Correcting the image to look good only in QuickTime"
+  ]
+ },
+ "keys": [],
+ "diagram": "cm",
+ "media": []
+}

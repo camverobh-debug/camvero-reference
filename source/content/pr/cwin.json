@@ -1,0 +1,58 @@
+{
+ "id": "cwin",
+ "prog": "pr",
+ "topic": "color",
+ "level": 3,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "التلوين بالماسكات: إعادة الإضاءة وتوجيه العين",
+  "g": "تعيد إضاءة المشهد بعد التصوير: تفتح الوجه، تعتم الأطراف، وتصنع تدرج سماء، وكل ذلك متتبع.",
+  "p": [
+   "في دافنشي تسمى Power Windows، وفي بريمير هي ماسكات على نسخة Lumetri منفصلة. الفكرة السينمائية: العين تذهب إلى الأفتح والأكثر تبايناً والأكثر تشبعاً في الكادر. استخدم ذلك لتوجيه المشاهد.",
+   "الوصفات الأساسية: (1) Face Light: Ellipse على الوجه، Feather 80 إلى 150، Exposure +0.3 و Contrast +5. (2) Background Dim: نفس الماسك معكوس، Exposure -0.4 وتشبع 85. (3) Sky Gradient: Pen Mask رباعي على السماء بـ Feather كبير جداً، Highlights -30 و Temperature -10. (4) Eye Light: ماسك صغير على العينين، Sharpen +15 و Exposure +0.15.",
+   "كل ماسك يجب أن يُتتبع إذا تحركت الكاميرا أو الشخص، وأن يكون أثره غير ملاحظ: إذا رأيت حافة الماسك فقد بالغت.",
+   "في Color Mode يمكن الجمع بين الأدوات العامة وأقنعة الكائنات، ومع الإصدارات الحديثة يقوم Object Mask بعزل الشخص كاملاً لتطبيق تصحيح عليه وحده."
+  ],
+  "s": [
+   "أضف نسخة Lumetri باسم 07 FACE LIGHT.",
+   "ارسم Ellipse على الوجه، Feather 120، Expansion 20.",
+   "Exposure +0.3، ثم Track Forward و Backward.",
+   "انسخ النسخة باسم 07b BG DIM وفعّل Inverted و Exposure -0.4.",
+   "نسخة 07c SKY: Pen Mask على السماء بـ Feather 250، Highlights -30.",
+   "فعّل وعطّل (fx) لترى الفرق، يجب أن يكون الفرق محسوساً لا مرئياً."
+  ],
+  "x": "خذ مقابلة مضاءة بشكل مسطح، واصنع لها إضاءة سينمائية: وجه أفتح، خلفية أغمق، وتدرج على الجدار.",
+  "w": [
+   "Feather صغير تظهر معه حافة الماسك",
+   "نسيان التتبع فيبقى الضوء ثابتاً والشخص يتحرك",
+   "تعتيم الخلفية حتى تختفي تفاصيلها"
+  ]
+ },
+ "en": {
+  "t": "Grading with masks: relighting and guiding the eye",
+  "g": "Relight the scene after the shoot: open the face, darken the edges, add a sky gradient, all tracked.",
+  "p": [
+   "In DaVinci these are Power Windows. In Premiere they are masks on a separate Lumetri instance. The cinematic idea: the eye goes to the brightest, most contrasted and most saturated part of the frame. Use that to guide the viewer.",
+   "The core recipes: (1) Face Light: ellipse on the face, Feather 80 to 150, Exposure +0.3 and Contrast +5. (2) Background Dim: the same mask inverted, Exposure -0.4 and saturation 85. (3) Sky Gradient: a four-point Pen Mask on the sky with very large feather, Highlights -30 and Temperature -10. (4) Eye Light: a small mask on the eyes, Sharpen +15 and Exposure +0.15.",
+   "Every mask must be tracked if the camera or person moves, and its effect must go unnoticed: if you can see the mask edge, you overdid it.",
+   "In Color Mode you can combine the global tools with object masks, and in recent versions Object Mask isolates the whole person to correct them alone."
+  ],
+  "s": [
+   "Add a Lumetri instance named 07 FACE LIGHT.",
+   "Draw an ellipse on the face, Feather 120, Expansion 20.",
+   "Exposure +0.3, then Track Forward and Backward.",
+   "Duplicate it as 07b BG DIM, enable Inverted and Exposure -0.4.",
+   "Instance 07c SKY: Pen Mask on the sky with Feather 250, Highlights -30.",
+   "Toggle fx on and off to see the difference: it should be felt, not seen."
+  ],
+  "x": "Take a flatly lit interview and give it cinematic lighting: a brighter face, a darker background and a gradient on the wall.",
+  "w": [
+   "Small feather so the mask edge shows",
+   "Forgetting to track so the light stays still while the person moves",
+   "Darkening the background until its detail disappears"
+  ]
+ },
+ "keys": [],
+ "diagram": "mask",
+ "media": []
+}

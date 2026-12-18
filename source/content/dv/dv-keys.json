@@ -1,0 +1,54 @@
+{
+ "id": "dv-keys",
+ "prog": "dv",
+ "topic": "edit",
+ "level": 1,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "الكي فريمات والمنحنيات في Inspector",
+  "g": "حركة ناعمة احترافية لأي خاصية.",
+  "p": [
+   "في Inspector كل خاصية بجانبها معين الكي فريم. افتح Keyframe Editor في التايملاين (أيقونة المعين على اللقطة) لترى الكي فريمات، ثم Curve Editor لمنحنيات Ease.",
+   "الإصدار 21 حسّن محرر الكي فريمات والمنحنيات في Cut و Edit، وأضاف تحريك مؤثرات Fusion مباشرة من Edit."
+  ],
+  "s": [
+   "Inspector > Transform > Zoom: كي فريم 1.0 ثم 1.1 بعد ثانيتين.",
+   "افتح Curve Editor على اللقطة.",
+   "حدد النقاط واختر Ease In / Ease Out.",
+   "اسحب مقابض المنحنى لتسارع قوي وتباطؤ طويل.",
+   "انسخ الحركة: Ctrl+C على اللقطة ثم Alt+V (Paste Attributes)."
+  ],
+  "x": "عنوان يدخل بمنحنى Ease Out قوي.",
+  "w": [
+   "كي فريمات خطية"
+  ]
+ },
+ "en": {
+  "t": "Keyframes and curves in the Inspector",
+  "g": "Smooth professional motion for any property.",
+  "p": [
+   "In the Inspector every property has a keyframe diamond. Open the Keyframe Editor in the timeline (the diamond icon on the clip) to see keyframes, then the Curve Editor for easing.",
+   "Version 21 improved the keyframe and curve editors in Cut and Edit, and added animating Fusion effects directly from Edit."
+  ],
+  "s": [
+   "Inspector > Transform > Zoom: keyframe 1.0 then 1.1 two seconds later.",
+   "Open the Curve Editor on the clip.",
+   "Select the points and choose Ease In / Ease Out.",
+   "Drag the curve handles for a strong start and long slow end.",
+   "Copy motion: Ctrl+C on the clip then Alt+V (Paste Attributes)."
+  ],
+  "x": "A title entering with a strong Ease Out curve.",
+  "w": [
+   "Linear keyframes"
+  ]
+ },
+ "keys": [
+  [
+   "Alt+V",
+   "Paste Attributes",
+   "Paste Attributes"
+  ]
+ ],
+ "diagram": "ease",
+ "media": []
+}

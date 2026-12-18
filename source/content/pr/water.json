@@ -1,0 +1,69 @@
+{
+ "id": "water",
+ "prog": "pr",
+ "topic": "fx",
+ "level": 2,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "المؤثرات المائية: تموج، انعكاس، تحت الماء، مطر وقطرات",
+  "g": "تصنع مظهر الماء بكل أشكاله داخل بريمير بمؤثرات مدمجة.",
+  "p": [
+   "بريمير يعطيك مؤثرات تشويه قوية: Turbulent Displace (تشويه عضوي متحرك مثل الماء والحرارة)، Wave Warp (أمواج منتظمة)، Twirl، Lens Distortion، و Mirror للانعكاس.",
+   "السر: التشويه وحده لا يقنع. الماء = تشويه + لون أزرق مخضر + ضوء متحرك (Caustics مزيف) + ضبابية في العمق. لذلك كل وصفة مائية من 3 إلى 4 طبقات.",
+   "الوصفات في المكتبة: تموج الشاشة Ripple، انعكاس البحيرة، مشهد تحت الماء، الحرارة الصاعدة Heat Haze، المطر على الزجاج، والانتقال المائي."
+  ],
+  "s": [
+   "تحت الماء: طبقة تعديل + Turbulent Displace (Amount 25، Size 180، Evolution بكي فريمات من 0 إلى 2x خلال 10 ثوانٍ).",
+   "أضف Lumetri: Temperature -40، Tint -10، Highlights -30، Saturation 80، وظلال مائلة للأخضر المزرق.",
+   "أضف Gaussian Blur 6 مع ماسك بيضاوي معكوس ليكون الطرف أنعم من الوسط.",
+   "الضوء المتراقص: Color Matte أبيض + Turbulent Displace قوي + Fractal-like عبر Noise و Blur، Blend: Overlay بشفافية 20%.",
+   "الانعكاس: انسخ اللقطة، Transform > Scale Height -100 (اقلبها عمودياً) أو مؤثر Vertical Flip، ضعها تحت الأصل، أضف Wave Warp (Height 3، Width 60، Speed 0.5) و Opacity 60 و Blend Multiply أو Normal.",
+   "الحرارة: Turbulent Displace بـ Amount 8 و Size 40 مع ماسك على المنطقة فقط وتطور سريع.",
+   "المطر على الزجاج: استخدم لقطة مطر جاهزة على خلفية سوداء بـ Blend Screen، وأضف Gaussian Blur 20 على الخلفية لإيحاء العمق."
+  ],
+  "x": "صوّر وجهاً أو كوباً، واصنع منه: نسخة تحت الماء، ونسخة بانعكاس على بحيرة، ونسخة حرارة صاعدة. قارن الثلاث جنباً إلى جنب.",
+  "w": [
+   "تشويه قوي جداً يجعل المشهد مزعجاً",
+   "نسيان تحريك Evolution فيبقى التشويه ثابتاً",
+   "لون أزرق صافٍ بدل الأخضر المزرق الواقعي"
+  ]
+ },
+ "en": {
+  "t": "Water effects: ripple, reflection, underwater, rain and drops",
+  "g": "Create every kind of water look inside Premiere with built-in effects.",
+  "p": [
+   "Premiere gives you strong distortion effects: Turbulent Displace (organic moving distortion like water and heat), Wave Warp (regular waves), Twirl, Lens Distortion, and Mirror for reflections.",
+   "The secret: distortion alone does not convince. Water = distortion + blue-green color + moving light (fake caustics) + depth blur. That is why each water recipe has 3 to 4 layers.",
+   "Recipes in the library: screen ripple, lake reflection, underwater scene, heat haze, rain on glass, and a water transition."
+  ],
+  "s": [
+   "Underwater: adjustment layer + Turbulent Displace (Amount 25, Size 180, Evolution keyframed 0 to 2x over 10 seconds).",
+   "Add Lumetri: Temperature -40, Tint -10, Highlights -30, Saturation 80, and blue-green shadows.",
+   "Add Gaussian Blur 6 with an inverted ellipse mask so the edges are softer than the center.",
+   "Dancing light: white Color Matte + strong Turbulent Displace + Noise and Blur, blend Overlay at 20%.",
+   "Reflection: copy the shot, Transform > Scale Height -100 (flip vertically) or Vertical Flip, place it below the original, add Wave Warp (Height 3, Width 60, Speed 0.5), Opacity 60, blend Multiply or Normal.",
+   "Heat: Turbulent Displace with Amount 8 and Size 40, masked to the area only, with fast evolution.",
+   "Rain on glass: use stock rain drops on black with blend Screen, and Gaussian Blur 20 on the background for depth."
+  ],
+  "x": "Film a face or a cup and make three versions: underwater, lake reflection, and heat haze. Compare them side by side.",
+  "w": [
+   "Distortion so strong the scene becomes annoying",
+   "Forgetting to animate Evolution so the distortion is frozen",
+   "Pure blue instead of realistic blue-green"
+  ]
+ },
+ "keys": [
+  [
+   "Ctrl+Alt+V",
+   "لصق الخصائص",
+   "Paste attributes"
+  ],
+  [
+   "Shift+7",
+   "لوحة Effects",
+   "Effects panel"
+  ]
+ ],
+ "diagram": "water",
+ "media": []
+}

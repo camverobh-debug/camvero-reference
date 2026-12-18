@@ -1,0 +1,68 @@
+{
+ "id": "dv-media",
+ "prog": "dv",
+ "topic": "base",
+ "level": 1,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "صفحة Media والبحث الذكي وصفحة Cut",
+  "g": "تنظم المواد وتجدها بسرعة، وتعرف متى تستخدم Cut ومتى Edit.",
+  "p": [
+   "صفحة Media لاستيراد وتنظيم المواد: Bins، و Smart Bins تتحدث تلقائياً حسب Metadata، و Clip Attributes. أدوات AI الحديثة مثل IntelliSearch (في الإصدار 21) تبحث في محتوى اللقطات بالوصف، والتفريغ النصي يتيح البحث في الكلام.",
+   "صفحة Cut للسرعة: Source Tape تعرض كل المواد كشريط واحد، والتايملاين المزدوج يعطي تحكماً دقيقاً. صفحة Edit للتحكم الكامل والمؤثرات والطبقات."
+  ],
+  "s": [
+   "اسحب مجلد اللقطات إلى Media Pool من Media Storage.",
+   "أنشئ Bins بنفس هيكل المجلدات.",
+   "أنشئ Smart Bin مثلاً: Camera = A-CAM أو Keyword = Interview.",
+   "لوّن اللقطات بـ Clip Color: أخضر معتمد، أحمر مرفوض.",
+   "جرّب البحث بالوصف في الإصدارات الحديثة، أو Transcribe ثم ابحث في النص.",
+   "في Cut: استخدم Source Tape لتصفح كل شيء بسرعة."
+  ],
+  "x": "نظم 30 لقطة في Bins و Smart Bins، ثم جد 5 لقطات بالوصف أو الكلام فقط.",
+  "w": [
+   "ترك كل المواد في Master Bin",
+   "الاعتماد على البحث الذكي دون تحقق"
+  ]
+ },
+ "en": {
+  "t": "Media page, smart search and the Cut page",
+  "g": "Organize media and find it fast, and know when to use Cut and when Edit.",
+  "p": [
+   "The Media page imports and organizes media: Bins, Smart Bins that update by metadata, and Clip Attributes. Modern AI tools such as IntelliSearch (in version 21) search shot content by description, and transcription lets you search speech.",
+   "The Cut page is for speed: the Source Tape shows all media as one strip, and the dual timeline gives precise control. The Edit page is for full control, effects and layers."
+  ],
+  "s": [
+   "Drag the footage folder into the Media Pool from Media Storage.",
+   "Create bins with the same structure as the folders.",
+   "Create a Smart Bin, for example Camera = A-CAM or Keyword = Interview.",
+   "Color clips with Clip Color: green approved, red rejected.",
+   "Try search by description in recent versions, or Transcribe then search the text.",
+   "In Cut: use the Source Tape to browse everything fast."
+  ],
+  "x": "Organize 30 clips into Bins and Smart Bins, then find 5 clips by description or speech only.",
+  "w": [
+   "Leaving everything in the Master Bin",
+   "Trusting smart search without checking"
+  ]
+ },
+ "keys": [
+  [
+   "Shift+2",
+   "صفحة Media",
+   "Media page"
+  ],
+  [
+   "Shift+3",
+   "صفحة Cut",
+   "Cut page"
+  ],
+  [
+   "Shift+4",
+   "صفحة Edit",
+   "Edit page"
+  ]
+ ],
+ "diagram": null,
+ "media": []
+}

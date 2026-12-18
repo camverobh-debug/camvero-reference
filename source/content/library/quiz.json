@@ -1,0 +1,926 @@
+{
+ "pr": [
+  {
+   "q": [
+    "أي أداة تحرك نقطة القطع بين لقطتين دون تغيير المدة الكلية؟",
+    "Which tool moves the cut between two clips without changing total length?"
+   ],
+   "o": [
+    "Ripple",
+    "Rolling",
+    "Slip",
+    "Slide"
+   ],
+   "o_en": [
+    "Ripple",
+    "Rolling",
+    "Slip",
+    "Slide"
+   ],
+   "a": 1,
+   "x": [
+    "Rolling (N) تحرك القطع: إحدى اللقطتين تطول والأخرى تقصر.",
+    "Rolling (N) moves the cut: one clip gets longer and the other shorter."
+   ]
+  },
+  {
+   "q": [
+    "تريد قص بداية اللقطة حتى رأس التشغيل وإغلاق الفراغ. أي مفتاح؟",
+    "You want to cut the start of a clip up to the playhead and close the gap. Which key?"
+   ],
+   "o": [
+    "W",
+    "Q",
+    "C",
+    "Ctrl+K"
+   ],
+   "o_en": [
+    "W",
+    "Q",
+    "C",
+    "Ctrl+K"
+   ],
+   "a": 1,
+   "x": [
+    "Q يقص من بداية اللقطة حتى الرأس، W من الرأس حتى النهاية.",
+    "Q cuts from the clip start to the playhead, W from the playhead to the end."
+   ]
+  },
+  {
+   "q": [
+    "Slip (Y) يفعل:",
+    "Slip (Y) does what?"
+   ],
+   "o": [
+    "يحرك اللقطة بين جارتيها",
+    "يغيّر المحتوى داخل اللقطة دون تحريكها",
+    "يغير السرعة",
+    "يقسم اللقطة"
+   ],
+   "o_en": [
+    "Moves the clip between its neighbors",
+    "Changes content inside the clip without moving it",
+    "Changes speed",
+    "Splits the clip"
+   ],
+   "a": 1,
+   "x": [
+    "Slip يزلق المحتوى داخل نفس المكان والمدة.",
+    "Slip slides content within the same place and duration."
+   ]
+  },
+  {
+   "q": [
+    "أنظف طريقة لحركة بطيئة من لقطة 60fps في تسلسل 25fps:",
+    "Cleanest slow motion from 60fps footage in a 25fps sequence:"
+   ],
+   "o": [
+    "Optical Flow",
+    "Interpret Footage إلى 25",
+    "Speed 40% مع Frame Blending",
+    "Time Remapping"
+   ],
+   "o_en": [
+    "Optical Flow",
+    "Interpret Footage to 25",
+    "Speed 40% with Frame Blending",
+    "Time Remapping"
+   ],
+   "a": 1,
+   "x": [
+    "Interpret Footage يعرض كل إطار مصوّر بلا استيفاء.",
+    "Interpret Footage shows every captured frame with no interpolation."
+   ]
+  },
+  {
+   "q": [
+    "أين يوضع الماسك ليعمل كـ Power Window في التلوين؟",
+    "Where does a mask go to act like a Power Window in grading?"
+   ],
+   "o": [
+    "على Opacity",
+    "على مؤثر Lumetri Color",
+    "على Transform",
+    "على الصوت"
+   ],
+   "o_en": [
+    "On Opacity",
+    "On the Lumetri Color effect",
+    "On Transform",
+    "On audio"
+   ],
+   "a": 1,
+   "x": [
+    "ماسك Lumetri يحدد مكان التلوين دون قص الصورة.",
+    "A Lumetri mask defines where the grade works without cutting the image."
+   ]
+  },
+  {
+   "q": [
+    "ما Blend Mode المناسب للتوهج و Light Leak؟",
+    "Which blend mode suits glows and light leaks?"
+   ],
+   "o": [
+    "Normal",
+    "Multiply",
+    "Screen",
+    "Difference"
+   ],
+   "o_en": [
+    "Normal",
+    "Multiply",
+    "Screen",
+    "Difference"
+   ],
+   "a": 2,
+   "x": [
+    "Screen يضيف الضوء فقط ولا يغمق.",
+    "Screen only adds light and never darkens."
+   ]
+  },
+  {
+   "q": [
+    "لصورة تحت الماء واقعية:",
+    "For a realistic underwater look:"
+   ],
+   "o": [
+    "ارفع الأزرق فقط",
+    "اخفض الأحمر مع تشويه متحرك وضبابية",
+    "حوّلها أبيض وأسود",
+    "ارفع التشبع 200"
+   ],
+   "o_en": [
+    "Raise blue only",
+    "Lower red with moving distortion and blur",
+    "Make it black and white",
+    "Saturation 200"
+   ],
+   "a": 1,
+   "x": [
+    "الماء يمتص الأحمر أولاً، مع تشويه وضبابية للعمق.",
+    "Water absorbs red first, plus distortion and depth blur."
+   ]
+  },
+  {
+   "q": [
+    "في الـ Waveform، أين تقع البشرة الفاتحة عادة؟",
+    "On the waveform, where does light skin usually sit?"
+   ],
+   "o": [
+    "0 إلى 10",
+    "20 إلى 35",
+    "60 إلى 75",
+    "95 إلى 100"
+   ],
+   "o_en": [
+    "0 to 10",
+    "20 to 35",
+    "60 to 75",
+    "95 to 100"
+   ],
+   "a": 2,
+   "x": [
+    "مرجع تقريبي 60 إلى 75 IRE للبشرة الفاتحة.",
+    "A rough reference of 60 to 75 IRE for light skin."
+   ]
+  },
+  {
+   "q": [
+    "خط البشرة في الـ Vectorscope يقع بين:",
+    "The skin tone line on the vectorscope sits between:"
+   ],
+   "o": [
+    "الأزرق والأخضر",
+    "الأحمر والأصفر",
+    "الأخضر والسماوي",
+    "الأزرق والبنفسجي"
+   ],
+   "o_en": [
+    "Blue and green",
+    "Red and yellow",
+    "Green and cyan",
+    "Blue and magenta"
+   ],
+   "a": 1,
+   "x": [
+    "Skin Tone Line بين الأحمر والأصفر لكل الأعراق.",
+    "The Skin Tone Line is between red and yellow for every ethnicity."
+   ]
+  },
+  {
+   "q": [
+    "أسفل القنوات الثلاث في Parade على نفس المستوى يعني:",
+    "The bottoms of the three parade channels aligned means:"
+   ],
+   "o": [
+    "ظلال محايدة",
+    "ظلال زرقاء",
+    "صورة محروقة",
+    "تشبع عالٍ"
+   ],
+   "o_en": [
+    "Neutral shadows",
+    "Blue shadows",
+    "A burned image",
+    "High saturation"
+   ],
+   "a": 0,
+   "x": [
+    "تساوي القنوات يعني اللون رمادي محايد.",
+    "Equal channels mean neutral gray."
+   ]
+  },
+  {
+   "q": [
+    "في Color Mode، أداة Exposure عند تحريك الماوس أفقياً تعدل:",
+    "In Color Mode, moving the mouse horizontally on Exposure adjusts:"
+   ],
+   "o": [
+    "Pivot",
+    "Black Level",
+    "Tint",
+    "Saturation"
+   ],
+   "o_en": [
+    "Pivot",
+    "Black Level",
+    "Tint",
+    "Saturation"
+   ],
+   "a": 1,
+   "x": [
+    "Exposure عمودياً و Black Level أفقياً.",
+    "Exposure is vertical, Black Level horizontal."
+   ]
+  },
+  {
+   "q": [
+    "لتطبيق لوك على التسلسل كاملاً في Color Mode:",
+    "To apply a look to the whole sequence in Color Mode:"
+   ],
+   "o": [
+    "Clip",
+    "Group",
+    "Sequence",
+    "Export"
+   ],
+   "o_en": [
+    "Clip",
+    "Group",
+    "Sequence",
+    "Export"
+   ],
+   "a": 2,
+   "x": [
+    "مستوى Sequence يطبق على كل اللقطات.",
+    "The Sequence level applies to every clip."
+   ]
+  },
+  {
+   "q": [
+    "Vibrance يختلف عن Saturation بأنه:",
+    "Vibrance differs from Saturation because it:"
+   ],
+   "o": [
+    "يرفع كل الألوان بالتساوي",
+    "يرفع الألوان الباهتة ويحمي البشرة",
+    "يغير السطوع",
+    "يزيل اللون"
+   ],
+   "o_en": [
+    "Raises all colors equally",
+    "Lifts dull colors and protects skin",
+    "Changes brightness",
+    "Removes color"
+   ],
+   "a": 1,
+   "x": [
+    "Vibrance ذكي ويحمي البشرة.",
+    "Vibrance is smart and protects skin."
+   ]
+  },
+  {
+   "q": [
+    "أين يوضع LUT الإبداعي؟",
+    "Where does a creative LUT go?"
+   ],
+   "o": [
+    "قبل التصحيح كـ Input LUT",
+    "بعد التصحيح في Creative > Look",
+    "في الصوت",
+    "لا يستخدم"
+   ],
+   "o_en": [
+    "Before correction as an Input LUT",
+    "After correction in Creative > Look",
+    "In audio",
+    "Never used"
+   ],
+   "a": 1,
+   "x": [
+    "الإبداعي بعد التصحيح وبشدة أقل من 100%.",
+    "Creative LUTs go after correction at less than 100%."
+   ]
+  },
+  {
+   "q": [
+    "لقطة LOG حوّلتها إدارة الألوان تلقائياً، ثم وضعت LUT الشركة فوقها. النتيجة؟",
+    "A LOG clip was converted automatically, then you added the manufacturer LUT. Result?"
+   ],
+   "o": [
+    "مثالية",
+    "تحويل مضاعف وصورة محروقة",
+    "لا تغيير",
+    "أبيض وأسود"
+   ],
+   "o_en": [
+    "Perfect",
+    "Double transform and a burned image",
+    "No change",
+    "Black and white"
+   ],
+   "a": 1,
+   "x": [
+    "لا تحوّل مرتين.",
+    "Never convert twice."
+   ]
+  },
+  {
+   "q": [
+    "مستوى الصوت المناسب ليوتيوب:",
+    "The right loudness for YouTube:"
+   ],
+   "o": [
+    "-23 LUFS",
+    "-14 LUFS",
+    "-6 LUFS",
+    "0 dB"
+   ],
+   "o_en": [
+    "-23 LUFS",
+    "-14 LUFS",
+    "-6 LUFS",
+    "0 dB"
+   ],
+   "a": 1,
+   "x": [
+    "حوالي -14 LUFS مع ذروة -1 dBTP.",
+    "About -14 LUFS with a -1 dBTP peak."
+   ]
+  },
+  {
+   "q": [
+    "Hue vs Sat يستخدم لـ:",
+    "Hue vs Sat is used to:"
+   ],
+   "o": [
+    "تغيير لون إلى آخر",
+    "تقليل تشبع لون معين مثل الأخضر",
+    "تغيير السطوع العام",
+    "التتبع"
+   ],
+   "o_en": [
+    "Shift one color to another",
+    "Lower the saturation of a specific color like green",
+    "Change overall brightness",
+    "Track"
+   ],
+   "a": 1,
+   "x": [
+    "يتحكم بتشبع نطاق لوني محدد.",
+    "It controls the saturation of a specific hue range."
+   ]
+  },
+  {
+   "q": [
+    "أفضل ترتيب للتلوين:",
+    "The best grading order:"
+   ],
+   "o": [
+    "لوك ثم تصحيح",
+    "تصحيح ثم ثانويات ثم لوك ثم لمسات",
+    "حبيبات أولاً",
+    "لا يهم"
+   ],
+   "o_en": [
+    "Look then correction",
+    "Correction, secondaries, look, finishing",
+    "Grain first",
+    "Order does not matter"
+   ],
+   "a": 1,
+   "x": [
+    "صحّح ثم أبدع.",
+    "Correct, then create."
+   ]
+  },
+  {
+   "q": [
+    "HLG تستخدم غالباً لـ:",
+    "HLG is mostly used for:"
+   ],
+   "o": [
+    "السينما فقط",
+    "البث وتوافق الشاشات العادية",
+    "الصوت",
+    "الصور الثابتة"
+   ],
+   "o_en": [
+    "Cinema only",
+    "Broadcast and normal screen compatibility",
+    "Audio",
+    "Stills"
+   ],
+   "a": 1,
+   "x": [
+    "HLG متوافق مع SDR ومناسب للبث.",
+    "HLG is SDR compatible and suits broadcast."
+   ]
+  },
+  {
+   "q": [
+    "قبل الرندر النهائي، أفضل خطوة:",
+    "Before the final render, the best step:"
+   ],
+   "o": [
+    "صدّر كله مباشرة",
+    "صدّر 10 ثوانٍ اختبار وشاهدها على الجوال",
+    "غيّر الكوديك عشوائياً",
+    "ارفع الصوت"
+   ],
+   "o_en": [
+    "Export everything directly",
+    "Export a 10-second test and watch it on a phone",
+    "Change codec randomly",
+    "Raise the volume"
+   ],
+   "a": 1,
+   "x": [
+    "الاختبار القصير يوفر ساعات.",
+    "A short test saves hours."
+   ]
+  }
+ ],
+ "dv": [
+  {
+   "q": [
+    "في Trim Mode، النقر على نقطة القطع بين لقطتين يعطي:",
+    "In Trim Mode, clicking the edit point between two clips gives:"
+   ],
+   "o": [
+    "Ripple",
+    "Roll",
+    "Slip",
+    "Slide"
+   ],
+   "o_en": [
+    "Ripple",
+    "Roll",
+    "Slip",
+    "Slide"
+   ],
+   "a": 1,
+   "x": [
+    "نقطة القطع = Roll.",
+    "The edit point = Roll."
+   ]
+  },
+  {
+   "q": [
+    "قص البداية حتى الرأس مع إغلاق الفراغ:",
+    "Cut the start to the playhead and close the gap:"
+   ],
+   "o": [
+    "Ctrl+B",
+    "Ctrl+Shift+[",
+    "F10",
+    "Alt+S"
+   ],
+   "o_en": [
+    "Ctrl+B",
+    "Ctrl+Shift+[",
+    "F10",
+    "Alt+S"
+   ],
+   "a": 1,
+   "x": [
+    "Ctrl+Shift+[ لبداية اللقطة.",
+    "Ctrl+Shift+[ for the clip start."
+   ]
+  },
+  {
+   "q": [
+    "F12 في Edit يعني:",
+    "F12 in Edit means:"
+   ],
+   "o": [
+    "Insert",
+    "Overwrite",
+    "Place on Top",
+    "Replace"
+   ],
+   "o_en": [
+    "Insert",
+    "Overwrite",
+    "Place on Top",
+    "Replace"
+   ],
+   "a": 2,
+   "x": [
+    "Place on Top على أول مسار فارغ.",
+    "Place on Top on the first free track."
+   ]
+  },
+  {
+   "q": [
+    "أفضل إبطاء بالذكاء الاصطناعي:",
+    "The best AI slow-down:"
+   ],
+   "o": [
+    "Nearest",
+    "Frame Blend",
+    "Optical Flow + Speed Warp",
+    "Retime Curve فقط"
+   ],
+   "o_en": [
+    "Nearest",
+    "Frame Blend",
+    "Optical Flow + Speed Warp",
+    "Retime Curve فقط"
+   ],
+   "a": 2,
+   "x": [
+    "Speed Warp في Studio.",
+    "Speed Warp in Studio."
+   ]
+  },
+  {
+   "q": [
+    "Merge في Fusion: الإدخال الأخضر هو:",
+    "Merge in Fusion: the green input is:"
+   ],
+   "o": [
+    "Background",
+    "Foreground",
+    "Mask",
+    "Output"
+   ],
+   "o_en": [
+    "Background",
+    "Foreground",
+    "Mask",
+    "Output"
+   ],
+   "a": 1,
+   "x": [
+    "الأخضر Foreground والأصفر Background.",
+    "Green is Foreground and yellow Background."
+   ]
+  },
+  {
+   "q": [
+    "أداة التموج الدائري في ResolveFX:",
+    "The circular ripple tool in ResolveFX:"
+   ],
+   "o": [
+    "Waviness",
+    "Ripple",
+    "Vortex",
+    "Glow"
+   ],
+   "o_en": [
+    "Waviness",
+    "Ripple",
+    "Vortex",
+    "Glow"
+   ],
+   "a": 1,
+   "x": [
+    "Ripple ضمن Warp.",
+    "Ripple under Warp."
+   ]
+  },
+  {
+   "q": [
+    "لإظهار الشفافية من Magic Mask في Edit:",
+    "To get transparency from Magic Mask in Edit:"
+   ],
+   "o": [
+    "Key Output Gain",
+    "Alpha Output",
+    "Shift+H",
+    "Ctrl+D"
+   ],
+   "o_en": [
+    "Key Output Gain",
+    "Alpha Output",
+    "Shift+H",
+    "Ctrl+D"
+   ],
+   "a": 1,
+   "x": [
+    "اربط الماسك بـ Alpha Output.",
+    "Connect the mask to Alpha Output."
+   ]
+  },
+  {
+   "q": [
+    "إعداد إدارة الألوان الموصى به:",
+    "The recommended color management:"
+   ],
+   "o": [
+    "DaVinci YRGB بدون تحويل",
+    "DaVinci YRGB Color Managed مع DaVinci WG/Intermediate",
+    "Rec.709 فقط",
+    "sRGB"
+   ],
+   "o_en": [
+    "DaVinci YRGB بدون تحويل",
+    "DaVinci YRGB Color Managed مع DaVinci WG/Intermediate",
+    "Rec.709 فقط",
+    "sRGB"
+   ],
+   "a": 1,
+   "x": [
+    "مساحة عمل واسعة وإخراج Rec.709.",
+    "Wide working space with Rec.709 output."
+   ]
+  },
+  {
+   "q": [
+    "Offset يحرك:",
+    "Offset moves:"
+   ],
+   "o": [
+    "الظلال فقط",
+    "الإضاءات فقط",
+    "كل الصورة",
+    "التشبع"
+   ],
+   "o_en": [
+    "الظلال فقط",
+    "الإضاءات فقط",
+    "كل الصورة",
+    "التشبع"
+   ],
+   "a": 2,
+   "x": [
+    "Offset يحرك الإشارة كلها.",
+    "Offset moves the whole signal."
+   ]
+  },
+  {
+   "q": [
+    "Alt+P تضيف:",
+    "Alt+P adds:"
+   ],
+   "o": [
+    "Serial",
+    "Parallel",
+    "Layer",
+    "Outside"
+   ],
+   "o_en": [
+    "Serial",
+    "Parallel",
+    "Layer",
+    "Outside"
+   ],
+   "a": 1,
+   "x": [
+    "Parallel.",
+    "Parallel."
+   ]
+  },
+  {
+   "q": [
+    "عقدة Layer تختلف عن Parallel بأن:",
+    "A Layer node differs from Parallel because:"
+   ],
+   "o": [
+    "لا تعمل",
+    "العقدة السفلى لها الأولوية ويمكن تغيير Composite Mode",
+    "أبطأ",
+    "تعمل على الصوت"
+   ],
+   "o_en": [
+    "لا تعمل",
+    "العقدة السفلى لها الأولوية ويمكن تغيير Composite Mode",
+    "أبطأ",
+    "تعمل على الصوت"
+   ],
+   "a": 1,
+   "x": [
+    "السفلى لها الأولوية.",
+    "The lower node has priority."
+   ]
+  },
+  {
+   "q": [
+    "لوك المشهد كله يوضع في:",
+    "The whole-scene look goes in:"
+   ],
+   "o": [
+    "Pre-Clip",
+    "Clip",
+    "Post-Clip",
+    "Media Pool"
+   ],
+   "o_en": [
+    "Pre-Clip",
+    "Clip",
+    "Post-Clip",
+    "Media Pool"
+   ],
+   "a": 2,
+   "x": [
+    "Post-Clip للمجموعة.",
+    "Post-Clip for the group."
+   ]
+  },
+  {
+   "q": [
+    "Shift+H في Color:",
+    "Shift+H in Color:"
+   ],
+   "o": [
+    "يخفي الواجهة",
+    "يعرض تحديد الـ Qualifier",
+    "يحفظ",
+    "يعكس النافذة"
+   ],
+   "o_en": [
+    "يخفي الواجهة",
+    "يعرض تحديد الـ Qualifier",
+    "يحفظ",
+    "يعكس النافذة"
+   ],
+   "a": 1,
+   "x": [
+    "Highlight.",
+    "Highlight."
+   ]
+  },
+  {
+   "q": [
+    "Temporal NR يوضع:",
+    "Temporal NR goes:"
+   ],
+   "o": [
+    "في آخر عقدة",
+    "في أول عقدة مع Render Cache",
+    "في Fairlight",
+    "لا يستخدم"
+   ],
+   "o_en": [
+    "في آخر عقدة",
+    "في أول عقدة مع Render Cache",
+    "في Fairlight",
+    "لا يستخدم"
+   ],
+   "a": 1,
+   "x": [
+    "أولاً قبل التلوين.",
+    "First, before grading."
+   ]
+  },
+  {
+   "q": [
+    "البشرة في الـ Vectorscope:",
+    "Skin on the vectorscope:"
+   ],
+   "o": [
+    "على Skin Tone Indicator",
+    "في المركز",
+    "نحو الأزرق",
+    "نحو الأخضر"
+   ],
+   "o_en": [
+    "على Skin Tone Indicator",
+    "في المركز",
+    "نحو الأزرق",
+    "نحو الأخضر"
+   ],
+   "a": 0,
+   "x": [
+    "على الخط بين الأحمر والأصفر.",
+    "On the line between red and yellow."
+   ]
+  },
+  {
+   "q": [
+    "LUT إبداعي قوي، كيف تخففه؟",
+    "A strong creative LUT, how do you soften it?"
+   ],
+   "o": [
+    "Ctrl+D",
+    "Key Output Gain أقل من 1",
+    "Shift+H",
+    "Alt+O"
+   ],
+   "o_en": [
+    "Ctrl+D",
+    "Key Output Gain أقل من 1",
+    "Shift+H",
+    "Alt+O"
+   ],
+   "a": 1,
+   "x": [
+    "Key Output Gain.",
+    "Key Output Gain."
+   ]
+  },
+  {
+   "q": [
+    "مستوى يوتيوب:",
+    "YouTube level:"
+   ],
+   "o": [
+    "-23 LUFS",
+    "-14 LUFS",
+    "-6 LUFS",
+    "0 dB"
+   ],
+   "o_en": [
+    "-23 LUFS",
+    "-14 LUFS",
+    "-6 LUFS",
+    "0 dB"
+   ],
+   "a": 1,
+   "x": [
+    "-14 LUFS و -1 dBTP.",
+    "-14 LUFS and -1 dBTP."
+   ]
+  },
+  {
+   "q": [
+    "Voice Isolation المثالي:",
+    "Ideal Voice Isolation:"
+   ],
+   "o": [
+    "100",
+    "50 إلى 70",
+    "0",
+    "10"
+   ],
+   "o_en": [
+    "100",
+    "50 إلى 70",
+    "0",
+    "10"
+   ],
+   "a": 1,
+   "x": [
+    "100 يجعل الصوت صناعياً.",
+    "100 sounds synthetic."
+   ]
+  },
+  {
+   "q": [
+    "ماستر الأرشيف:",
+    "Archive master:"
+   ],
+   "o": [
+    "H.264 بـ 8 Mbps",
+    "ProRes 422 HQ أو DNxHR HQX",
+    "GIF",
+    "MP3"
+   ],
+   "o_en": [
+    "H.264 بـ 8 Mbps",
+    "ProRes 422 HQ أو DNxHR HQX",
+    "GIF",
+    "MP3"
+   ],
+   "a": 1,
+   "x": [
+    "جودة عالية للأرشيف.",
+    "High quality for the archive."
+   ]
+  },
+  {
+   "q": [
+    "أرشفة المشروع مع المواد:",
+    "Archive the project with media:"
+   ],
+   "o": [
+    "Export .drp",
+    "Export Project Archive (.dra)",
+    "Render",
+    "Shift+9"
+   ],
+   "o_en": [
+    "Export .drp",
+    "Export Project Archive (.dra)",
+    "Render",
+    "Shift+9"
+   ],
+   "a": 1,
+   "x": [
+    ".dra يضم المواد.",
+    ".dra includes media."
+   ]
+  }
+ ]
+}

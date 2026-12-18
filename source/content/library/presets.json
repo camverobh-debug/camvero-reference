@@ -1,0 +1,287 @@
+{
+ "pr": [
+  {
+   "id": "yt4k",
+   "n": [
+    "يوتيوب 4K",
+    "YouTube 4K"
+   ],
+   "v": [
+    [
+     "Format: H.264 أو HEVC (H.265)",
+     "Resolution: 3840×2160",
+     "Frame Rate: نفس التصوير (24/25/30/50/60)",
+     "Bitrate: VBR 2-Pass، Target 45 Mbps (60fps: 68)، Max 60",
+     "Profile: High، Level 5.1",
+     "Audio: AAC 320 kbps، 48 kHz",
+     "Loudness: -14 LUFS، True Peak -1 dBTP",
+     "Max Render Quality عند التحجيم"
+    ],
+    [
+     "Format: H.264 or HEVC (H.265)",
+     "Resolution: 3840×2160",
+     "Frame rate: same as shot (24/25/30/50/60)",
+     "Bitrate: VBR 2-pass, Target 45 Mbps (60fps: 68), Max 60",
+     "Profile: High, Level 5.1",
+     "Audio: AAC 320 kbps, 48 kHz",
+     "Loudness: -14 LUFS, True Peak -1 dBTP",
+     "Max Render Quality when scaling"
+    ]
+   ]
+  },
+  {
+   "id": "yt1080",
+   "n": [
+    "يوتيوب 1080p",
+    "YouTube 1080p"
+   ],
+   "v": [
+    [
+     "Format: H.264",
+     "Resolution: 1920×1080",
+     "Bitrate: VBR 2-Pass، Target 12 Mbps (60fps: 16)",
+     "Audio: AAC 320 kbps، 48 kHz",
+     "Loudness: -14 LUFS، -1 dBTP",
+     "نصيحة: الرفع بـ 4K يعطي جودة أفضل حتى من مصدر 1080 لأن يوتيوب يعطيه كوديك أفضل"
+    ],
+    [
+     "Format: H.264",
+     "Resolution: 1920×1080",
+     "Bitrate: VBR 2-pass, Target 12 Mbps (60fps: 16)",
+     "Audio: AAC 320 kbps, 48 kHz",
+     "Loudness: -14 LUFS, -1 dBTP",
+     "Tip: uploading in 4K gives better quality even from a 1080 source, because YouTube assigns a better codec"
+    ]
+   ]
+  },
+  {
+   "id": "reels",
+   "n": [
+    "ريلز / تيك توك / شورتس",
+    "Reels / TikTok / Shorts"
+   ],
+   "v": [
+    [
+     "Format: H.264",
+     "Resolution: 1080×1920 (9:16)",
+     "Frame Rate: 30 (أو المصدر)",
+     "Bitrate: VBR، Target 16 Mbps",
+     "Audio: AAC 256-320 kbps، 48 kHz",
+     "Loudness: -14 LUFS، -1 dBTP",
+     "Captions: Burn In داخل المنطقة الآمنة",
+     "المدة المثالية 15 إلى 45 ثانية"
+    ],
+    [
+     "Format: H.264",
+     "Resolution: 1080×1920 (9:16)",
+     "Frame rate: 30 (or source)",
+     "Bitrate: VBR, Target 16 Mbps",
+     "Audio: AAC 256-320 kbps, 48 kHz",
+     "Loudness: -14 LUFS, -1 dBTP",
+     "Captions: burned in inside the safe area",
+     "Ideal length 15 to 45 seconds"
+    ]
+   ]
+  },
+  {
+   "id": "master",
+   "n": [
+    "ماستر أرشيفي",
+    "Archive master"
+   ],
+   "v": [
+    [
+     "Format: QuickTime",
+     "Codec: Apple ProRes 422 HQ (أو DNxHR HQX 10-bit)",
+     "Resolution: نفس التسلسل",
+     "Audio: PCM غير مضغوط 48 kHz 24-bit",
+     "Render at Maximum Depth: On",
+     "الحجم تقريباً 1 GB لكل دقيقة في 1080p و 4 GB في 4K"
+    ],
+    [
+     "Format: QuickTime",
+     "Codec: Apple ProRes 422 HQ (or DNxHR HQX 10-bit)",
+     "Resolution: same as sequence",
+     "Audio: uncompressed PCM 48 kHz 24-bit",
+     "Render at Maximum Depth: On",
+     "About 1 GB per minute at 1080p and 4 GB at 4K"
+    ]
+   ]
+  },
+  {
+   "id": "tv",
+   "n": [
+    "بث تلفزيوني",
+    "Broadcast TV"
+   ],
+   "v": [
+    [
+     "Codec: حسب مواصفات القناة (غالباً XDCAM HD 50 أو ProRes 422)",
+     "1920×1080، 25i أو 25p حسب القناة",
+     "Loudness: -23 LUFS (EBU R128) أو -24 LKFS (ATSC A/85)",
+     "True Peak: -1 dBTP (أو -2 حسب القناة)",
+     "Legal Range: 0 إلى 100 IRE",
+     "اطلب ملف المواصفات من القناة دائماً"
+    ],
+    [
+     "Codec: per channel spec (often XDCAM HD 50 or ProRes 422)",
+     "1920×1080, 25i or 25p per channel",
+     "Loudness: -23 LUFS (EBU R128) or -24 LKFS (ATSC A/85)",
+     "True Peak: -1 dBTP (or -2 per channel)",
+     "Legal range: 0 to 100 IRE",
+     "Always ask the channel for its spec sheet"
+    ]
+   ]
+  },
+  {
+   "id": "hdr",
+   "n": [
+    "HDR يوتيوب",
+    "HDR YouTube"
+   ],
+   "v": [
+    [
+     "Sequence: Rec.2100 PQ أو HLG",
+     "Codec: HEVC (H.265) Main10 أو ProRes 422 HQ",
+     "Bit Depth: 10-bit",
+     "Include HDR10 Metadata: MaxCLL و MaxFALL",
+     "Bitrate 4K: 55-85 Mbps",
+     "راجع على شاشة HDR حقيقية"
+    ],
+    [
+     "Sequence: Rec.2100 PQ or HLG",
+     "Codec: HEVC (H.265) Main10 or ProRes 422 HQ",
+     "Bit depth: 10-bit",
+     "Include HDR10 metadata: MaxCLL and MaxFALL",
+     "Bitrate 4K: 55-85 Mbps",
+     "Review on a real HDR display"
+    ]
+   ]
+  }
+ ],
+ "dv": [
+  {
+   "id": "yt4k",
+   "n": [
+    "يوتيوب 4K",
+    "YouTube 4K"
+   ],
+   "v": [
+    [
+     "Format MP4, Codec H.264/H.265",
+     "3840×2160, same frame rate",
+     "Quality: Restrict to 45000 Kb/s (60fps: 68000)",
+     "Encoder: hardware if available, Profile High",
+     "Audio AAC 320 kbps 48 kHz",
+     "Normalize Audio: -14 LUFS, TP -1",
+     "Color Space Tag: Same as Project (Rec.709-A for Mac audience)"
+    ],
+    [
+     "Format MP4, Codec H.264/H.265",
+     "3840×2160, same frame rate",
+     "Quality: Restrict to 45000 Kb/s (60fps: 68000)",
+     "Encoder: hardware if available, Profile High",
+     "Audio AAC 320 kbps 48 kHz",
+     "Normalize Audio: -14 LUFS, TP -1",
+     "Color Space Tag: Same as Project (Rec.709-A for Mac audience)"
+    ]
+   ]
+  },
+  {
+   "id": "reels",
+   "n": [
+    "ريلز / تيك توك / شورتس",
+    "Reels / TikTok / Shorts"
+   ],
+   "v": [
+    [
+     "Timeline 1080×1920 (vertical) or Deliver resolution override",
+     "MP4 H.264, 30 fps",
+     "Restrict to 16000 Kb/s",
+     "Audio AAC 320 kbps",
+     "-14 LUFS",
+     "Subtitles: Burn into Video"
+    ],
+    [
+     "Timeline 1080×1920 (vertical) or Deliver resolution override",
+     "MP4 H.264, 30 fps",
+     "Restrict to 16000 Kb/s",
+     "Audio AAC 320 kbps",
+     "-14 LUFS",
+     "Subtitles: Burn into Video"
+    ]
+   ]
+  },
+  {
+   "id": "master",
+   "n": [
+    "ماستر أرشيفي",
+    "Archive master"
+   ],
+   "v": [
+    [
+     "QuickTime / MXF",
+     "Apple ProRes 422 HQ or DNxHR HQX 10-bit",
+     "Same resolution as timeline",
+     "Audio Linear PCM 24-bit",
+     "Data Levels: Auto",
+     "Export Project Archive (.dra) beside it"
+    ],
+    [
+     "QuickTime / MXF",
+     "Apple ProRes 422 HQ or DNxHR HQX 10-bit",
+     "Same resolution as timeline",
+     "Audio Linear PCM 24-bit",
+     "Data Levels: Auto",
+     "Export Project Archive (.dra) beside it"
+    ]
+   ]
+  },
+  {
+   "id": "tv",
+   "n": [
+    "بث تلفزيوني",
+    "Broadcast TV"
+   ],
+   "v": [
+    [
+     "Per channel spec: MXF OP1a XDCAM HD 50 or ProRes",
+     "1920×1080 25i/25p",
+     "-23 LUFS (EBU R128) or -24 LKFS",
+     "True Peak -1 (or -2)",
+     "Legal levels: Video, enable broadcast safe check"
+    ],
+    [
+     "Per channel spec: MXF OP1a XDCAM HD 50 or ProRes",
+     "1920×1080 25i/25p",
+     "-23 LUFS (EBU R128) or -24 LKFS",
+     "True Peak -1 (or -2)",
+     "Legal levels: Video, enable broadcast safe check"
+    ]
+   ]
+  },
+  {
+   "id": "hdr",
+   "n": [
+    "HDR يوتيوب",
+    "HDR YouTube"
+   ],
+   "v": [
+    [
+     "Output Rec.2100 ST2084 1000 nits (or HLG)",
+     "H.265 Main10 or ProRes 422 HQ",
+     "Embed HDR10 metadata (MaxCLL/MaxFALL)",
+     "Restrict to 60000-85000 Kb/s for 4K",
+     "Review on an HDR display"
+    ],
+    [
+     "Output Rec.2100 ST2084 1000 nits (or HLG)",
+     "H.265 Main10 or ProRes 422 HQ",
+     "Embed HDR10 metadata (MaxCLL/MaxFALL)",
+     "Restrict to 60000-85000 Kb/s for 4K",
+     "Review on an HDR display"
+    ]
+   ]
+  }
+ ]
+}

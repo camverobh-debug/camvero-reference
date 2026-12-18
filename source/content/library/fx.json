@@ -1,0 +1,1047 @@
+{
+ "pr": [
+  {
+   "ar": {
+    "n": "فلاش أبيض على الشخص",
+    "g": "ضوء",
+    "s": [
+     "Alt+سحب لنسخ اللقطة إلى V2",
+     "V2: Opacity > Object Mask على الشخص، Track، Feather 8",
+     "V2: Lumetri Exposure كي فريم 0 > +3 (إطاران) > 0 (6 إطارات)",
+     "الذروة على Marker الضربة",
+     "راقب الـ Waveform: يلمس 100 لثلاثة إطارات فقط"
+    ]
+   },
+   "en": {
+    "n": "White flash on a person",
+    "g": "Light",
+    "s": [
+     "Alt+drag to copy the shot to V2",
+     "V2: Opacity > Object Mask on the person, Track, Feather 8",
+     "V2: Lumetri Exposure keyframes 0 > +3 (2 frames) > 0 (6 frames)",
+     "Peak on the beat marker",
+     "Watch the waveform: it touches 100 for three frames only"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "توهج ملون نابض حول الشخص",
+    "g": "ضوء",
+    "s": [
+     "نسخة ثالثة V3 من الشخص المعزول",
+     "Gaussian Blur 60، Repeat Edge Pixels",
+     "Blend Mode: Screen، Opacity كي فريم 0 > 90 > 30",
+     "لوّن بـ Lumetri Temperature أو Tint",
+     "Nest باسم GLOW وكرره على الضربات"
+    ]
+   },
+   "en": {
+    "n": "Pulsing color glow around a person",
+    "g": "Light",
+    "s": [
+     "A third copy V3 of the isolated person",
+     "Gaussian Blur 60, Repeat Edge Pixels",
+     "Blend Mode: Screen, Opacity keyframes 0 > 90 > 30",
+     "Tint with Lumetri Temperature or Tint",
+     "Nest as GLOW and repeat on the beats"
+    ]
+   },
+   "level": 3
+  },
+  {
+   "ar": {
+    "n": "Strobe ومضات متتالية",
+    "g": "ضوء",
+    "s": [
+     "Color Matte أبيض فوق اللقطة",
+     "قص كل إطارين (Ctrl+K) واحذف كل ثاني قطعة",
+     "Opacity 60، Blend Add",
+     "8 إلى 12 ومضة كحد أقصى"
+    ]
+   },
+   "en": {
+    "n": "Strobe flashes",
+    "g": "Light",
+    "s": [
+     "White Color Matte over the shot",
+     "Cut every two frames (Ctrl+K) and delete every second piece",
+     "Opacity 60, Blend Add",
+     "8 to 12 flashes maximum"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "فلاش كاميرا مع اهتزاز",
+    "g": "ضوء",
+    "s": [
+     "Color Matte أبيض Opacity 0 > 85 > 0 خلال 4 إطارات",
+     "طبقة تعديل: Transform Position اهتزاز ±15 بكسل لثلاثة إطارات",
+     "Scale 104 لإخفاء الحواف",
+     "Lumetri Exposure +1 على الإطار الأول"
+    ]
+   },
+   "en": {
+    "n": "Camera flash with shake",
+    "g": "Light",
+    "s": [
+     "White Color Matte Opacity 0 > 85 > 0 over 4 frames",
+     "Adjustment layer: Transform Position shake ±15 px for three frames",
+     "Scale 104 to hide the edges",
+     "Lumetri Exposure +1 on the first frame"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "ar": {
+    "n": "تحت الماء",
+    "g": "ماء",
+    "s": [
+     "طبقة تعديل: Turbulent Displace: Amount 25، Size 180، Evolution 0 > 720° خلال 10 ث",
+     "Lumetri: Temp -40، Tint -10، Highlights -30، Sat 80، خفض الأحمر في RGB Curves",
+     "Gaussian Blur 6 بماسك معكوس على الأطراف",
+     "أشعة: Color Matte أبيض + Turbulent Displace + Blur، Blend Overlay 20%",
+     "صوت: Low Pass Filter على الصوت عند 600 Hz"
+    ]
+   },
+   "en": {
+    "n": "Underwater",
+    "g": "Water",
+    "s": [
+     "Adjustment layer: Turbulent Displace: Amount 25, Size 180, Evolution 0 > 720° over 10 s",
+     "Lumetri: Temp -40, Tint -10, Highlights -30, Sat 80, lower red in RGB Curves",
+     "Gaussian Blur 6 with an inverted mask on the edges",
+     "Rays: white Color Matte + Turbulent Displace + Blur, Blend Overlay 20%",
+     "Audio: Low Pass Filter at 600 Hz"
+    ]
+   },
+   "level": 3
+  },
+  {
+   "ar": {
+    "n": "تموج الشاشة Ripple",
+    "g": "ماء",
+    "s": [
+     "طبقة تعديل 1 ثانية",
+     "Wave Warp: Wave Type Sine، Height 12، Width 80، Speed 1.5",
+     "كي فريم Height 0 > 12 > 0",
+     "Turbulent Displace خفيف Amount 10 لكسر الانتظام"
+    ]
+   },
+   "en": {
+    "n": "Screen ripple",
+    "g": "Water",
+    "s": [
+     "1-second adjustment layer",
+     "Wave Warp: Wave Type Sine, Height 12, Width 80, Speed 1.5",
+     "Keyframe Height 0 > 12 > 0",
+     "Light Turbulent Displace Amount 10 to break regularity"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "انعكاس بحيرة",
+    "g": "ماء",
+    "s": [
+     "انسخ اللقطة إلى V1 وضع الأصل على V2",
+     "على النسخة: Vertical Flip أو Transform Scale Height -100، وحرّكها للأسفل",
+     "Wave Warp: Height 3، Width 60، Speed 0.5، Direction 90",
+     "Opacity 60، Lumetri Exposure -0.7 وتشبع أقل",
+     "Crop على الأصل عند خط الماء + Feather"
+    ]
+   },
+   "en": {
+    "n": "Lake reflection",
+    "g": "Water",
+    "s": [
+     "Copy the shot to V1 and keep the original on V2",
+     "On the copy: Vertical Flip or Transform Scale Height -100, move it down",
+     "Wave Warp: Height 3, Width 60, Speed 0.5, Direction 90",
+     "Opacity 60, Lumetri Exposure -0.7 and less saturation",
+     "Crop the original at the waterline + feather"
+    ]
+   },
+   "level": 3
+  },
+  {
+   "ar": {
+    "n": "حرارة صاعدة Heat Haze",
+    "g": "ماء",
+    "s": [
+     "طبقة تعديل",
+     "Turbulent Displace: Amount 8، Size 40، Evolution سريع",
+     "ماسك على منطقة الحرارة فقط Feather 60"
+    ]
+   },
+   "en": {
+    "n": "Heat haze",
+    "g": "Water",
+    "s": [
+     "Adjustment layer",
+     "Turbulent Displace: Amount 8, Size 40, fast Evolution",
+     "Mask on the heat area only, Feather 60"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "مطر على الزجاج",
+    "g": "ماء",
+    "s": [
+     "لقطة قطرات مطر على أسود فوق الفيديو، Blend Screen",
+     "الخلفية: Gaussian Blur 20 و Lumetri أبرد",
+     "صوت مطر خفيف -24 dB"
+    ]
+   },
+   "en": {
+    "n": "Rain on glass",
+    "g": "Water",
+    "s": [
+     "Rain drop footage on black over the video, Blend Screen",
+     "Background: Gaussian Blur 20 and a colder Lumetri",
+     "Light rain sound at -24 dB"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "انتقال مائي",
+    "g": "ماء",
+    "s": [
+     "طبقة تعديل 16 إطاراً على القطع",
+     "Turbulent Displace: Amount 0 > 120 > 0",
+     "Cross Dissolve بين اللقطتين تحتها",
+     "Gaussian Blur 0 > 15 > 0"
+    ]
+   },
+   "en": {
+    "n": "Water transition",
+    "g": "Water",
+    "s": [
+     "16-frame adjustment layer on the cut",
+     "Turbulent Displace: Amount 0 > 120 > 0",
+     "Cross Dissolve between the two shots underneath",
+     "Gaussian Blur 0 > 15 > 0"
+    ]
+   },
+   "level": 3
+  },
+  {
+   "ar": {
+    "n": "Whip Pan",
+    "g": "انتقال",
+    "s": [
+     "طبقة تعديل 10 إطارات على القطع",
+     "Transform: Position X 960 > 2900 (نهاية الأولى)، Ease In",
+     "Uncheck Use Composition Shutter، Shutter Angle 360",
+     "Replicate أو Offset لملء الحواف أو Scale 110"
+    ]
+   },
+   "en": {
+    "n": "Whip pan",
+    "g": "Transition",
+    "s": [
+     "10-frame adjustment layer on the cut",
+     "Transform: Position X 960 > 2900 (end of clip A), Ease In",
+     "Uncheck Use Composition Shutter, Shutter Angle 360",
+     "Replicate or Offset to fill edges, or Scale 110"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "Zoom Punch",
+    "g": "انتقال",
+    "s": [
+     "Transform Scale 100 > 250 في 6 إطارات",
+     "الثانية 250 > 100 مع Ease Out",
+     "Shutter Angle 360",
+     "Mirror Edges عبر Offset"
+    ]
+   },
+   "en": {
+    "n": "Zoom punch",
+    "g": "Transition",
+    "s": [
+     "Transform Scale 100 > 250 in 6 frames",
+     "Clip B 250 > 100 with Ease Out",
+     "Shutter Angle 360",
+     "Mirror edges via Offset"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "ar": {
+    "n": "Glitch RGB",
+    "g": "رقمي",
+    "s": [
+     "طبقة تعديل 6 إطارات",
+     "VR Digital Glitch أو مؤثرات Film Impact الرقمية",
+     "أو: 3 نسخ بـ Channel (أحمر/أخضر/أزرق) وإزاحة ±8 بكسل Blend Screen",
+     "قص عشوائي Ctrl+K وإزاحة Position صغيرة"
+    ]
+   },
+   "en": {
+    "n": "Glitch RGB",
+    "g": "Digital",
+    "s": [
+     "6-frame adjustment layer",
+     "VR Digital Glitch or the Film Impact digital effects",
+     "Or: 3 copies with Channel (red/green/blue) offset ±8 px, Blend Screen",
+     "Random cuts with Ctrl+K and small Position offsets"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "Light Leak",
+    "g": "ضوء",
+    "s": [
+     "لقطة تسريب ضوء جاهزة فوق القطع",
+     "Blend: Screen أو Add (ليس Normal)",
+     "Opacity 70، مدة 20 إطاراً"
+    ]
+   },
+   "en": {
+    "n": "Light leak",
+    "g": "Light",
+    "s": [
+     "Light leak footage over the cut",
+     "Blend: Screen or Add (not Normal)",
+     "Opacity 70, 20 frames long"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "ar": {
+    "n": "اهتزاز كاميرا Camera Shake",
+    "g": "حركة",
+    "s": [
+     "طبقة تعديل",
+     "Transform: كي فريمات Position عشوائية كل 2 إلى 3 إطارات ±10",
+     "Scale 105، Shutter 180",
+     "أو مؤثر اهتزاز من مجموعة Film Impact المدمجة"
+    ]
+   },
+   "en": {
+    "n": "Camera shake",
+    "g": "Motion",
+    "s": [
+     "Adjustment layer",
+     "Transform: random Position keyframes every 2 to 3 frames ±10",
+     "Scale 105, Shutter 180",
+     "Or a shake effect from the bundled Film Impact set"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "Text Behind Subject",
+    "g": "خدع",
+    "s": [
+     "اللقطة V1، النص V2، نسخة اللقطة V3",
+     "V3: Object Mask على الشخص + Track",
+     "النص يظهر من خلف الشخص تلقائياً",
+     "Render قبل المراجعة"
+    ]
+   },
+   "en": {
+    "n": "Text behind subject",
+    "g": "Tricks",
+    "s": [
+     "Shot on V1, text on V2, copy of the shot on V3",
+     "V3: Object Mask on the person + Track",
+     "The text appears behind the person automatically",
+     "Render before review"
+    ]
+   },
+   "level": 3
+  },
+  {
+   "ar": {
+    "n": "Freeze Frame تعريف الشخصية",
+    "g": "خدع",
+    "s": [
+     "Frame Hold: كليك يمين > Add Frame Hold",
+     "انسخ الإطار الثابت V2، Object Mask على الشخص",
+     "خلفية: Lumetri Sat 0 و Exposure -1",
+     "اسم الشخص بخط كبير + Scale 100 > 105 على الإطار"
+    ]
+   },
+   "en": {
+    "n": "Freeze frame character intro",
+    "g": "Tricks",
+    "s": [
+     "Frame Hold: right-click > Add Frame Hold",
+     "Copy the still to V2, Object Mask on the person",
+     "Background: Lumetri Sat 0 and Exposure -1",
+     "Big name text + Scale 100 > 105 on the frame"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "الاستنساخ Clone",
+    "g": "خدع",
+    "s": [
+     "كاميرا ثابتة، لقطتان",
+     "V2 مع Pen Mask على نصف الكادر Feather 30",
+     "تطابق الإضاءة بـ Lumetri"
+    ]
+   },
+   "en": {
+    "n": "Clone",
+    "g": "Tricks",
+    "s": [
+     "Locked camera, two takes",
+     "V2 with a Pen Mask on half the frame, Feather 30",
+     "Match lighting with Lumetri"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "Split Screen",
+    "g": "خدع",
+    "s": [
+     "Crop Left 50 على V2 و Right 50 على V1",
+     "خط فاصل: Shape أبيض 4 بكسل",
+     "حرّك Position لتوسيط الأشخاص"
+    ]
+   },
+   "en": {
+    "n": "Split screen",
+    "g": "Tricks",
+    "s": [
+     "Crop Left 50 on V2 and Right 50 on V1",
+     "Divider: a 4 px white shape",
+     "Move Position to center the people"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "ar": {
+    "n": "استبدال السماء",
+    "g": "خدع",
+    "s": [
+     "السماء الجديدة V1، اللقطة V2",
+     "V2: Ultra Key على الأزرق أو Object Mask معكوس",
+     "طابق اللون والإضاءة بـ Lumetri",
+     "Track إذا تحركت الكاميرا"
+    ]
+   },
+   "en": {
+    "n": "Sky replacement",
+    "g": "Tricks",
+    "s": [
+     "New sky on V1, the shot on V2",
+     "V2: Ultra Key on the blue or inverted Object Mask",
+     "Match color and light with Lumetri",
+     "Track if the camera moves"
+    ]
+   },
+   "level": 3
+  },
+  {
+   "ar": {
+    "n": "Blur وجه متتبع",
+    "g": "تنظيف",
+    "s": [
+     "Mosaic أو Gaussian Blur",
+     "Ellipse Mask على الوجه + Track Forward",
+     "Feather 20 وصحح يدوياً حيث ينزلق"
+    ]
+   },
+   "en": {
+    "n": "Tracked face blur",
+    "g": "Cleanup",
+    "s": [
+     "Mosaic or Gaussian Blur",
+     "Ellipse mask on the face + Track Forward",
+     "Feather 20 and fix by hand where it slides"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "ar": {
+    "n": "إزالة شيء Generative Remove",
+    "g": "تنظيف",
+    "s": [
+     "ارسم Mask حول الشيء",
+     "Track عبر اللقطة",
+     "طبّق Generative Remove (بيتا)",
+     "راجع الحواف إطاراً بإطار"
+    ]
+   },
+   "en": {
+    "n": "Remove an object with Generative Remove",
+    "g": "Cleanup",
+    "s": [
+     "Draw a mask around the object",
+     "Track through the shot",
+     "Apply Generative Remove (beta)",
+     "Check the edges frame by frame"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "VHS",
+    "g": "رقمي",
+    "s": [
+     "Lumetri: Faded Film 30، Sat 70، Blacks مرفوعة إلى 5 إلى 8 IRE",
+     "Noise 8%، Gaussian Blur 1.5 أفقي",
+     "إزاحة قناة الأحمر 3 بكسل",
+     "نص التاريخ بخط VCR"
+    ]
+   },
+   "en": {
+    "n": "VHS",
+    "g": "Digital",
+    "s": [
+     "Lumetri: Faded Film 30, Sat 70, blacks lifted to 5 to 8 IRE",
+     "Noise 8%, horizontal Gaussian Blur 1.5",
+     "Offset the red channel 3 px",
+     "Date text in a VCR font"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "توهج نيون حول جسم",
+    "g": "ضوء",
+    "s": [
+     "Object Mask على الجسم بنسخة",
+     "Find Edges أو Brightness عالي ثم Tint بلون النيون",
+     "Gaussian Blur 20 + نسخة Blur 60، Blend Screen",
+     "Opacity نابض على الإيقاع"
+    ]
+   },
+   "en": {
+    "n": "Neon glow around an object",
+    "g": "Light",
+    "s": [
+     "Object Mask on the object in a copy",
+     "Find Edges or high Brightness, then Tint in the neon color",
+     "Gaussian Blur 20 + a Blur 60 copy, Blend Screen",
+     "Opacity pulsing on the beat"
+    ]
+   },
+   "level": 3
+  },
+  {
+   "ar": {
+    "n": "تثبيت Warp Stabilizer",
+    "g": "تنظيف",
+    "s": [
+     "Smoothness 5 إلى 15%",
+     "Method: Position, Scale, Rotation",
+     "Rolling Shutter: Subspace Warp عند الحاجة",
+     "Crop Less - Smooth More حسب الحالة"
+    ]
+   },
+   "en": {
+    "n": "Warp Stabilizer",
+    "g": "Cleanup",
+    "s": [
+     "Smoothness 5 to 15%",
+     "Method: Position, Scale, Rotation",
+     "Rolling Shutter: Subspace Warp when needed",
+     "Crop Less - Smooth More as needed"
+    ]
+   },
+   "level": 1
+  }
+ ],
+ "dv": [
+  {
+   "ar": {
+    "n": "فلاش أبيض على الشخص",
+    "g": "ضوء",
+    "s": [
+     "Color: عقدة FLASH + Magic Mask + Track",
+     "Gain كي فريم 1 > 3 > 1 خلال 8 إطارات",
+     "الذروة على Marker الضربة",
+     "راقب الـ Waveform"
+    ]
+   },
+   "en": {
+    "n": "White flash on a person",
+    "g": "Light",
+    "s": [
+     "Color: FLASH node + Magic Mask + Track",
+     "Gain keyframes 1 > 3 > 1 over 8 frames",
+     "Peak on the beat marker",
+     "Watch the waveform"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "توهج ملون حول الشخص",
+    "g": "ضوء",
+    "s": [
+     "عقدة Layer بنفس الماسك (Key Input)",
+     "ResolveFX Glow: Shine Threshold 0.3، Gain 2، Color Filter",
+     "Composite Mode: Screen",
+     "Key Output Gain بكي فريمات للنبض"
+    ]
+   },
+   "en": {
+    "n": "Color glow around a person",
+    "g": "Light",
+    "s": [
+     "Layer node with the same mask (Key Input)",
+     "ResolveFX Glow: Shine Threshold 0.3, Gain 2, Color Filter",
+     "Composite Mode: Screen",
+     "Keyframe Key Output Gain to pulse"
+    ]
+   },
+   "level": 3
+  },
+  {
+   "ar": {
+    "n": "Strobe",
+    "g": "ضوء",
+    "s": [
+     "Adjustment Clip فوق اللقطة",
+     "Color: Offset كي فريمات مرتفع/عادي كل إطارين",
+     "8 إلى 12 ومضة"
+    ]
+   },
+   "en": {
+    "n": "Strobe",
+    "g": "Light",
+    "s": [
+     "Adjustment Clip over the shot",
+     "Color: Offset keyframes high/normal every two frames",
+     "8 to 12 flashes"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "فلاش كاميرا مع اهتزاز",
+    "g": "ضوء",
+    "s": [
+     "Fusion: Background أبيض Merge Blend 0 > 0.85 > 0 في 4 إطارات",
+     "ResolveFX Camera Shake لثلاثة إطارات",
+     "Zoom 1.04"
+    ]
+   },
+   "en": {
+    "n": "Camera flash with shake",
+    "g": "Light",
+    "s": [
+     "Fusion: white Background, Merge Blend 0 > 0.85 > 0 in 4 frames",
+     "ResolveFX Camera Shake for three frames",
+     "Zoom 1.04"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "ar": {
+    "n": "تحت الماء",
+    "g": "ماء",
+    "s": [
+     "Fusion: FastNoise (Detail 3، Seethe Rate 0.3) > Displace Strength 0.02",
+     "Color: Offset أقل أحمر، Gamma نحو السماوي، Sat 85",
+     "Lens Blur بنافذة Circle معكوسة",
+     "Fairlight: Low Pass 600 Hz"
+    ]
+   },
+   "en": {
+    "n": "Underwater",
+    "g": "Water",
+    "s": [
+     "Fusion: FastNoise (Detail 3, Seethe Rate 0.3) > Displace Strength 0.02",
+     "Color: less red in Offset, Gamma toward cyan, Sat 85",
+     "Lens Blur with an inverted Circle window",
+     "Fairlight: Low Pass 600 Hz"
+    ]
+   },
+   "level": 3
+  },
+  {
+   "ar": {
+    "n": "تموج Ripple",
+    "g": "ماء",
+    "s": [
+     "ResolveFX Warp > Ripple",
+     "Amplitude 0.2، Wavelength 0.1، Speed 1",
+     "كي فريم Amplitude 0 > 0.2 > 0"
+    ]
+   },
+   "en": {
+    "n": "Ripple",
+    "g": "Water",
+    "s": [
+     "ResolveFX Warp > Ripple",
+     "Amplitude 0.2, Wavelength 0.1, Speed 1",
+     "Keyframe Amplitude 0 > 0.2 > 0"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "ar": {
+    "n": "انعكاس بحيرة",
+    "g": "ماء",
+    "s": [
+     "Fusion: MediaIn > Transform (Flip Vertical) + Center Y أسفل",
+     "Displace بـ FastNoise أفقي ضعيف",
+     "Merge تحت الأصل، Blend 0.6",
+     "Color: أغمق وأقل تشبعاً"
+    ]
+   },
+   "en": {
+    "n": "Lake reflection",
+    "g": "Water",
+    "s": [
+     "Fusion: MediaIn > Transform (Flip Vertical) + lower Center Y",
+     "Displace with weak horizontal FastNoise",
+     "Merge under the original, Blend 0.6",
+     "Color: darker and less saturated"
+    ]
+   },
+   "level": 3
+  },
+  {
+   "ar": {
+    "n": "حرارة صاعدة",
+    "g": "ماء",
+    "s": [
+     "ResolveFX Waviness: Amplitude صغير، Speed سريع",
+     "Window على المنطقة Softness عالي"
+    ]
+   },
+   "en": {
+    "n": "Heat haze",
+    "g": "Water",
+    "s": [
+     "ResolveFX Waviness: small Amplitude, fast Speed",
+     "Window on the area with high softness"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "Whip Pan",
+    "g": "انتقال",
+    "s": [
+     "Adjustment Clip 10 إطارات",
+     "Fusion Transform: Center X 0.5 > 1.5، Ease In",
+     "Settings: Motion Blur، Quality 8، Shutter 360",
+     "Edges: Mirror"
+    ]
+   },
+   "en": {
+    "n": "Whip pan",
+    "g": "Transition",
+    "s": [
+     "10-frame Adjustment Clip",
+     "Fusion Transform: Center X 0.5 > 1.5, Ease In",
+     "Settings: Motion Blur, Quality 8, Shutter 360",
+     "Edges: Mirror"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "Zoom Punch",
+    "g": "انتقال",
+    "s": [
+     "Fusion Transform: Size 1 > 2.5 في 6 إطارات",
+     "Motion Blur",
+     "اللقطة الثانية 2.5 > 1 Ease Out"
+    ]
+   },
+   "en": {
+    "n": "Zoom punch",
+    "g": "Transition",
+    "s": [
+     "Fusion Transform: Size 1 > 2.5 in 6 frames",
+     "Motion Blur",
+     "Second clip 2.5 > 1 Ease Out"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "ar": {
+    "n": "Glitch",
+    "g": "رقمي",
+    "s": [
+     "Fusion: Channel Booleans لفصل القنوات وإزاحة الأحمر ±8 بكسل",
+     "ResolveFX Analog Damage أو قوالب Glitch",
+     "قص عشوائي سريع"
+    ]
+   },
+   "en": {
+    "n": "Glitch",
+    "g": "Digital",
+    "s": [
+     "Fusion: Channel Booleans to split channels and offset red ±8 px",
+     "ResolveFX Analog Damage or Glitch templates",
+     "Fast random cuts"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "Light Leak",
+    "g": "ضوء",
+    "s": [
+     "لقطة تسريب فوق القطع",
+     "Composite Mode: Screen أو Add",
+     "Opacity 70"
+    ]
+   },
+   "en": {
+    "n": "Light leak",
+    "g": "Light",
+    "s": [
+     "Leak footage over the cut",
+     "Composite Mode: Screen or Add",
+     "Opacity 70"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "ar": {
+    "n": "اهتزاز الكاميرا",
+    "g": "حركة",
+    "s": [
+     "ResolveFX Camera Shake على Adjustment Clip",
+     "Motion Scale صغير، Speed متوسط",
+     "Motion Blur خفيف"
+    ]
+   },
+   "en": {
+    "n": "Camera shake",
+    "g": "Motion",
+    "s": [
+     "ResolveFX Camera Shake on an Adjustment Clip",
+     "Small Motion Scale, medium Speed",
+     "Light motion blur"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "ar": {
+    "n": "نص خلف الشخص",
+    "g": "خدع",
+    "s": [
+     "اللقطة V1، النص V2، نسخة V3",
+     "Color على V3: Magic Mask + Alpha Output",
+     "Render in Place لتسريع التشغيل"
+    ]
+   },
+   "en": {
+    "n": "Text behind subject",
+    "g": "Tricks",
+    "s": [
+     "Shot V1, text V2, copy V3",
+     "Color on V3: Magic Mask + Alpha Output",
+     "Render in Place for speed"
+    ]
+   },
+   "level": 3
+  },
+  {
+   "ar": {
+    "n": "تجميد وتعريف الشخصية",
+    "g": "خدع",
+    "s": [
+     "كليك يمين > Freeze Frame",
+     "نسخة فوقها مع Magic Mask و Alpha Output",
+     "الخلفية Sat 0 و Gain 0.6",
+     "الاسم بـ Text+"
+    ]
+   },
+   "en": {
+    "n": "Freeze frame intro",
+    "g": "Tricks",
+    "s": [
+     "Right-click > Freeze Frame",
+     "A copy above with Magic Mask and Alpha Output",
+     "Background Sat 0 and Gain 0.6",
+     "Name with Text+"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "الاستنساخ",
+    "g": "خدع",
+    "s": [
+     "كاميرا ثابتة، لقطتان",
+     "العليا: Window مستطيل Soft 30 + Alpha Output"
+    ]
+   },
+   "en": {
+    "n": "Clone",
+    "g": "Tricks",
+    "s": [
+     "Locked camera, two takes",
+     "Top one: rectangle window Soft 30 + Alpha Output"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "استبدال السماء",
+    "g": "خدع",
+    "s": [
+     "Qualifier أو Magic Mask على السماء + Alpha Output معكوس",
+     "سماء جديدة تحتها",
+     "طابق اللون",
+     "Tracker إذا تحركت الكاميرا"
+    ]
+   },
+   "en": {
+    "n": "Sky replacement",
+    "g": "Tricks",
+    "s": [
+     "Qualifier or Magic Mask on the sky + inverted Alpha Output",
+     "New sky underneath",
+     "Match color",
+     "Tracker if the camera moves"
+    ]
+   },
+   "level": 3
+  },
+  {
+   "ar": {
+    "n": "Blur وجه متتبع",
+    "g": "تنظيف",
+    "s": [
+     "Color: Circle على الوجه + Track",
+     "ResolveFX Blur أو Mosaic داخل النافذة"
+    ]
+   },
+   "en": {
+    "n": "Tracked face blur",
+    "g": "Cleanup",
+    "s": [
+     "Color: Circle on the face + Track",
+     "ResolveFX Blur or Mosaic inside the window"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "ar": {
+    "n": "إزالة شيء",
+    "g": "تنظيف",
+    "s": [
+     "Window حول الشيء + Track",
+     "ResolveFX Object Removal > Scene Analysis",
+     "راجع الحواف"
+    ]
+   },
+   "en": {
+    "n": "Object removal",
+    "g": "Cleanup",
+    "s": [
+     "Window around the object + Track",
+     "ResolveFX Object Removal > Scene Analysis",
+     "Check the edges"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "VHS",
+    "g": "رقمي",
+    "s": [
+     "ResolveFX Analog Damage",
+     "Lift مرفوع، Sat 70",
+     "Text+ بالتاريخ"
+    ]
+   },
+   "en": {
+    "n": "VHS",
+    "g": "Digital",
+    "s": [
+     "ResolveFX Analog Damage",
+     "Lifted Lift, Sat 70",
+     "Date in Text+"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "لوك فيلم كامل",
+    "g": "ضوء",
+    "s": [
+     "Film Look Creator بإعداد Cinematic",
+     "Halation 0.3، Grain 0.2",
+     "Gate Weave خفيف"
+    ]
+   },
+   "en": {
+    "n": "Full film look",
+    "g": "Light",
+    "s": [
+     "Film Look Creator with a Cinematic preset",
+     "Halation 0.3, Grain 0.2",
+     "Light Gate Weave"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "ar": {
+    "n": "تثبيت اللقطة",
+    "g": "تنظيف",
+    "s": [
+     "Inspector > Stabilization > Perspective",
+     "Smooth 0.25، Strength 0.8",
+     "أو Color > Tracker > Stabilizer"
+    ]
+   },
+   "en": {
+    "n": "Stabilization",
+    "g": "Cleanup",
+    "s": [
+     "Inspector > Stabilization > Perspective",
+     "Smooth 0.25, Strength 0.8",
+     "Or Color > Tracker > Stabilizer"
+    ]
+   },
+   "level": 1
+  }
+ ]
+}

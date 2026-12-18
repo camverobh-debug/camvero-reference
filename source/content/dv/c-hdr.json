@@ -1,0 +1,46 @@
+{
+ "id": "c-hdr",
+ "prog": "dv",
+ "topic": "color",
+ "level": 3,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "HDR و Dolby Vision و RAW",
+  "g": "تعرف متى وكيف تسلّم HDR وتستخرج أفضل ما في RAW.",
+  "p": [
+   "HDR في RCM: Output: Rec.2100 ST2084 (PQ) 1000 nits أو HLG. السكوبات بالنِت. HDR Palette مثالي للتحكم بالمناطق. Dolby Vision (Studio): Analysis ثم Trims لنسخة SDR.",
+   "RAW (BRAW، R3D، ARRIRAW، ProRes RAW): تبويب Camera Raw في Color للتحكم بـ ISO و White Balance و Exposure بلا خسارة."
+  ],
+  "s": [
+   "تسلسل تجريبي بـ Output PQ 1000 nits.",
+   "فعّل HDR mode في السكوبات.",
+   "HDR Palette: Specular للتحكم بالإضاءات القوية.",
+   "Camera Raw: Decode Using Clip، ثم عدّل Exposure."
+  ],
+  "x": "نفس المقطع SDR و HLG.",
+  "w": [
+   "HDR بلا شاشة HDR للمراجعة"
+  ]
+ },
+ "en": {
+  "t": "HDR, Dolby Vision and RAW",
+  "g": "Know when and how to deliver HDR and get the most from RAW.",
+  "p": [
+   "HDR in RCM: Output: Rec.2100 ST2084 (PQ) 1000 nits or HLG. Scopes in nits. The HDR Palette is ideal for zone control. Dolby Vision (Studio): Analysis, then Trims for the SDR version.",
+   "RAW (BRAW, R3D, ARRIRAW, ProRes RAW): the Camera Raw tab in Color controls ISO, White Balance and Exposure losslessly."
+  ],
+  "s": [
+   "A test timeline with PQ 1000 nits output.",
+   "Enable HDR mode in the scopes.",
+   "HDR Palette: Specular for strong highlights.",
+   "Camera Raw: Decode Using Clip, then adjust Exposure."
+  ],
+  "x": "The same clip as SDR and HLG.",
+  "w": [
+   "HDR without an HDR display to review"
+  ]
+ },
+ "keys": [],
+ "diagram": "hdr",
+ "media": []
+}

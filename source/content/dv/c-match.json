@@ -1,0 +1,64 @@
+{
+ "id": "c-match",
+ "prog": "dv",
+ "topic": "color",
+ "level": 3,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "مطابقة اللقطات والـ Gallery",
+  "g": "كل المشهد يبدو كلحظة واحدة.",
+  "p": [
+   "Gallery Stills: Grab Still (Ctrl+Alt+G) لمرجع، ثم Wipe (Ctrl+W) للمقارنة بالتقسيم. Shot Match التلقائي كنقطة بداية. نسخ التلوين: Middle Click، أو = (اللقطة السابقة) و - (قبل السابقة).",
+   "الإصدار 21 أضاف Group Color Grade Versions لإدارة نسخ المجموعة، و MultiMaster Trim Manager لنسخ العرض المتعددة."
+  ],
+  "s": [
+   "لوّن اللقطة البطلة.",
+   "Grab Still.",
+   "على اللقطة التالية: Wipe وقارن.",
+   "طابق الأسود ثم الأبيض ثم الـ Parade ثم البشرة.",
+   "شغّل المشهد كاملاً."
+  ],
+  "x": "لقطة جوال ولقطة كاميرا متطابقتان.",
+  "w": [
+   "المطابقة على إطار ثابت فقط"
+  ]
+ },
+ "en": {
+  "t": "Shot matching and the Gallery",
+  "g": "The whole scene looks like one moment.",
+  "p": [
+   "Gallery stills: Grab Still (Ctrl+Alt+G) for a reference, then Wipe (Ctrl+W) to compare with a split. Automatic Shot Match as a starting point. Copying grades: middle-click, or = (previous clip) and - (two clips back).",
+   "Version 21 added Group Color Grade Versions to manage group versions, and a MultiMaster Trim Manager for multiple output versions."
+  ],
+  "s": [
+   "Grade the hero shot.",
+   "Grab Still.",
+   "On the next shot: Wipe and compare.",
+   "Match black, then white, then the parade, then skin.",
+   "Play the whole scene."
+  ],
+  "x": "A phone shot and a camera shot matched.",
+  "w": [
+   "Matching on a still frame only"
+  ]
+ },
+ "keys": [
+  [
+   "Ctrl+W",
+   "Wipe",
+   "Wipe"
+  ],
+  [
+   "=",
+   "تلوين اللقطة السابقة",
+   "Grade from previous clip"
+  ],
+  [
+   "-",
+   "تلوين قبل السابقة",
+   "Grade from two clips back"
+  ]
+ ],
+ "diagram": null,
+ "media": []
+}

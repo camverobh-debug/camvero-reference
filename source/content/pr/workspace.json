@@ -1,0 +1,76 @@
+{
+ "id": "workspace",
+ "prog": "pr",
+ "topic": "base",
+ "level": 1,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "مساحة العمل والاختصارات المخصصة",
+  "g": "واجهة مرتبة لكل مرحلة، واختصارات تجعل يدك اليسرى على الكيبورد دائماً.",
+  "p": [
+   "بريمير الحديث يعتمد على لوحة Properties التي تعرض أهم الخصائص للعنصر المحدد (الحركة، النص، الصوت، اللون الأساسي)، وتبقى لوحة Effect Controls للتحكم الكامل بالكي فريمات والماسكات.",
+   "الفكرة: Workspace لكل مهمة. واحد للمونتاج (التايملاين كبير)، واحد للمؤثرات (Effect Controls و Effects ظاهرة)، والتلوين أصبح له وضع مستقل اسمه Color Mode."
+  ],
+  "s": [
+   "Window > Workspaces > Editing ثم رتب اللوحات، واحفظها: Window > Workspaces > Save as New Workspace باسم PRO-EDIT.",
+   "كرر لمساحة FX تحتوي Effects و Effect Controls و Essential Graphics.",
+   "افتح Edit > Keyboard Shortcuts (Ctrl+Alt+K) وابحث عن Ripple Trim Previous Edit to Playhead وتأكد أنها Q، و Next هي W.",
+   "أضف اختصارات غير موجودة افتراضياً: Nest على Alt+N، Add Edit to All Tracks يبقى Ctrl+Shift+K، و Frame Hold Segment على Shift+F.",
+   "احفظ ملف الاختصارات باسمك وانسخه احتياطياً من قسم القوالب."
+  ],
+  "x": "نفّذ مونتاجاً لمدة دقيقة بلا ماوس إلا للسحب من لوحة Project. سجّل كم مرة لمست الماوس.",
+  "w": [
+   "استخدام Workspace واحد لكل شيء فتصغر الشاشات",
+   "حفظ التعديلات فوق الـ Workspace الأصلي بدل نسخة جديدة"
+  ]
+ },
+ "en": {
+  "t": "Workspaces and custom shortcuts",
+  "g": "A clean layout for every stage, and shortcuts that keep your left hand on the keyboard.",
+  "p": [
+   "Modern Premiere relies on the Properties panel, which shows the key properties of the selected item (motion, text, audio, basic color). Effect Controls remains the place for full keyframe and mask control.",
+   "The idea: one workspace per task. One for editing (big timeline), one for effects (Effect Controls and Effects visible). Color now has its own Color Mode."
+  ],
+  "s": [
+   "Window > Workspaces > Editing, arrange panels, then Window > Workspaces > Save as New Workspace named PRO-EDIT.",
+   "Repeat for an FX workspace with Effects, Effect Controls and Essential Graphics.",
+   "Open Edit > Keyboard Shortcuts (Ctrl+Alt+K), search Ripple Trim Previous Edit to Playhead and make sure it is Q, and Next is W.",
+   "Add missing shortcuts: Nest on Alt+N, keep Add Edit to All Tracks on Ctrl+Shift+K, Frame Hold Segment on Shift+F.",
+   "Save the shortcut set under your name and back it up."
+  ],
+  "x": "Edit one minute without the mouse except for dragging from the Project panel. Count how many times you touched the mouse.",
+  "w": [
+   "One workspace for everything so every panel is tiny",
+   "Saving changes over the original workspace instead of a new one"
+  ]
+ },
+ "keys": [
+  [
+   "Ctrl+Alt+K",
+   "نافذة الاختصارات",
+   "Keyboard shortcuts"
+  ],
+  [
+   "`",
+   "تكبير اللوحة النشطة",
+   "Maximize panel"
+  ],
+  [
+   "Shift+5",
+   "Effect Controls",
+   "Effect Controls"
+  ],
+  [
+   "Shift+7",
+   "Effects",
+   "Effects"
+  ],
+  [
+   "Alt+Shift+1..9",
+   "التبديل بين مساحات العمل",
+   "Switch workspaces"
+  ]
+ ],
+ "diagram": null,
+ "media": []
+}

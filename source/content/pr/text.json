@@ -1,0 +1,61 @@
+{
+ "id": "text",
+ "prog": "pr",
+ "topic": "text",
+ "level": 2,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "النصوص والجرافيك المتحرك",
+  "g": "عناوين وأسماء متحركة بهوية ثابتة تُحفظ كقوالب.",
+  "p": [
+   "أداة Type (T) تكتب مباشرة في الشاشة، وكل خصائص النص في لوحة Properties أو Essential Graphics. احفظ الشكل كـ Text Style ليصبح هويتك.",
+   "العربية: استخدم خطوطاً تدعم العربية جيداً (IBM Plex Sans Arabic، Cairo، Tajawal، Noto Kufi)، واضبط اتجاه الفقرة من اليمين لليسار. المحرك الحديث يدعم العربية، لكن تحقق من ربط الحروف بعد التصدير.",
+   "MOGRT قوالب جاهزة قابلة للتعديل من After Effects، و Responsive Design يجعل الخلفية تتمدد مع طول النص، و Pin To يثبت العناصر ببعضها."
+  ],
+  "s": [
+   "اكتب اسماً وعنواناً، ضع خلفية مستطيل بـ Shape، واجعل الخلفية Pin To النص في Responsive Design.",
+   "حرّك الدخول بـ Position و Opacity مع Ease Out، والخروج بـ Ease In.",
+   "احفظ النتيجة كـ Motion Graphics Template أو Text Style.",
+   "استورد MOGRT جاهز من Essential Graphics > Browse، وعدّل النص واللون من Properties."
+  ],
+  "x": "صمم Lower Third متحرك باسمك يتمدد تلقائياً مع طول الاسم، واحفظه كقالب.",
+  "w": [
+   "نص أصغر من 4% من ارتفاع الشاشة في الريلز",
+   "نص على منطقة واجهة المنصة (الأزرار في اليمين والأسفل)"
+  ]
+ },
+ "en": {
+  "t": "Titles and motion graphics",
+  "g": "Animated titles and names with a consistent identity, saved as templates.",
+  "p": [
+   "The Type tool (T) writes directly in the monitor, and all text properties live in the Properties panel or Essential Graphics. Save the look as a Text Style so it becomes your identity.",
+   "Arabic: use fonts with good Arabic support (IBM Plex Sans Arabic, Cairo, Tajawal, Noto Kufi), and set the paragraph direction right to left. The modern engine supports Arabic, but check letter joining after export.",
+   "MOGRTs are editable templates from After Effects, Responsive Design makes a background stretch with the text length, and Pin To locks elements together."
+  ],
+  "s": [
+   "Type a name and a title, add a rectangle background with Shape, and Pin it to the text in Responsive Design.",
+   "Animate the entrance with Position and Opacity using Ease Out, and the exit with Ease In.",
+   "Save the result as a Motion Graphics Template or Text Style.",
+   "Import a ready MOGRT from Essential Graphics > Browse and edit text and color from Properties."
+  ],
+  "x": "Design an animated lower third with your name that stretches automatically with the name length, and save it as a template.",
+  "w": [
+   "Text smaller than 4% of screen height in Reels",
+   "Text under the platform interface (buttons on the right and bottom)"
+  ]
+ },
+ "keys": [
+  [
+   "T",
+   "أداة النص",
+   "Type tool"
+  ],
+  [
+   "Ctrl+Alt+Shift+T",
+   "نص جديد (حسب إعدادك)",
+   "New text (depends on setup)"
+  ]
+ ],
+ "diagram": "safe",
+ "media": []
+}

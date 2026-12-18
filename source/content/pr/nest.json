@@ -1,0 +1,52 @@
+{
+ "id": "nest",
+ "prog": "pr",
+ "topic": "edit",
+ "level": 1,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "الـ Nest والتنظيم داخل التايملاين",
+  "g": "تايملاين مقروء يفهمه أي شخص يفتحه.",
+  "p": [
+   "الـ Nest يحول مجموعة لقطات إلى كليب واحد قابل للتعديل. استخدمه للمؤثرات التي تشمل عدة طبقات (مثل الفلاش على شخص)، أو لتطبيق مؤثر واحد على مشهد كامل.",
+   "رتب المسارات: V1 للأساس، V2 للـ B-roll، V3 للنصوص، V4 لطبقات التعديل. A1 و A2 للحوار، A3 للمؤثرات، A4 و A5 للموسيقى."
+  ],
+  "s": [
+   "حدد اللقطات > كليك يمين > Nest (أو Alt+N إذا أضفته).",
+   "سمّ المسارات بالنقر المزدوج على اسمها.",
+   "لوّن اللقطات بالـ Labels حسب النوع.",
+   "استخدم Sequence Index في الإصدارات الحديثة للبحث داخل التايملاين."
+  ],
+  "x": "افتح أكثر تايملاين فوضوي لديك ونظّمه بنظام المسارات أعلاه.",
+  "w": [
+   "عمل Nest مبكراً قبل اعتماد المونتاج فيصعب التعديل"
+  ]
+ },
+ "en": {
+  "t": "Nesting and timeline organization",
+  "g": "A readable timeline anyone can understand when they open it.",
+  "p": [
+   "A Nest turns a group of clips into one editable clip. Use it for multi-layer effects (like a flash on a subject), or to apply one effect to a whole scene.",
+   "Organize tracks: V1 base, V2 B-roll, V3 text, V4 adjustment layers. A1 and A2 dialogue, A3 sound effects, A4 and A5 music."
+  ],
+  "s": [
+   "Select clips > right-click > Nest (or Alt+N if you added it).",
+   "Name tracks by double-clicking their names.",
+   "Color clips with labels by type.",
+   "Use the Sequence Index in recent versions to search inside the timeline."
+  ],
+  "x": "Open your messiest timeline and organize it with the track system above.",
+  "w": [
+   "Nesting too early before the edit is locked, making changes harder"
+  ]
+ },
+ "keys": [
+  [
+   "Alt+N",
+   "Nest (مخصص)",
+   "Nest (custom)"
+  ]
+ ],
+ "diagram": "tracks",
+ "media": []
+}

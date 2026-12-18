@@ -1,0 +1,48 @@
+{
+ "id": "c-skin",
+ "prog": "dv",
+ "topic": "color",
+ "level": 3,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "البشرة و Face Refinement",
+  "g": "بشرة طبيعية لكل الألوان تحت أي لوك.",
+  "p": [
+   "البشرة على Skin Tone Indicator في الـ Vectorscope. Color Slice فيه تحكم خاص بالبشرة. Face Refinement (Studio) يتتبع الوجه ويعطي Smoothing و Eye/Lip/Cheek controls، والإصدار 21 أضاف Blemish Removal و Face Reshaper.",
+   "لحماية البشرة من اللوك: Qualifier على البشرة في Parallel node مع تصحيح يعيدها للخط."
+  ],
+  "s": [
+   "Window على الوجه لرؤية البشرة في الـ Vectorscope.",
+   "Qualifier 3D على الخد، Matte Finesse.",
+   "عجلة Gamma نحو الخط.",
+   "Face Refinement: Smoothing 20 إلى 30 فقط."
+  ],
+  "x": "شخصان بلونين مختلفين على الخط.",
+  "w": [
+   "بشرة برتقالية مبالغة",
+   "تنعيم بلاستيكي"
+  ]
+ },
+ "en": {
+  "t": "Skin and Face Refinement",
+  "g": "Natural skin for every tone under any look.",
+  "p": [
+   "Skin sits on the Skin Tone Indicator in the vectorscope. Color Slice has a dedicated skin control. Face Refinement (Studio) tracks the face and gives smoothing and eye/lip/cheek controls, and version 21 added Blemish Removal and Face Reshaper.",
+   "To protect skin from the look: a Qualifier on skin in a Parallel node with a correction that brings it back to the line."
+  ],
+  "s": [
+   "A window on the face to see skin in the vectorscope.",
+   "3D Qualifier on the cheek, Matte Finesse.",
+   "Gamma wheel toward the line.",
+   "Face Refinement: Smoothing 20 to 30 only."
+  ],
+  "x": "Two people of different tones on the line.",
+  "w": [
+   "Overdone orange skin",
+   "Plastic smoothing"
+  ]
+ },
+ "keys": [],
+ "diagram": "vector",
+ "media": []
+}

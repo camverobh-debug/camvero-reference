@@ -1,0 +1,65 @@
+{
+ "id": "match",
+ "prog": "pr",
+ "topic": "color",
+ "level": 3,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "مطابقة اللقطات Shot Matching",
+  "g": "لقطات من كاميرات وأوقات مختلفة تبدو كأنها من نفس اللحظة.",
+  "p": [
+   "المطابقة تبدأ بالأرقام: مستوى الأسود، مستوى الأبيض، موقع البشرة، والتوازن في الـ Parade. ثم العين أخيراً.",
+   "أدوات بريمير: Comparison View (Side by Side أو Split)، Color Match مع Face Detection في Lumetri، والـ Clip Grid في Color Mode لرؤية المشهد كاملاً، وتعديلات Group لتوحيد مشهد."
+  ],
+  "s": [
+   "اختر اللقطة البطلة (Hero) ولوّنها أولاً.",
+   "فعّل Comparison View واجعلها المرجع.",
+   "طابق الأسود: Blacks أو Exposure Black Level حتى يتساوى أسفل الـ Waveform.",
+   "طابق الأبيض بـ Highlights أو Whites.",
+   "طابق التوازن: نفس شكل الـ Parade.",
+   "طابق البشرة: نفس الموقع على Vectorscope.",
+   "أخيراً بالعين، ثم شاهد المشهد كاملاً بالتشغيل."
+  ],
+  "x": "صوّر نفس الشخص بالجوال والكاميرا، وطابق اللقطتين.",
+  "w": [
+   "المطابقة على صورة ثابتة دون التشغيل",
+   "المطابقة بالعين وحدها"
+  ]
+ },
+ "en": {
+  "t": "Shot matching",
+  "g": "Shots from different cameras and times look like the same moment.",
+  "p": [
+   "Matching starts with numbers: black level, white level, skin position and balance in the parade. Then the eye last.",
+   "Premiere tools: Comparison View (side by side or split), Color Match with Face Detection in Lumetri, the Clip Grid in Color Mode to see the whole scene, and Group adjustments to unify a scene."
+  ],
+  "s": [
+   "Choose the hero shot and grade it first.",
+   "Enable Comparison View and make it the reference.",
+   "Match blacks: Blacks or Exposure Black Level until the bottom of the waveform aligns.",
+   "Match whites with Highlights or Whites.",
+   "Match balance: the same parade shape.",
+   "Match skin: the same position on the vectorscope.",
+   "Finally by eye, then watch the whole scene in playback."
+  ],
+  "x": "Film the same person with a phone and a camera, and match the two shots.",
+  "w": [
+   "Matching on a still frame without playback",
+   "Matching by eye alone"
+  ]
+ },
+ "keys": [
+  [
+   "Ctrl+Alt+V",
+   "لصق التلوين",
+   "Paste grade"
+  ],
+  [
+   "Up / Down",
+   "التنقل بين اللقطات",
+   "Move between shots"
+  ]
+ ],
+ "diagram": null,
+ "media": []
+}

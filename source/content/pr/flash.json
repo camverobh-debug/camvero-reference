@@ -1,0 +1,74 @@
+{
+ "id": "flash",
+ "prog": "pr",
+ "topic": "fx",
+ "level": 2,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "مؤثر الفلاش على شخص أو شيء",
+  "g": "تجعل شخصاً أو جسماً يومض ويتوهج بينما الخلفية ثابتة، بأربعة أشكال.",
+  "p": [
+   "الفكرة دائماً واحدة: نسخة من اللقطة فوق الأصل، نعزل فيها الشخص بالماسك، ثم نحرّك سطوعه أو توهجه بكي فريمات سريعة. الفرق بين الأشكال هو نوع الضوء.",
+   "منذ أن أضاف بريمير Object Mask بالذكاء الاصطناعي صار عزل الشخص بنقرة، مع خيار حواف Sharp أو Smooth (في 26.2). في الإصدارات الأقدم استخدم Pen Mask مع Track Forward، أو Roto Brush في After Effects.",
+   "الأنواع الأربعة: (1) Subject Flash أبيض على الشخص فقط، (2) Glow Pulse توهج ملون حول الشخص على الإيقاع، (3) Strobe ومضات متتالية، (4) Camera Flash على الإطار كله مع اهتزاز. كل وصفة موجودة بالأرقام في مكتبة المؤثرات."
+  ],
+  "s": [
+   "ضع اللقطة على V1، واضغط Alt+سحب لنسخها إلى V2.",
+   "على V2: Opacity > Object Mask (أو Pen Mask) واختر الشخص، ثم Track حتى نهاية اللقطة. Feather = 8.",
+   "أضف على V2 مؤثر Brightness & Contrast أو Lumetri: Exposure، واجعل كي فريمات: 0 ثم +3 خلال إطارين ثم 0 خلال 6 إطارات.",
+   "للتوهج: انسخ V2 إلى V3، أضف Gaussian Blur = 60 و Repeat Edge Pixels، و Blend Mode = Screen، ثم لوّنه بـ Tint أو Lumetri Temperature.",
+   "حدد V2 و V3 > Nest باسم FLASH. هكذا يمكنك نقله أو تكراره.",
+   "طابق الومضة على ضربة الموسيقى: ضع Marker على الضربة واجعل ذروة الكي فريم عليها تماماً.",
+   "للتصفيق الكامل: أضف طبقة Color Matte بيضاء بـ Opacity من 0 إلى 80 إلى 0 خلال 4 إطارات، مع Transform اهتزاز صغير."
+  ],
+  "x": "صوّر شخصاً يرقص أو يقفز، واصنع ومضة بيضاء على الشخص فقط عند كل ضربة إيقاع لمدة 10 ثوانٍ، ثم نسخة Glow ملونة.",
+  "w": [
+   "ماسك بلا تتبع فيخرج الضوء عن الشخص",
+   "ومضة أطول من 8 إطارات تفقد القوة",
+   "Blend Normal للتوهج بدل Screen فيصبح الضوء رمادياً"
+  ]
+ },
+ "en": {
+  "t": "Flash effect on a person or object",
+  "g": "Make a person or object flash and glow while the background stays still, in four styles.",
+  "p": [
+   "The idea is always the same: a copy of the shot above the original, the subject isolated with a mask, then fast keyframes on its brightness or glow. The styles differ only in the kind of light.",
+   "Since Premiere added the AI Object Mask, isolating a person takes one click, with Sharp or Smooth edges (in 26.2). In older versions use a Pen Mask with Track Forward, or Roto Brush in After Effects.",
+   "The four styles: (1) Subject Flash, white on the person only, (2) Glow Pulse, a colored glow around the person on the beat, (3) Strobe, repeated flashes, (4) Camera Flash on the whole frame with a shake. Each recipe is in the Effects library with exact numbers."
+  ],
+  "s": [
+   "Put the shot on V1 and Alt+drag to copy it to V2.",
+   "On V2: Opacity > Object Mask (or Pen Mask), select the person, then track to the end of the clip. Feather = 8.",
+   "On V2 add Brightness & Contrast or Lumetri Exposure with keyframes: 0, then +3 over two frames, then 0 over 6 frames.",
+   "For the glow: copy V2 to V3, add Gaussian Blur = 60 with Repeat Edge Pixels, Blend Mode = Screen, then tint it with Tint or Lumetri Temperature.",
+   "Select V2 and V3 > Nest as FLASH so you can move or repeat it.",
+   "Land the flash on the music hit: put a marker on the beat and place the keyframe peak exactly on it.",
+   "For a full camera flash: add a white Color Matte with Opacity 0 to 80 to 0 over 4 frames, with a small Transform shake."
+  ],
+  "x": "Film someone dancing or jumping and make a white flash on the person only on every beat for 10 seconds, then a colored glow version.",
+  "w": [
+   "A mask without tracking so the light slides off the person",
+   "A flash longer than 8 frames loses its punch",
+   "Normal blend for the glow instead of Screen, so the light turns gray"
+  ]
+ },
+ "keys": [
+  [
+   "Alt+سحب",
+   "نسخ الطبقة",
+   "Copy layer"
+  ],
+  [
+   "M",
+   "Marker على الضربة",
+   "Marker on the beat"
+  ],
+  [
+   "Alt+N",
+   "Nest",
+   "Nest"
+  ]
+ ],
+ "diagram": "flash",
+ "media": []
+}

@@ -1,0 +1,48 @@
+{
+ "id": "c-looks",
+ "prog": "dv",
+ "topic": "color",
+ "level": 3,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "اللوكات و Film Look Creator و LUTs",
+  "g": "تبني لوكات سينمائية وتعرف مكان كل LUT.",
+  "p": [
+   "Film Look Creator (Studio، الإصدار 19) يجمع في أداة واحدة: Film Contrast و Halation و Bloom و Grain و Gate Weave و Vignette و Split Tone، مع إعدادات جاهزة.",
+   "LUT تقني (LOG إلى Rec.709) أول الشجرة أو استبدله بـ CST/RCM. LUT إبداعي بعد التصحيح في عقدة بـ Key Output Gain أقل من 1 لتخفيف شدته. يمكن تصدير أي تلوين كـ LUT: كليك يمين على اللقطة > Generate LUT."
+  ],
+  "s": [
+   "عقدة LOOK: Film Look Creator بإعداد 65mm أو Cinematic.",
+   "خفف Halation و Grain.",
+   "LUT إبداعي: كليك يمين على العقدة > LUT، ثم Key Output Gain 0.6.",
+   "جرّب لوكات المحاكي وصدّرها .cube واستوردها في Project Settings > Color Management > LUT Folder."
+  ],
+  "x": "ثلاثة لوكات لنفس المشهد.",
+  "w": [
+   "لوك قوي على تصحيح خاطئ",
+   "LUT تحويل مزدوج"
+  ]
+ },
+ "en": {
+  "t": "Looks, Film Look Creator and LUTs",
+  "g": "Build cinematic looks and know where each LUT goes.",
+  "p": [
+   "Film Look Creator (Studio, version 19) combines in one tool: Film Contrast, Halation, Bloom, Grain, Gate Weave, Vignette and Split Tone, with presets.",
+   "A technical LUT (LOG to Rec.709) goes at the start of the tree, or replace it with CST/RCM. A creative LUT goes after correction in a node with Key Output Gain below 1 to soften it. Any grade can be exported as a LUT: right-click the clip > Generate LUT."
+  ],
+  "s": [
+   "LOOK node: Film Look Creator with a 65mm or Cinematic preset.",
+   "Reduce Halation and Grain.",
+   "Creative LUT: right-click the node > LUT, then Key Output Gain 0.6.",
+   "Try the simulator looks, export as .cube and load them via the LUT folder in Project Settings > Color Management."
+  ],
+  "x": "Three looks for the same scene.",
+  "w": [
+   "A strong look on a wrong correction",
+   "Double conversion LUT"
+  ]
+ },
+ "keys": [],
+ "diagram": "lut",
+ "media": []
+}

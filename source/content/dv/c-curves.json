@@ -1,0 +1,48 @@
+{
+ "id": "c-curves",
+ "prog": "dv",
+ "topic": "color",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "المنحنيات: Custom و HSL Curves",
+  "g": "تحكم دقيق في التباين ولون كل نطاق.",
+  "p": [
+   "Custom Curves: منحنى Y للسطوع وقنوات R و G و B، مع Soft Clip لتنعيم الأطراف. HSL Curves: Hue vs Hue، Hue vs Sat، Hue vs Lum، Lum vs Sat، Sat vs Sat، Sat vs Lum.",
+   "استخدم القطارة على الصورة لإضافة نقاط في المكان الصحيح."
+  ],
+  "s": [
+   "S-Curve خفيف على Y.",
+   "Hue vs Sat: خفض الأخضر.",
+   "Lum vs Sat: خفض تشبع الظلال العميقة.",
+   "Sat vs Sat: ضغط التشبع العالي.",
+   "Hue vs Hue: تحريك البشرة نحو البرتقالي."
+  ],
+  "x": "لقطة طبيعة: سماء أعمق وأخضر أنظف بالمنحنيات فقط.",
+  "w": [
+   "نقاط حادة تسبب Banding"
+  ]
+ },
+ "en": {
+  "t": "Curves: Custom and HSL curves",
+  "g": "Precise control of contrast and the color of each range.",
+  "p": [
+   "Custom Curves: a Y curve for luma and R, G and B channels, with Soft Clip to smooth the ends. HSL Curves: Hue vs Hue, Hue vs Sat, Hue vs Lum, Lum vs Sat, Sat vs Sat, Sat vs Lum.",
+   "Use the eyedropper on the image to add points in the right place."
+  ],
+  "s": [
+   "A light S-curve on Y.",
+   "Hue vs Sat: lower green.",
+   "Lum vs Sat: lower saturation in deep shadows.",
+   "Sat vs Sat: compress high saturation.",
+   "Hue vs Hue: move skin toward orange."
+  ],
+  "x": "A nature shot: deeper sky and cleaner green with curves only.",
+  "w": [
+   "Sharp points causing banding"
+  ]
+ },
+ "keys": [],
+ "diagram": "curves",
+ "media": []
+}

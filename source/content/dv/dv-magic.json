@@ -1,0 +1,52 @@
+{
+ "id": "dv-magic",
+ "prog": "dv",
+ "topic": "mask",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "Magic Mask: عزل الأشخاص والأشياء بالذكاء الاصطناعي",
+  "g": "تعزل أي شخص أو جسم بخطوط بسيطة وتتبعه تلقائياً.",
+  "p": [
+   "Magic Mask في الإصدار 20 أصبح أداة موحدة: ارسم خطاً على الشخص أو الشيء، وأضف خطوطاً بالسالب لاستبعاد أجزاء، ثم Track. الإصدار 21 أضاف Render in Place لتثبيت الماسك وتسريع التشغيل.",
+   "الاستخدامات: إضاءة الوجه، تعتيم الخلفية، تلوين الملابس، الفلاش، النص خلف الشخص، وإزالة الخلفية."
+  ],
+  "s": [
+   "في Color: عقدة جديدة > Magic Mask.",
+   "ارسم خطاً على الشخص، ثم Track Forward و Backward.",
+   "استخدم الخط السالب (-) لاستبعاد ما ليس منه.",
+   "Refine: Consistency و Smooth Border و Clean Black/White.",
+   "Render in Place (21) أو Render Cache لتسريع التشغيل.",
+   "اعكس الماسك بزر Invert لتلوين الخلفية."
+  ],
+  "x": "شخص يمشي: أضئه قليلاً وعتّم الخلفية، كل في عقدة.",
+  "w": [
+   "ماسك بلا Smooth Border فتظهر حافة",
+   "نسيان التتبع للخلف"
+  ]
+ },
+ "en": {
+  "t": "Magic Mask: AI isolation of people and objects",
+  "g": "Isolate any person or object with simple strokes and track it automatically.",
+  "p": [
+   "In version 20 Magic Mask became one unified tool: paint a stroke on the person or object, add negative strokes to exclude parts, then Track. Version 21 added Render in Place to lock the mask and speed up playback.",
+   "Uses: face lighting, background dimming, recoloring clothes, flashes, text behind subject, and background removal."
+  ],
+  "s": [
+   "In Color: new node > Magic Mask.",
+   "Draw a stroke on the person, then Track Forward and Backward.",
+   "Use the negative (-) stroke to exclude what does not belong.",
+   "Refine: Consistency, Smooth Border and Clean Black/White.",
+   "Render in Place (21) or render cache to speed up playback.",
+   "Invert the mask to grade the background."
+  ],
+  "x": "A walking person: lift them slightly and darken the background, each in its own node.",
+  "w": [
+   "No Smooth Border so an edge shows",
+   "Forgetting to track backward"
+  ]
+ },
+ "keys": [],
+ "diagram": "track",
+ "media": []
+}

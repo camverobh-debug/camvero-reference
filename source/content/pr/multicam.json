@@ -1,0 +1,63 @@
+{
+ "id": "multicam",
+ "prog": "pr",
+ "topic": "edit",
+ "level": 1,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "المالتي كام والمزامنة",
+  "g": "مونتاج مقابلة أو بودكاست بعدة كاميرات في وقت التشغيل الحي.",
+  "p": [
+   "حدد اللقطات من كل الكاميرات وملف الصوت الخارجي، ثم كليك يمين > Create Multi-Camera Source Sequence، واختر Synchronize Point: Audio.",
+   "افتح التسلسل في Multi-Camera View من زر المفتاح في شاشة البرنامج، وشغّل، واضغط 1 و 2 و 3 للتبديل أثناء التشغيل."
+  ],
+  "s": [
+   "أنشئ Multicam Source Sequence بالمزامنة على الصوت.",
+   "كليك يمين على المصدر > New Sequence From Clip.",
+   "في Program Monitor فعّل Multi-Camera.",
+   "شغّل واضغط أرقام الكاميرات أثناء الحوار.",
+   "نظف القطعات لاحقاً بـ N أو بالاستبدال: حدد اللقطة واضغط رقم الكاميرا.",
+   "عند الانتهاء: كليك يمين > Multi-Camera > Flatten لتثبيت القطعات وتسهيل التلوين."
+  ],
+  "x": "صوّر نفسك بالجوال واللابتوب معاً وأنت تتكلم، ثم اعمل مالتي كام كاملاً.",
+  "w": [
+   "تلوين المصدر قبل Flatten دون فهم أين يذهب التلوين",
+   "نسيان صوت الكاميرا الثانية مفعّلاً فيحدث صدى"
+  ]
+ },
+ "en": {
+  "t": "Multicam and syncing",
+  "g": "Edit a multi-camera interview or podcast live while playing.",
+  "p": [
+   "Select clips from every camera plus the external audio, right-click > Create Multi-Camera Source Sequence, and choose Synchronize Point: Audio.",
+   "Open the sequence in Multi-Camera View from the wrench menu in the Program monitor, play, and press 1, 2, 3 to switch while playing."
+  ],
+  "s": [
+   "Create a Multicam Source Sequence synced by audio.",
+   "Right-click the source > New Sequence From Clip.",
+   "In the Program Monitor enable Multi-Camera.",
+   "Play and press camera numbers during the dialogue.",
+   "Clean up cuts later with N, or replace: select a clip and press a camera number.",
+   "When done: right-click > Multi-Camera > Flatten to lock the cuts and simplify grading."
+  ],
+  "x": "Film yourself talking with your phone and laptop at the same time, then do a full multicam edit.",
+  "w": [
+   "Grading before Flatten without knowing where the grade goes",
+   "Leaving the second camera audio on so you hear an echo"
+  ]
+ },
+ "keys": [
+  [
+   "1..9",
+   "اختيار الكاميرا",
+   "Choose camera"
+  ],
+  [
+   "Ctrl+1..9",
+   "تبديل الزاوية للقطة المحددة (حسب إعدادك)",
+   "Switch angle of selected clip (depends on setup)"
+  ]
+ ],
+ "diagram": null,
+ "media": []
+}

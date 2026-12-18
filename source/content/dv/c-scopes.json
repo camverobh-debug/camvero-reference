@@ -1,0 +1,46 @@
+{
+ "id": "c-scopes",
+ "prog": "dv",
+ "topic": "color",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "السكوبات في دافنشي",
+  "g": "تقرأ الصورة بالأرقام قبل العين.",
+  "p": [
+   "Workspace > Video Scopes أو زر السكوبات في Color. الأنواع: Waveform، Parade، Vectorscope (مع Show Skin Tone Indicator)، Histogram، و CIE Chromaticity. يمكن عرض 4 سكوبات معاً.",
+   "الأرقام نفسها: الأسود 0 إلى 5، البشرة 45 إلى 75 حسب اللون، الأبيض حتى 100 (أو 1023 في 10-bit). في الإعدادات اختر 10-bit أو IRE أو HDR nits."
+  ],
+  "s": [
+   "افتح السكوبات بوضع 2×2: Waveform، Parade، Vectorscope، Histogram.",
+   "فعّل Skin Tone Indicator و Extents.",
+   "حرّك Lift وراقب أسفل الـ Waveform في المحاكي.",
+   "قيّم 5 لقطات بالأرقام فقط."
+  ],
+  "x": "صحح 5 لقطات دون النظر للصورة.",
+  "w": [
+   "التصحيح بالعين فقط"
+  ]
+ },
+ "en": {
+  "t": "Scopes in DaVinci",
+  "g": "Read the image in numbers before your eyes.",
+  "p": [
+   "Workspace > Video Scopes, or the scopes button in Color. Types: Waveform, Parade, Vectorscope (with Show Skin Tone Indicator), Histogram, and CIE Chromaticity. You can show 4 scopes at once.",
+   "The same numbers: black 0 to 5, skin 45 to 75 depending on tone, white up to 100 (or 1023 in 10-bit). In settings choose 10-bit, IRE or HDR nits."
+  ],
+  "s": [
+   "Open scopes in 2×2: Waveform, Parade, Vectorscope, Histogram.",
+   "Enable Skin Tone Indicator and Extents.",
+   "Move Lift and watch the waveform bottom in the simulator.",
+   "Assess 5 shots by numbers only."
+  ],
+  "x": "Correct 5 shots without looking at the image.",
+  "w": [
+   "Correcting by eye only"
+  ]
+ },
+ "keys": [],
+ "diagram": "scopes",
+ "media": []
+}

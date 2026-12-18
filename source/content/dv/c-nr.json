@@ -1,0 +1,48 @@
+{
+ "id": "c-nr",
+ "prog": "dv",
+ "topic": "color",
+ "level": 3,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "إزالة الضوضاء والحدة والحبيبات",
+  "g": "صورة نظيفة وحادة بملمس سينمائي.",
+  "p": [
+   "Motion Effects في Color: Temporal NR (Frames 2 إلى 3، Motion Estimation: Better، Luma و Chroma Threshold 5 إلى 10) و Spatial NR (Mode: Better أو UltraNR في الإصدارات الحديثة). ضعها في أول عقدة وفعّل Render Cache.",
+   "الحدة: Blur tab > Sharpen بقيمة 0.45 إلى 0.48، أو UltraSharpen (21). الحبيبات: Film Grain في Timeline node."
+  ],
+  "s": [
+   "عقدة 1 NR: Temporal 2 frames، Spatial UltraNR خفيف.",
+   "Render Cache على العقدة.",
+   "Sharpen خفيف في عقدة لاحقة.",
+   "Film Grain في Timeline."
+  ],
+  "x": "لقطة ليلية ISO عالي: قبل وبعد.",
+  "w": [
+   "NR بعد التلوين",
+   "حبيبات قوية تُضغط في يوتيوب"
+  ]
+ },
+ "en": {
+  "t": "Noise reduction, sharpening and grain",
+  "g": "A clean, sharp image with a cinematic texture.",
+  "p": [
+   "Motion Effects in Color: Temporal NR (2 to 3 frames, Motion Estimation: Better, Luma and Chroma Threshold 5 to 10) and Spatial NR (Mode: Better, or UltraNR in recent versions). Put it in the first node and enable render cache.",
+   "Sharpening: Blur tab > Sharpen at 0.45 to 0.48, or UltraSharpen (21). Grain: Film Grain in the Timeline node."
+  ],
+  "s": [
+   "Node 1 NR: Temporal 2 frames, light UltraNR spatial.",
+   "Render cache on the node.",
+   "Light sharpening in a later node.",
+   "Film Grain in the Timeline node."
+  ],
+  "x": "A high-ISO night shot: before and after.",
+  "w": [
+   "NR after the grade",
+   "Heavy grain that YouTube compresses"
+  ]
+ },
+ "keys": [],
+ "diagram": null,
+ "media": []
+}

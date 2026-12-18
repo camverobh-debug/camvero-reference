@@ -1,0 +1,59 @@
+{
+ "id": "fx-pack",
+ "prog": "pr",
+ "topic": "fx",
+ "level": 2,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "المؤثرات الأكثر طلباً: اهتزاز، جليتش، نيون، استنساخ، تجميد، VHS",
+  "g": "ترسانة كاملة من المؤثرات التي يطلبها العملاء مع وصفة دقيقة لكل واحد.",
+  "p": [
+   "هذا الدرس فهرس عملي. كل مؤثر مكتوب بالتفصيل في مكتبة المؤثرات (في الأدوات) بالأرقام، ويمكنك نسخ الوصفة.",
+   "المجموعات: الحركة (Camera Shake، Zoom Punch، Smooth Slide)، الرقمي (Glitch RGB، VHS، Pixel Sort تقريبي)، الضوء (Glow، Light Leak، Lens Flare، Neon Outline)، الخدع (Clone، Freeze Frame مع تعريف الشخصية، Split Screen، Text Behind Subject، Sky Replacement)، التنظيف (Warp Stabilizer، Generative Remove لإزالة الأشياء، Blur الوجوه مع التتبع)."
+  ],
+  "s": [
+   "افتح مكتبة المؤثرات في قسم الأدوات وفلتر حسب المجموعة.",
+   "نفّذ مؤثراً واحداً من كل مجموعة.",
+   "احفظ كل مؤثر ناجح كـ Preset في مجلد Presets باسم واضح.",
+   "للمؤثرات المتعددة الطبقات احفظ المشهد كاملاً في Project منفصل كمكتبة شخصية."
+  ],
+  "x": "اعمل فيديو استعراضي 30 ثانية يحتوي 6 مؤثرات من مجموعات مختلفة.",
+  "w": [
+   "تكديس المؤثرات بلا سبب",
+   "Warp Stabilizer على لقطة فيها Rolling Shutter شديد بدون تفعيل Subspace Warp"
+  ]
+ },
+ "en": {
+  "t": "Most requested effects: shake, glitch, neon, clone, freeze, VHS",
+  "g": "A full arsenal of the effects clients ask for, with an exact recipe for each.",
+  "p": [
+   "This lesson is a practical index. Every effect is written in detail with numbers in the Effects library, and you can copy each recipe.",
+   "Groups: motion (Camera Shake, Zoom Punch, Smooth Slide), digital (Glitch RGB, VHS), light (Glow, Light Leak, Lens Flare, Neon Outline), tricks (Clone, Freeze Frame intro, Split Screen, Text Behind Subject, Sky Replacement), cleanup (Warp Stabilizer, Generative Remove, tracked face blur)."
+  ],
+  "s": [
+   "Open the Effects library and filter by group.",
+   "Do one effect from each group.",
+   "Save each successful effect as a preset with a clear name.",
+   "For multi-layer effects save the whole setup in a separate project as your personal library."
+  ],
+  "x": "Make a 30-second showcase video with 6 effects from different groups.",
+  "w": [
+   "Stacking effects for no reason",
+   "Warp Stabilizer on heavy rolling shutter without Subspace Warp"
+  ]
+ },
+ "keys": [
+  [
+   "Ctrl+Alt+V",
+   "لصق الخصائص",
+   "Paste attributes"
+  ],
+  [
+   "Alt+N",
+   "Nest",
+   "Nest"
+  ]
+ ],
+ "diagram": null,
+ "media": []
+}

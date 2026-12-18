@@ -1,0 +1,41 @@
+{
+ "name": "CAMVERO Reference",
+ "short_name": "CAMVERO",
+ "description": "مرجع بريمير برو ودافنشي ريزولف",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#0a0b0e",
+ "theme_color": "#0a0b0e",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "التحكم عن بعد",
+   "url": "./index.html#/remote"
+  },
+  {
+   "name": "الاختصارات",
+   "url": "./index.html#/keys"
+  }
+ ]
+}

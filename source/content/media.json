@@ -1,0 +1,78 @@
+{
+ "hero:pr": {
+  "img": "media/hero-pr.jpg",
+  "src": "G:/2026/12 اغسطس/DSC02596.JPG"
+ },
+ "hero:dv": {
+  "img": "media/hero-dv.jpg",
+  "src": "G:/2026/Youth City/بناء السفن AFTER/DSC02565.jpg"
+ },
+ "topic:base": {
+  "img": "media/topic-base.jpg",
+  "src": "G:/2026/Youth City/بناء السفن التقليدية/DSC05499.JPG"
+ },
+ "topic:edit": {
+  "img": "media/topic-edit.jpg",
+  "src": "G:/2026/Youth City/بناء السفن التقليدية/DSC05511.JPG"
+ },
+ "topic:trans": {
+  "img": "media/topic-trans.jpg",
+  "src": "G:/2026/12 اغسطس/DSC02596.JPG"
+ },
+ "topic:fx": {
+  "img": "media/topic-fx.jpg",
+  "src": "G:/2026/Youth City/KHALID/After/التامين الاجتماعي/DSC09690.jpg"
+ },
+ "topic:mask": {
+  "img": "media/topic-mask.jpg",
+  "src": "G:/2026/Youth City/بناء السفن AFTER/DSC02556.jpg"
+ },
+ "topic:fusion": {
+  "img": "media/topic-fusion.jpg",
+  "src": "G:/2026/Youth City/بناء السفن التقليدية/DSC05524.JPG"
+ },
+ "topic:text": {
+  "img": "media/topic-text.jpg",
+  "src": "G:/2026/luna/ليالي المحرق/1 ديسمبر - بيت لامع/Untitled Export/DSC08092.jpg"
+ },
+ "topic:audio": {
+  "img": "media/topic-audio.jpg",
+  "src": "G:/2026/luna/ليالي المحرق/1 ديسمبر - بيت لامع/Untitled Export/DSC07974.jpg"
+ },
+ "topic:color": {
+  "img": "media/topic-color.jpg",
+  "src": "G:/2026/12 اغسطس/DSC03396.JPG"
+ },
+ "topic:out": {
+  "img": "media/topic-out.jpg",
+  "src": "G:/2026/Youth City/بناء السفن AFTER/DSC01145.jpg"
+ },
+ "pool": {
+  "list": [
+   "media/pool-00.jpg",
+   "media/pool-01.jpg",
+   "media/pool-02.jpg",
+   "media/pool-03.jpg",
+   "media/pool-04.jpg",
+   "media/pool-05.jpg",
+   "media/pool-06.jpg",
+   "media/pool-07.jpg",
+   "media/pool-08.jpg",
+   "media/pool-09.jpg",
+   "media/pool-10.jpg",
+   "media/pool-11.jpg",
+   "media/pool-12.jpg",
+   "media/pool-13.jpg",
+   "media/pool-14.jpg",
+   "media/pool-15.jpg",
+   "media/pool-16.jpg",
+   "media/pool-17.jpg",
+   "media/pool-18.jpg",
+   "media/pool-19.jpg",
+   "media/pool-20.jpg",
+   "media/pool-21.jpg",
+   "media/pool-22.jpg",
+   "media/pool-23.jpg"
+  ]
+ }
+}

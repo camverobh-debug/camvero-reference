@@ -1,0 +1,44 @@
+{
+ "id": "dv-qc",
+ "prog": "dv",
+ "topic": "out",
+ "level": 3,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "الفحص النهائي والأرشفة والمشروع النهائي",
+  "g": "تسليم بلا أخطاء وأرشيف كامل، ومشروع التخرج.",
+  "p": [
+   "شاهد مرة بالصوت فقط، ومرة بلا صوت، ومرة على الجوال. أرشف: File > Media Management للنسخ، و Export Project Archive (.dra) يضم المشروع والمواد.",
+   "المشروع النهائي: 60 إلى 90 ثانية فيها: مونتاج بإيقاع، J-Cut، انتقال Fusion مخصص، فلاش بـ Magic Mask، مؤثر مائي، عنوان Text+، ترجمة، Fairlight بـ -14 LUFS، وشجرة عقد كاملة."
+  ],
+  "s": [
+   "قائمة الفحص في الأدوات.",
+   "Export Project Archive.",
+   "راجع بعيون الفريق الأربعة."
+  ],
+  "x": "المشروع النهائي ومراجعته بالقائمة.",
+  "w": [
+   "المراجعة على شاشة المونتاج فقط"
+  ]
+ },
+ "en": {
+  "t": "Final QC, archiving and the graduation project",
+  "g": "Error-free delivery, a complete archive, and your final project.",
+  "p": [
+   "Watch once with sound only, once muted, and once on a phone. Archive: File > Media Management to copy, and Export Project Archive (.dra) bundles the project and media.",
+   "Final project: 60 to 90 seconds with rhythmic editing, a J-cut, a custom Fusion transition, a Magic Mask flash, a water effect, a Text+ title, captions, Fairlight at -14 LUFS, and a full node tree."
+  ],
+  "s": [
+   "The checklist in Tools.",
+   "Export Project Archive.",
+   "Review through the eyes of the four team members."
+  ],
+  "x": "The final project and its checklist review.",
+  "w": [
+   "Reviewing only on the editing screen"
+  ]
+ },
+ "keys": [],
+ "diagram": null,
+ "media": []
+}

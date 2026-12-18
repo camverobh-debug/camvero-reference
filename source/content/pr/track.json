@@ -1,0 +1,63 @@
+{
+ "id": "track",
+ "prog": "pr",
+ "topic": "mask",
+ "level": 2,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "التتبع و Object Mask بالذكاء الاصطناعي",
+  "g": "الماسك يتبع الجسم المتحرك تلقائياً، ويعزل الأشخاص بنقرة.",
+  "p": [
+   "تتبع الماسك: بعد رسمه اضغط Track Selected Mask Forward (Ctrl+T على الماك أحياناً حسب الإعداد). اختر Method: Position أو Position & Scale أو Position, Scale & Rotation. التتبع يعمل جيداً على الأجسام ذات التباين.",
+   "Object Mask: أداة جديدة تحدد شخصاً أو جسماً كاملاً بالذكاء الاصطناعي وتتبعه عبر اللقطة، مع خيار حافة Sharp أو Smooth. هي الأساس لمؤثرات الفلاش، النص خلف الشخص، تلوين البشرة، وإزالة الأشياء.",
+   "التصحيح اليدوي: إذا فقد التتبع الجسم، أوقفه، عدّل نقاط الماسك يدوياً في ذلك الإطار، وأكمل التتبع."
+  ],
+  "s": [
+   "ارسم Ellipse على وجه في Lumetri واضبط Exposure +0.5.",
+   "اضغط زر التتبع للأمام ثم للخلف.",
+   "راجع كل 10 إطارات وصحح حيث ينزلق.",
+   "جرب Object Mask على شخص يمشي، واختر Smooth للشعر و Sharp للأجسام الصلبة.",
+   "استخدم الماسك الناتج في Lumetri لإضاءة الشخص قليلاً وتعتيم الخلفية."
+  ],
+  "x": "Blur وجه شخص متحرك مع التتبع، ثم Object Mask لعمل Text Behind Subject.",
+  "w": [
+   "التتبع على منطقة بلا تفاصيل (جدار أبيض)",
+   "نسيان التتبع للخلف من منتصف اللقطة"
+  ]
+ },
+ "en": {
+  "t": "Tracking and the AI Object Mask",
+  "g": "The mask follows a moving object automatically, and people are isolated in one click.",
+  "p": [
+   "Mask tracking: after drawing, press Track Selected Mask Forward. Choose the method: Position, Position & Scale, or Position, Scale & Rotation. Tracking works best on high-contrast objects.",
+   "Object Mask: a newer tool that selects a whole person or object with AI and tracks it through the shot, with Sharp or Smooth edges. It is the base for flash effects, text behind subject, skin grading and object removal.",
+   "Manual fix: if tracking loses the object, stop, adjust the mask points by hand on that frame, and continue tracking."
+  ],
+  "s": [
+   "Draw an ellipse on a face in Lumetri and set Exposure +0.5.",
+   "Track forward, then backward.",
+   "Check every 10 frames and fix where it slides.",
+   "Try Object Mask on a walking person: Smooth for hair, Sharp for solid objects.",
+   "Use the resulting mask in Lumetri to lift the person slightly and darken the background."
+  ],
+  "x": "Blur a moving face with tracking, then use Object Mask for Text Behind Subject.",
+  "w": [
+   "Tracking an area with no detail (a white wall)",
+   "Forgetting to track backward from the middle of the shot"
+  ]
+ },
+ "keys": [
+  [
+   "Alt+Left/Right",
+   "تحريك إطار (في بعض الإعدادات)",
+   "Move a frame (in some setups)"
+  ],
+  [
+   "Left / Right",
+   "إطار للخلف أو للأمام",
+   "Frame back / forward"
+  ]
+ ],
+ "diagram": "track",
+ "media": []
+}

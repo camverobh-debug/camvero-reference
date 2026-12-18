@@ -1,0 +1,52 @@
+{
+ "id": "dv-fx-core",
+ "prog": "dv",
+ "topic": "fx",
+ "level": 1,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "ResolveFX وأدوات الذكاء الاصطناعي",
+  "g": "تعرف أهم المؤثرات المدمجة ومكان كل واحد.",
+  "p": [
+   "ResolveFX تعمل في Edit و Color و Fusion. الأهم: Glow، Film Grain، Halation، Lens Flare، Light Rays، Camera Shake، Deflicker، Dead Pixel Fixer، Object Removal، Patch Replacer، Face Refinement، و Warp (Ripple و Waviness و Vortex و Lens Distortion).",
+   "أدوات AI الحديثة (أغلبها Studio): Magic Mask، Relight، Depth Map، UltraSharpen و Motion Deblur و CineFocus (في 21)، Face Reshaper و Blemish Removal (21)، و Set Extender.",
+   "القاعدة: المؤثر التقني (Deflicker، NR) في صفحة Color كعقدة أولى، والإبداعي في Edit أو Color حسب الحاجة."
+  ],
+  "s": [
+   "افتح Effects Library > OpenFX وتصفح الفئات.",
+   "اسحب Glow على لقطة ليلية، و Threshold 0.7.",
+   "جرّب Film Grain ثم Halation على نفس اللقطة.",
+   "جرّب Camera Shake على Adjustment Clip.",
+   "في Color: جرّب Relight على وجه."
+  ],
+  "x": "لقطة واحدة بخمسة مؤثرات مختلفة، كل واحد في نسخة.",
+  "w": [
+   "مؤثر ثقيل بلا Render Cache",
+   "تكديس المؤثرات بلا سبب"
+  ]
+ },
+ "en": {
+  "t": "ResolveFX and AI tools",
+  "g": "Know the key built-in effects and where each one lives.",
+  "p": [
+   "ResolveFX work in Edit, Color and Fusion. The key ones: Glow, Film Grain, Halation, Lens Flare, Light Rays, Camera Shake, Deflicker, Dead Pixel Fixer, Object Removal, Patch Replacer, Face Refinement, and Warp (Ripple, Waviness, Vortex, Lens Distortion).",
+   "Modern AI tools (mostly Studio): Magic Mask, Relight, Depth Map, UltraSharpen, Motion Deblur and CineFocus (in 21), Face Reshaper and Blemish Removal (21), and Set Extender.",
+   "The rule: technical effects (Deflicker, NR) go in the Color page as the first node, creative ones in Edit or Color as needed."
+  ],
+  "s": [
+   "Open Effects Library > OpenFX and browse the categories.",
+   "Drag Glow onto a night shot, Threshold 0.7.",
+   "Try Film Grain then Halation on the same shot.",
+   "Try Camera Shake on an Adjustment Clip.",
+   "In Color: try Relight on a face."
+  ],
+  "x": "One shot with five different effects, each in its own version.",
+  "w": [
+   "A heavy effect without render cache",
+   "Stacking effects for no reason"
+  ]
+ },
+ "keys": [],
+ "diagram": null,
+ "media": []
+}

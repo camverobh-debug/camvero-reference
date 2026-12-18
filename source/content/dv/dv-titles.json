@@ -1,0 +1,50 @@
+{
+ "id": "dv-titles",
+ "prog": "dv",
+ "topic": "text",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "العناوين: Text+ و MultiText والقوالب",
+  "g": "عناوين وأسماء بهوية ثابتة تُعدّل من Edit مباشرة.",
+  "p": [
+   "في Edit: Effects > Titles. استخدم Text+ (Fusion Title) لأنه أقوى من Text العادي، والإصدار 21 حسّن أدوات Text+ و MultiText (أكثر من نص في عنوان واحد). العربية مدعومة، تحقق من الخط واتجاه الكتابة.",
+   "Fusion Titles الجاهزة قوالب متحركة قابلة للتعديل، وما تحفظه كـ Macro يظهر هنا."
+  ],
+  "s": [
+   "اسحب Text+ إلى V2.",
+   "Inspector: الخط، الحجم، والتتبع، ثم Shading للخلفية.",
+   "حرّك بـ Zoom و Position مع Ease.",
+   "للتعديل المتقدم: افتحه في Fusion.",
+   "احفظ الشكل كـ Macro أو Template."
+  ],
+  "x": "Lower Third متحرك باسمك محفوظ كقالب.",
+  "w": [
+   "نص صغير في الريلز",
+   "نص فوق أزرار المنصة"
+  ]
+ },
+ "en": {
+  "t": "Titles: Text+, MultiText and templates",
+  "g": "Titles and names with a consistent identity, editable right in Edit.",
+  "p": [
+   "In Edit: Effects > Titles. Use Text+ (a Fusion Title) because it is more powerful than basic Text, and version 21 improved the Text+ and MultiText tools (several texts in one title). Arabic is supported, check the font and direction.",
+   "Ready Fusion Titles are editable animated templates, and whatever you save as a Macro appears here."
+  ],
+  "s": [
+   "Drag Text+ onto V2.",
+   "Inspector: font, size, tracking, then Shading for a background.",
+   "Animate with Zoom and Position using easing.",
+   "For advanced work: open it in Fusion.",
+   "Save the look as a Macro or Template."
+  ],
+  "x": "An animated lower third with your name, saved as a template.",
+  "w": [
+   "Small text in Reels",
+   "Text over the platform buttons"
+  ]
+ },
+ "keys": [],
+ "diagram": "safe",
+ "media": []
+}

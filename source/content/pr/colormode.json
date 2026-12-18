@@ -1,0 +1,73 @@
+{
+ "id": "colormode",
+ "prog": "pr",
+ "topic": "color",
+ "level": 2,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "Color Mode الجديد في بريمير: الأدوات خطوة بخطوة",
+  "g": "تتقن واجهة التلوين الجديدة التي حلت محل لوحة Lumetri.",
+  "p": [
+   "منذ تحديث نوفمبر 2026 خرج Color Mode من البيتا. هو وضع مستقل تفتحه بتبويب Color أعلى الشاشة (والعودة بتبويب Edit). لوحة Lumetri القديمة أزيلت، لكن مؤثر Lumetri Color ما زال موجوداً في لوحة Effects، وسنستخدمه في الدروس القادمة للتحكم العميق.",
+   "الواجهة: شاشة البرنامج في المنتصف، Clip Grid على اليمين يعرض كل لقطات التسلسل كخريطة بصرية، والأدوات في الأسفل.",
+   "الـ HUD: اضغط أي أداة مرة واحدة فيظهر عرض فوقي فيه سكوب وأرقام. حرّك الماوس عمودياً وأفقياً دون الضغط: Contrast عمودياً و Pivot أفقياً، Exposure عمودياً و Black Level أفقياً، Temperature عمودياً و Tint أفقياً. اضغط Shift لتقييد المحور، واضغط مرة أخرى للإغلاق.",
+   "التبويبات: Adjustments (Contrast، Exposure، Temperature، Balance، Saturation، Texture و Sharpness في Detail)، Zones (Shadow Zones و Highlight Zones)، Color Shift (Automatic Hue Isolation، Hue Shift، Lum Shift: يحلل الصورة ويعرض الألوان المسيطرة كـ Swatches تعدل كل لون منها)، Modules (Contrast Kit و Flare)، Styles (لوكات جاهزة قابلة للتكديس فيها محاكاة أفلام).",
+   "المستويات: Clip للقطة واحدة، Group لمجموعة تحددها بـ Shift في الـ Clip Grid، و Sequence للتسلسل كاملاً. اسحب تعديل المجموعة على لقطات أخرى لنسخه. لا حاجة لطبقات تعديل للتلوين العام."
+  ],
+  "s": [
+   "افتح التسلسل واضغط تبويب Color.",
+   "اختر أول لقطة في Clip Grid، واضغط Exposure وحرّك للأعلى حتى يصل وجه الشخص إلى 60 إلى 70 IRE في الـ HUD.",
+   "اضغط Contrast وحرّك عمودياً لزيادة التباين، وأفقياً لنقل المحور (Pivot) إلى منتصف البشرة.",
+   "Temperature و Tint حتى يصبح الأبيض محايداً (القنوات متساوية في الـ Parade).",
+   "Color Shift: اختر Swatch الأخضر في الخلفية، وحرّكه نحو الأصفر قليلاً وقلّل تشبعه.",
+   "حدد كل لقطات المشهد بـ Shift > تعديل Group للحرارة العامة.",
+   "اختر Sequence وطبّق Style، ثم خفّف شدته وعدّل Contrast Kit.",
+   "استخدم Comparison View لمقارنة اللقطة بالمرجع، و Reset لأي أداة."
+  ],
+  "x": "لوّن مشهداً من 6 لقطات في Color Mode فقط: تصحيح كل لقطة (Clip)، مطابقة المشهد (Group)، لوك عام (Sequence).",
+  "w": [
+   "تطبيق Style على Clip واحد بدل Sequence فيختلف اللوك بين اللقطات",
+   "النسخ بين أدوات مختلفة: اللصق يعمل فقط على نفس النوع"
+  ]
+ },
+ "en": {
+  "t": "The new Color Mode in Premiere, step by step",
+  "g": "Master the new grading interface that replaced the Lumetri panel.",
+  "p": [
+   "Since the November 2026 update Color Mode is out of beta. It is a separate mode opened with the Color tab at the top (and back with the Edit tab). The old Lumetri panel was removed, but the Lumetri Color effect still lives in the Effects panel, and we use it in the next lessons for deep control.",
+   "The layout: the Program monitor in the middle, the Clip Grid on the right showing every clip of the sequence as a visual map, and the tools at the bottom.",
+   "The HUD: click any tool once and an overlay appears with a scope and numbers. Move the mouse vertically and horizontally without holding: Contrast vertical and Pivot horizontal, Exposure vertical and Black Level horizontal, Temperature vertical and Tint horizontal. Hold Shift to lock one axis, and click again to close.",
+   "Tabs: Adjustments (Contrast, Exposure, Temperature, Balance, Saturation, Texture and Sharpness in Detail), Zones (Shadow Zones and Highlight Zones), Color Shift (Automatic Hue Isolation, Hue Shift, Lum Shift: it analyzes the image and shows the dominant colors as swatches you adjust one by one), Modules (Contrast Kit and Flare), Styles (stackable ready looks, including film emulations).",
+   "Levels: Clip for one shot, Group for clips you Shift-select in the Clip Grid, and Sequence for the whole sequence. Drag a group adjustment onto other clips to copy it. No adjustment layers needed for global grading."
+  ],
+  "s": [
+   "Open the sequence and click the Color tab.",
+   "Pick the first clip in the Clip Grid, click Exposure and move up until the face reaches 60 to 70 IRE in the HUD.",
+   "Click Contrast and move vertically to add contrast, and horizontally to move the pivot to the middle of the skin.",
+   "Temperature and Tint until white is neutral (channels equal in the parade).",
+   "Color Shift: pick the green swatch in the background, shift it slightly toward yellow and lower its saturation.",
+   "Shift-select all clips of the scene > a Group adjustment for overall warmth.",
+   "Choose Sequence and apply a Style, then reduce its strength and adjust the Contrast Kit.",
+   "Use Comparison View to compare with the reference, and Reset on any tool."
+  ],
+  "x": "Grade a 6-shot scene in Color Mode only: correct each shot (Clip), match the scene (Group), and a global look (Sequence).",
+  "w": [
+   "Applying a Style on a single Clip instead of Sequence so the look differs between shots",
+   "Copying between different tools: paste only works on the same type"
+  ]
+ },
+ "keys": [
+  [
+   "Shift (في HUD)",
+   "تقييد المحور",
+   "Lock an axis"
+  ],
+  [
+   "تبويب Color / Edit",
+   "التبديل بين الوضعين",
+   "Switch between modes"
+  ]
+ ],
+ "diagram": "levels",
+ "media": []
+}

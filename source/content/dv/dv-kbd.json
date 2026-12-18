@@ -1,0 +1,79 @@
+{
+ "id": "dv-kbd",
+ "prog": "dv",
+ "topic": "edit",
+ "level": 1,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "المونتاج من الكيبورد: F9 إلى F12",
+  "g": "تبني تسلسلاً كاملاً من شاشة المصدر بدون سحب.",
+  "p": [
+   "حدد I و O في شاشة المصدر، ثم: F9 Insert، F10 Overwrite، F11 Replace، F12 Place on Top. هذه أسرع طريقة لبناء B-roll.",
+   "Replace (F11) يضع اللقطة بحيث يتطابق إطار المصدر الحالي مع إطار الرأس في التايملاين، مثالي لمطابقة الحركة على الإيقاع."
+  ],
+  "s": [
+   "افتح لقطة في Source Viewer.",
+   "I و O للمقطع.",
+   "في التايملاين ضع الرأس واختر المسار الهدف (Destination Control).",
+   "F10 لكتابته فوق، أو F9 لإدراجه.",
+   "للـ B-roll فوق الكلام: F12 يضعها على أول مسار فارغ فوق."
+  ],
+  "x": "ابنِ 15 لقطة B-roll فوق تعليق صوتي بالكيبورد فقط.",
+  "w": [
+   "نسيان اختيار المسار الهدف"
+  ]
+ },
+ "en": {
+  "t": "Keyboard editing: F9 to F12",
+  "g": "Build a full sequence from the source viewer without dragging.",
+  "p": [
+   "Set I and O in the source viewer, then: F9 Insert, F10 Overwrite, F11 Replace, F12 Place on Top. This is the fastest way to build B-roll.",
+   "Replace (F11) aligns the current source frame with the playhead frame in the timeline, perfect for matching motion to the beat."
+  ],
+  "s": [
+   "Open a clip in the Source Viewer.",
+   "I and O for the range.",
+   "In the timeline place the playhead and choose the target track (Destination Control).",
+   "F10 to overwrite, or F9 to insert.",
+   "For B-roll over speech: F12 places it on the first free track above."
+  ],
+  "x": "Build 15 B-roll shots over a voiceover with the keyboard only.",
+  "w": [
+   "Forgetting to set the destination track"
+  ]
+ },
+ "keys": [
+  [
+   "I / O",
+   "دخول وخروج",
+   "In / Out"
+  ],
+  [
+   "F9",
+   "Insert",
+   "Insert"
+  ],
+  [
+   "F10",
+   "Overwrite",
+   "Overwrite"
+  ],
+  [
+   "F11",
+   "Replace",
+   "Replace"
+  ],
+  [
+   "F12",
+   "Place on Top",
+   "Place on Top"
+  ],
+  [
+   "X",
+   "تحديد اللقطة",
+   "Mark clip"
+  ]
+ ],
+ "diagram": null,
+ "media": []
+}

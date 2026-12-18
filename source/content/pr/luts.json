@@ -1,0 +1,50 @@
+{
+ "id": "luts",
+ "prog": "pr",
+ "topic": "color",
+ "level": 3,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "الـ LUTs: التقنية والإبداعية",
+  "g": "تعرف أين يوضع كل LUT، ومتى تصنع LUT خاصاً بك.",
+  "p": [
+   "Technical LUT: يحول من LOG إلى Rec.709 (من الشركة المصنعة). مكانه أول السلسلة، أو لا تحتاجه إذا كانت إدارة الألوان تعمل تلقائياً.",
+   "Creative LUT: لوك فني. مكانه بعد التصحيح، وبشدة أقل من 100%. ملف .cube هو جدول ثلاثي الأبعاد: لكل لون داخل يعطي لون خارج (17 أو 33 أو 65 نقطة لكل محور).",
+   "الـ LUT لا يعرف شيئاً عن لقطتك. إذا كان التعريض خاطئاً قبله سيكون الناتج سيئاً. لذلك صحّح أولاً."
+  ],
+  "s": [
+   "ضع LUTs في مجلد 07_COLOR/LUTs.",
+   "Technical: Basic > Input LUT، فقط إذا لم تتحول اللقطة تلقائياً.",
+   "Creative: Creative > Look > Browse، Intensity 40 إلى 70.",
+   "اصنع LUT من المحاكي: اضبط اللوك ثم Download .cube."
+  ],
+  "x": "اصنع LUT خاصاً بقناتك من المحاكي وطبّقه على 3 مشاريع.",
+  "w": [
+   "LUT تحويل مرتين",
+   "LUT إبداعي قبل تصحيح التعريض"
+  ]
+ },
+ "en": {
+  "t": "LUTs: technical and creative",
+  "g": "Know where each LUT goes, and when to build your own.",
+  "p": [
+   "Technical LUT: converts LOG to Rec.709 (from the manufacturer). It goes first in the chain, or you do not need it if color management converts automatically.",
+   "Creative LUT: an artistic look. It goes after correction, at less than 100% strength. A .cube file is a 3D table: for each input color it gives an output color (17, 33 or 65 points per axis).",
+   "A LUT knows nothing about your shot. If exposure is wrong before it, the result will be bad. So correct first."
+  ],
+  "s": [
+   "Keep LUTs in 07_COLOR/LUTs.",
+   "Technical: Basic > Input LUT, only if the clip was not converted automatically.",
+   "Creative: Creative > Look > Browse, Intensity 40 to 70.",
+   "Make a LUT in the simulator: set the look, then download .cube."
+  ],
+  "x": "Make your own channel LUT in the simulator and apply it to 3 projects.",
+  "w": [
+   "Converting twice",
+   "A creative LUT before exposure correction"
+  ]
+ },
+ "keys": [],
+ "diagram": "lut",
+ "media": []
+}

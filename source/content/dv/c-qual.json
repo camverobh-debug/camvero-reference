@@ -1,0 +1,52 @@
+{
+ "id": "c-qual",
+ "prog": "dv",
+ "topic": "color",
+ "level": 3,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "الثانويات: Qualifier و Color Warper و Chroma Warp و Color Slice",
+  "g": "تعدل لوناً واحداً أو نطاقاً بدقة.",
+  "p": [
+   "Qualifier: HSL أو RGB أو LUM أو 3D. القطارة على اللون، ثم Highlight (Shift+H) لرؤية التحديد، ثم Matte Finesse (Denoise، Clean Black/White، Blur).",
+   "Color Warper: شبكة Hue-Saturation أو Chroma-Luma تسحب النقاط لتحريك الألوان. Chroma Warp (الإصدار 20) يسحب الألوان مباشرة من الصورة بطريقة بديهية. Color Slice (الإصدار 19) يقسم الصورة لستة ألوان أساسية مع البشرة، ويتحكم بتشبع وكثافة كل لون."
+  ],
+  "s": [
+   "Qualifier على السماء، Shift+H للرؤية، Denoise 10.",
+   "Hue Rotate نحو السماوي، Sat 90.",
+   "Color Slice: Skin Saturation أقل قليلاً، Green Density أعلى.",
+   "Chroma Warp: اسحب لون الخلفية نحو لون آخر مباشرة."
+  ],
+  "x": "غيّر لون قميص دون التأثير على البشرة.",
+  "w": [
+   "تحديد خشن بلا Matte Finesse"
+  ]
+ },
+ "en": {
+  "t": "Secondaries: Qualifier, Color Warper, Chroma Warp and Color Slice",
+  "g": "Change one color or range precisely.",
+  "p": [
+   "Qualifier: HSL, RGB, LUM or 3D. Eyedropper on the color, then Highlight (Shift+H) to see the selection, then Matte Finesse (Denoise, Clean Black/White, Blur).",
+   "Color Warper: a Hue-Saturation or Chroma-Luma mesh where you drag points to move colors. Chroma Warp (version 20) drags colors directly in the image intuitively. Color Slice (version 19) splits the image into six main colors plus skin, controlling saturation and density per color."
+  ],
+  "s": [
+   "Qualifier on the sky, Shift+H to see it, Denoise 10.",
+   "Hue Rotate toward cyan, Sat 90.",
+   "Color Slice: slightly lower Skin Saturation, higher Green Density.",
+   "Chroma Warp: drag the background color directly toward another color."
+  ],
+  "x": "Change a shirt color without affecting skin.",
+  "w": [
+   "A rough selection without Matte Finesse"
+  ]
+ },
+ "keys": [
+  [
+   "Shift+H",
+   "عرض التحديد",
+   "Highlight matte"
+  ]
+ ],
+ "diagram": null,
+ "media": []
+}

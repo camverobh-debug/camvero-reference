@@ -1,0 +1,1014 @@
+{
+ "pr": [
+  {
+   "cat": [
+    "أدوات",
+    "Tools"
+   ],
+   "key": "V",
+   "ar": "Selection",
+   "en": "Selection"
+  },
+  {
+   "cat": [
+    "أدوات",
+    "Tools"
+   ],
+   "key": "C",
+   "ar": "Razor",
+   "en": "Razor"
+  },
+  {
+   "cat": [
+    "أدوات",
+    "Tools"
+   ],
+   "key": "A",
+   "ar": "Track Select Forward",
+   "en": "Track Select Forward"
+  },
+  {
+   "cat": [
+    "أدوات",
+    "Tools"
+   ],
+   "key": "Shift+A",
+   "ar": "Track Select Backward",
+   "en": "Track Select Backward"
+  },
+  {
+   "cat": [
+    "أدوات",
+    "Tools"
+   ],
+   "key": "B",
+   "ar": "Ripple Edit",
+   "en": "Ripple Edit"
+  },
+  {
+   "cat": [
+    "أدوات",
+    "Tools"
+   ],
+   "key": "N",
+   "ar": "Rolling Edit",
+   "en": "Rolling Edit"
+  },
+  {
+   "cat": [
+    "أدوات",
+    "Tools"
+   ],
+   "key": "Y",
+   "ar": "Slip",
+   "en": "Slip"
+  },
+  {
+   "cat": [
+    "أدوات",
+    "Tools"
+   ],
+   "key": "U",
+   "ar": "Slide",
+   "en": "Slide"
+  },
+  {
+   "cat": [
+    "أدوات",
+    "Tools"
+   ],
+   "key": "R",
+   "ar": "Rate Stretch",
+   "en": "Rate Stretch"
+  },
+  {
+   "cat": [
+    "أدوات",
+    "Tools"
+   ],
+   "key": "P",
+   "ar": "Pen",
+   "en": "Pen"
+  },
+  {
+   "cat": [
+    "أدوات",
+    "Tools"
+   ],
+   "key": "H",
+   "ar": "Hand",
+   "en": "Hand"
+  },
+  {
+   "cat": [
+    "أدوات",
+    "Tools"
+   ],
+   "key": "Z",
+   "ar": "Zoom",
+   "en": "Zoom"
+  },
+  {
+   "cat": [
+    "أدوات",
+    "Tools"
+   ],
+   "key": "T",
+   "ar": "Type",
+   "en": "Type"
+  },
+  {
+   "cat": [
+    "تشغيل",
+    "Playback"
+   ],
+   "key": "Space",
+   "ar": "تشغيل / إيقاف",
+   "en": "Play / stop"
+  },
+  {
+   "cat": [
+    "تشغيل",
+    "Playback"
+   ],
+   "key": "J / K / L",
+   "ar": "للخلف / إيقاف / للأمام (اضغط أكثر لتسريع)",
+   "en": "Back / stop / forward (press again to speed up)"
+  },
+  {
+   "cat": [
+    "تشغيل",
+    "Playback"
+   ],
+   "key": "K+J أو K+L",
+   "ar": "إطار بإطار ببطء",
+   "en": "Slow frame by frame"
+  },
+  {
+   "cat": [
+    "تشغيل",
+    "Playback"
+   ],
+   "key": "Left / Right",
+   "ar": "إطار واحد",
+   "en": "One frame"
+  },
+  {
+   "cat": [
+    "تشغيل",
+    "Playback"
+   ],
+   "key": "Shift+Left / Right",
+   "ar": "خمسة إطارات",
+   "en": "Five frames"
+  },
+  {
+   "cat": [
+    "تشغيل",
+    "Playback"
+   ],
+   "key": "Up / Down",
+   "ar": "القطع السابق / التالي",
+   "en": "Previous / next edit"
+  },
+  {
+   "cat": [
+    "تشغيل",
+    "Playback"
+   ],
+   "key": "Home / End",
+   "ar": "بداية / نهاية التسلسل",
+   "en": "Start / end of sequence"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "I / O",
+   "ar": "In / Out",
+   "en": "In / Out"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "X",
+   "ar": "Mark Clip",
+   "en": "Mark Clip"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": ",",
+   "ar": "Insert",
+   "en": "Insert"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": ".",
+   "ar": "Overwrite",
+   "en": "Overwrite"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": ";",
+   "ar": "Lift",
+   "en": "Lift"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "'",
+   "ar": "Extract",
+   "en": "Extract"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "Q",
+   "ar": "Ripple Trim Previous Edit to Playhead",
+   "en": "Ripple Trim Previous Edit to Playhead"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "W",
+   "ar": "Ripple Trim Next Edit to Playhead",
+   "en": "Ripple Trim Next Edit to Playhead"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "Ctrl+K",
+   "ar": "Add Edit",
+   "en": "Add Edit"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "Ctrl+Shift+K",
+   "ar": "Add Edit to All Tracks",
+   "en": "Add Edit to All Tracks"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "Shift+Delete",
+   "ar": "Ripple Delete",
+   "en": "Ripple Delete"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "Alt+Left / Right",
+   "ar": "تحريك الكليب إطاراً (Windows)",
+   "en": "Nudge clip one frame (Windows)"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "Ctrl+Left / Right",
+   "ar": "تشذيب نقطة القطع المحددة إطاراً",
+   "en": "Trim selected edit by one frame"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "F",
+   "ar": "Match Frame",
+   "en": "Match Frame"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "D",
+   "ar": "تحديد الكليب تحت الرأس",
+   "en": "Select clip at playhead"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "Shift+E",
+   "ar": "تفعيل / تعطيل الكليب",
+   "en": "Enable / disable clip"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "Ctrl+L",
+   "ar": "ربط / فك الصوت والصورة",
+   "en": "Link / unlink audio and video"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "S",
+   "ar": "Snap",
+   "en": "Snap"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "M",
+   "ar": "Marker",
+   "en": "Marker"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "Ctrl+R",
+   "ar": "Speed/Duration",
+   "en": "Speed/Duration"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "T (مع تحديد قطع)",
+   "ar": "Trim Mode",
+   "en": "Trim Mode"
+  },
+  {
+   "cat": [
+    "مؤثرات",
+    "Effects"
+   ],
+   "key": "Ctrl+D",
+   "ar": "انتقال فيديو افتراضي",
+   "en": "Default video transition"
+  },
+  {
+   "cat": [
+    "مؤثرات",
+    "Effects"
+   ],
+   "key": "Ctrl+Shift+D",
+   "ar": "انتقال صوت افتراضي",
+   "en": "Default audio transition"
+  },
+  {
+   "cat": [
+    "مؤثرات",
+    "Effects"
+   ],
+   "key": "Shift+D",
+   "ar": "انتقال للمحدد",
+   "en": "Transition on selection"
+  },
+  {
+   "cat": [
+    "مؤثرات",
+    "Effects"
+   ],
+   "key": "Ctrl+Alt+V",
+   "ar": "Paste Attributes",
+   "en": "Paste Attributes"
+  },
+  {
+   "cat": [
+    "مؤثرات",
+    "Effects"
+   ],
+   "key": "Alt+سحب",
+   "ar": "نسخ كليب",
+   "en": "Duplicate clip"
+  },
+  {
+   "cat": [
+    "مؤثرات",
+    "Effects"
+   ],
+   "key": "Enter",
+   "ar": "Render In to Out",
+   "en": "Render In to Out"
+  },
+  {
+   "cat": [
+    "عرض",
+    "View"
+   ],
+   "key": "`",
+   "ar": "تكبير اللوحة",
+   "en": "Maximize panel"
+  },
+  {
+   "cat": [
+    "عرض",
+    "View"
+   ],
+   "key": "= / -",
+   "ar": "تكبير / تصغير التايملاين",
+   "en": "Zoom timeline in / out"
+  },
+  {
+   "cat": [
+    "عرض",
+    "View"
+   ],
+   "key": "\\",
+   "ar": "ملاءمة التسلسل",
+   "en": "Fit sequence"
+  },
+  {
+   "cat": [
+    "عرض",
+    "View"
+   ],
+   "key": "Shift+2",
+   "ar": "Source Monitor",
+   "en": "Source Monitor"
+  },
+  {
+   "cat": [
+    "عرض",
+    "View"
+   ],
+   "key": "Shift+3",
+   "ar": "Timeline",
+   "en": "Timeline"
+  },
+  {
+   "cat": [
+    "عرض",
+    "View"
+   ],
+   "key": "Shift+5",
+   "ar": "Effect Controls",
+   "en": "Effect Controls"
+  },
+  {
+   "cat": [
+    "عرض",
+    "View"
+   ],
+   "key": "Shift+7",
+   "ar": "Effects",
+   "en": "Effects"
+  },
+  {
+   "cat": [
+    "عرض",
+    "View"
+   ],
+   "key": "Ctrl+Alt+K",
+   "ar": "الاختصارات",
+   "en": "Keyboard shortcuts"
+  },
+  {
+   "cat": [
+    "ملف",
+    "File"
+   ],
+   "key": "Ctrl+I",
+   "ar": "Import",
+   "en": "Import"
+  },
+  {
+   "cat": [
+    "ملف",
+    "File"
+   ],
+   "key": "Ctrl+B",
+   "ar": "New Bin",
+   "en": "New Bin"
+  },
+  {
+   "cat": [
+    "ملف",
+    "File"
+   ],
+   "key": "Ctrl+U",
+   "ar": "Subclip",
+   "en": "Subclip"
+  },
+  {
+   "cat": [
+    "ملف",
+    "File"
+   ],
+   "key": "Ctrl+M",
+   "ar": "Export",
+   "en": "Export"
+  },
+  {
+   "cat": [
+    "ملف",
+    "File"
+   ],
+   "key": "Ctrl+Shift+E",
+   "ar": "Export Frame",
+   "en": "Export Frame"
+  },
+  {
+   "cat": [
+    "ملف",
+    "File"
+   ],
+   "key": "Ctrl+S",
+   "ar": "Save",
+   "en": "Save"
+  },
+  {
+   "cat": [
+    "تلوين",
+    "Color"
+   ],
+   "key": "تبويب Color",
+   "ar": "فتح Color Mode",
+   "en": "Open Color Mode"
+  },
+  {
+   "cat": [
+    "تلوين",
+    "Color"
+   ],
+   "key": "Shift (داخل HUD)",
+   "ar": "تقييد المحور",
+   "en": "Lock axis"
+  },
+  {
+   "cat": [
+    "تلوين",
+    "Color"
+   ],
+   "key": "Ctrl+Alt+V",
+   "ar": "لصق Lumetri على عدة لقطات",
+   "en": "Paste Lumetri on many clips"
+  }
+ ],
+ "dv": [
+  {
+   "cat": [
+    "أدوات",
+    "Tools"
+   ],
+   "key": "A",
+   "ar": "Selection",
+   "en": "Selection"
+  },
+  {
+   "cat": [
+    "أدوات",
+    "Tools"
+   ],
+   "key": "T",
+   "ar": "Trim Edit Mode",
+   "en": "Trim Edit Mode"
+  },
+  {
+   "cat": [
+    "أدوات",
+    "Tools"
+   ],
+   "key": "B",
+   "ar": "Blade Edit Mode",
+   "en": "Blade Edit Mode"
+  },
+  {
+   "cat": [
+    "أدوات",
+    "Tools"
+   ],
+   "key": "W",
+   "ar": "Dynamic Trim",
+   "en": "Dynamic Trim"
+  },
+  {
+   "cat": [
+    "تشغيل",
+    "Playback"
+   ],
+   "key": "Space",
+   "ar": "تشغيل / إيقاف",
+   "en": "تشغيل / إيقاف"
+  },
+  {
+   "cat": [
+    "تشغيل",
+    "Playback"
+   ],
+   "key": "J / K / L",
+   "ar": "للخلف / إيقاف / للأمام (اضغط أكثر لتسريع)",
+   "en": "للخلف / إيقاف / للأمام (اضغط أكثر لتسريع)"
+  },
+  {
+   "cat": [
+    "تشغيل",
+    "Playback"
+   ],
+   "key": "Left / Right",
+   "ar": "إطار واحد",
+   "en": "إطار واحد"
+  },
+  {
+   "cat": [
+    "تشغيل",
+    "Playback"
+   ],
+   "key": "Up / Down",
+   "ar": "القطع السابق / التالي",
+   "en": "القطع السابق / التالي"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "I / O",
+   "ar": "In / Out",
+   "en": "In / Out"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "X",
+   "ar": "Mark Clip",
+   "en": "Mark Clip"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "F9",
+   "ar": "Insert",
+   "en": "Insert"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "F10",
+   "ar": "Overwrite",
+   "en": "Overwrite"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "F11",
+   "ar": "Replace",
+   "en": "Replace"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "F12",
+   "ar": "Place on Top",
+   "en": "Place on Top"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "Ctrl+B",
+   "ar": "Razor at playhead",
+   "en": "Razor at playhead"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "Ctrl+Shift+[",
+   "ar": "Ripple start to playhead",
+   "en": "Ripple start to playhead"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "Ctrl+Shift+]",
+   "ar": "Ripple end to playhead",
+   "en": "Ripple end to playhead"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "Delete",
+   "ar": "Ripple Delete",
+   "en": "Ripple Delete"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "Backspace",
+   "ar": "Lift (يترك فراغاً)",
+   "en": "Lift (leaves a gap)"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": ", / .",
+   "ar": "Nudge 1 frame",
+   "en": "Nudge 1 frame"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "N",
+   "ar": "Snapping",
+   "en": "Snapping"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "M",
+   "ar": "Marker",
+   "en": "Marker"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "Ctrl+R",
+   "ar": "Retime Controls",
+   "en": "Retime Controls"
+  },
+  {
+   "cat": [
+    "مونتاج",
+    "Editing"
+   ],
+   "key": "Alt+V",
+   "ar": "Paste Attributes",
+   "en": "Paste Attributes"
+  },
+  {
+   "cat": [
+    "مؤثرات",
+    "Effects"
+   ],
+   "key": "Ctrl+T",
+   "ar": "Standard transition",
+   "en": "Standard transition"
+  },
+  {
+   "cat": [
+    "عرض",
+    "View"
+   ],
+   "key": "Shift+Z",
+   "ar": "Zoom to fit",
+   "en": "Zoom to fit"
+  },
+  {
+   "cat": [
+    "عرض",
+    "View"
+   ],
+   "key": "Ctrl+= / Ctrl+-",
+   "ar": "Zoom in / out",
+   "en": "Zoom in / out"
+  },
+  {
+   "cat": [
+    "عرض",
+    "View"
+   ],
+   "key": "Shift+2..8",
+   "ar": "Media / Cut / Edit / Fusion / Color / Fairlight / Deliver",
+   "en": "Media / Cut / Edit / Fusion / Color / Fairlight / Deliver"
+  },
+  {
+   "cat": [
+    "ملف",
+    "File"
+   ],
+   "key": "Shift+9",
+   "ar": "Project Settings",
+   "en": "Project Settings"
+  },
+  {
+   "cat": [
+    "ملف",
+    "File"
+   ],
+   "key": "Ctrl+I",
+   "ar": "Import",
+   "en": "Import"
+  },
+  {
+   "cat": [
+    "ملف",
+    "File"
+   ],
+   "key": "Ctrl+S",
+   "ar": "Save",
+   "en": "Save"
+  },
+  {
+   "cat": [
+    "تلوين",
+    "Color"
+   ],
+   "key": "Alt+S",
+   "ar": "Serial node",
+   "en": "Serial node"
+  },
+  {
+   "cat": [
+    "تلوين",
+    "Color"
+   ],
+   "key": "Shift+S",
+   "ar": "Serial node before",
+   "en": "Serial node before"
+  },
+  {
+   "cat": [
+    "تلوين",
+    "Color"
+   ],
+   "key": "Alt+P",
+   "ar": "Parallel node",
+   "en": "Parallel node"
+  },
+  {
+   "cat": [
+    "تلوين",
+    "Color"
+   ],
+   "key": "Alt+L",
+   "ar": "Layer node",
+   "en": "Layer node"
+  },
+  {
+   "cat": [
+    "تلوين",
+    "Color"
+   ],
+   "key": "Alt+O",
+   "ar": "Outside node",
+   "en": "Outside node"
+  },
+  {
+   "cat": [
+    "تلوين",
+    "Color"
+   ],
+   "key": "Ctrl+D",
+   "ar": "Disable node",
+   "en": "Disable node"
+  },
+  {
+   "cat": [
+    "تلوين",
+    "Color"
+   ],
+   "key": "Shift+D",
+   "ar": "Bypass all grades",
+   "en": "Bypass all grades"
+  },
+  {
+   "cat": [
+    "تلوين",
+    "Color"
+   ],
+   "key": "Shift+H",
+   "ar": "Highlight matte",
+   "en": "Highlight matte"
+  },
+  {
+   "cat": [
+    "تلوين",
+    "Color"
+   ],
+   "key": "Ctrl+Alt+G",
+   "ar": "Grab Still",
+   "en": "Grab Still"
+  },
+  {
+   "cat": [
+    "تلوين",
+    "Color"
+   ],
+   "key": "Ctrl+W",
+   "ar": "Toggle wipe",
+   "en": "Toggle wipe"
+  },
+  {
+   "cat": [
+    "تلوين",
+    "Color"
+   ],
+   "key": "=",
+   "ar": "Apply grade from previous clip",
+   "en": "Apply grade from previous clip"
+  },
+  {
+   "cat": [
+    "تلوين",
+    "Color"
+   ],
+   "key": "-",
+   "ar": "Apply grade from two clips back",
+   "en": "Apply grade from two clips back"
+  },
+  {
+   "cat": [
+    "تلوين",
+    "Color"
+   ],
+   "key": "Middle click",
+   "ar": "Copy grade from clip",
+   "en": "Copy grade from clip"
+  },
+  {
+   "cat": [
+    "تلوين",
+    "Color"
+   ],
+   "key": "Ctrl+Home",
+   "ar": "Reset grade and nodes",
+   "en": "Reset grade and nodes"
+  },
+  {
+   "cat": [
+    "Fusion",
+    "Fusion"
+   ],
+   "key": "Shift+Space",
+   "ar": "Select Tool",
+   "en": "Select Tool"
+  },
+  {
+   "cat": [
+    "Fusion",
+    "Fusion"
+   ],
+   "key": "1 / 2",
+   "ar": "View node in viewer 1 / 2",
+   "en": "View node in viewer 1 / 2"
+  },
+  {
+   "cat": [
+    "Fusion",
+    "Fusion"
+   ],
+   "key": "Ctrl+T",
+   "ar": "Swap Merge inputs",
+   "en": "Swap Merge inputs"
+  }
+ ]
+}

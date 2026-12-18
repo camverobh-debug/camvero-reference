@@ -1,0 +1,50 @@
+{
+ "id": "hdr",
+ "prog": "pr",
+ "topic": "color",
+ "level": 3,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "الـ HDR و LOG و RAW",
+  "g": "تفهم متى وكيف تسلّم HDR، وكيف تستخرج أفضل ما في LOG و RAW.",
+  "p": [
+   "HDR: إضاءة حتى 1000 نِت أو أكثر بدل 100 في SDR. صيغتان: PQ (ST 2084) للمنصات والسينما، و HLG للبث ومتوافق مع الشاشات العادية. المساحة Rec.2020 (Rec.2100 مع المنحنى).",
+   "في بريمير: اختر إعداد HDR في Sequence Settings > Color (Rec.2100 PQ أو HLG)، وفعّل عرض HDR في السكوبات (النطاق بالنِت)، وصدّر HEVC 10-bit أو ProRes مع HDR metadata (MaxCLL و MaxFALL).",
+   "LOG: صوّر بتعريض أعلى قليلاً (ETTR) لتقليل الضوضاء، ثم دع إدارة الألوان تحول. RAW: اضبط Source Settings (ISO، White Balance، Exposure) قبل التلوين لأنها قرارات تحميض بلا خسارة.",
+   "Tone Mapping: يحوّل HDR أو LOG إلى SDR مع ضغط الإضاءات بنعومة بدل القص."
+  ],
+  "s": [
+   "جرّب لقطة HLG من جوال حديث في تسلسل SDR مع Tone Mapping.",
+   "ثم في تسلسل Rec.2100 HLG، وقارن.",
+   "للـ RAW افتح Effect Controls > Source Settings قبل Lumetri."
+  ],
+  "x": "صدّر نفس المقطع SDR و HDR HLG وشاهدهما على جوال يدعم HDR.",
+  "w": [
+   "تسليم HDR دون شاشة HDR للمراجعة",
+   "نسيان metadata فيعرض المشغل الصورة خاطئة"
+  ]
+ },
+ "en": {
+  "t": "HDR, LOG and RAW",
+  "g": "Understand when and how to deliver HDR, and get the most out of LOG and RAW.",
+  "p": [
+   "HDR: brightness up to 1000 nits or more instead of 100 in SDR. Two formats: PQ (ST 2084) for platforms and cinema, and HLG for broadcast, compatible with normal screens. The gamut is Rec.2020 (Rec.2100 with the curve).",
+   "In Premiere: choose an HDR setup in Sequence Settings > Color (Rec.2100 PQ or HLG), enable HDR display in the scopes (range in nits), and export HEVC 10-bit or ProRes with HDR metadata (MaxCLL and MaxFALL).",
+   "LOG: expose slightly brighter (ETTR) to reduce noise, then let color management convert. RAW: set Source Settings (ISO, white balance, exposure) before grading, because they are lossless development decisions.",
+   "Tone mapping converts HDR or LOG to SDR, compressing highlights smoothly instead of clipping."
+  ],
+  "s": [
+   "Try an HLG clip from a modern phone in an SDR sequence with tone mapping.",
+   "Then in a Rec.2100 HLG sequence, and compare.",
+   "For RAW open Effect Controls > Source Settings before Lumetri."
+  ],
+  "x": "Export the same clip as SDR and HDR HLG and watch both on an HDR phone.",
+  "w": [
+   "Delivering HDR without an HDR screen to review on",
+   "Forgetting metadata so the player displays it wrong"
+  ]
+ },
+ "keys": [],
+ "diagram": "hdr",
+ "media": []
+}

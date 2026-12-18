@@ -1,0 +1,70 @@
+{
+ "id": "speed",
+ "prog": "pr",
+ "topic": "edit",
+ "level": 1,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "السرعة: Speed Ramp والحركة البطيئة الناعمة",
+  "g": "تصنع تسارعاً وتباطؤاً سلساً على الإيقاع دون تقطع.",
+  "p": [
+   "هناك طريقتان: Speed/Duration (Ctrl+R) لسرعة ثابتة، و Time Remapping لسرعة متغيرة عبر كي فريمات على الكليب نفسه.",
+   "لحركة بطيئة نظيفة صوّر بـ 50 أو 60 أو 120 إطاراً، ثم في التايملاين 24 أو 25 إطاراً: كليك يمين > Modify > Interpret Footage > Assume this frame rate: 25. هذا أنظف من أي تقنية استيفاء.",
+   "إذا لم تكن مصوّرة بسرعة عالية استخدم Time Interpolation: Optical Flow، لكن راقب التشوهات حول الحواف."
+  ],
+  "s": [
+   "كليك يمين على الكليب > Show Clip Keyframes > Time Remapping > Speed.",
+   "كبّر ارتفاع المسار ليظهر خط السرعة.",
+   "Ctrl+كليك على الخط لإضافة كي فريم عند بداية الحركة وآخر عند نهايتها.",
+   "اسحب الجزء الأوسط للأعلى (أسرع) أو للأسفل (أبطأ).",
+   "افصل الكي فريم إلى نصفين بالسحب لعمل منحنى، ثم اسحب المقبض الأزرق لتنعيمه.",
+   "لإيقاع موسيقي: ضع Markers على الضربات (M أثناء التشغيل) وطابق ذروة السرعة عليها."
+  ],
+  "x": "خذ لقطة مشي أو سيارة واصنع Speed Ramp: 100% ثم 400% لمدة 6 إطارات ثم 30% على ضربة الموسيقى.",
+  "w": [
+   "استخدام Optical Flow على لقطات فيها ضباب أو ماء فتظهر تشوهات",
+   "نسيان أن الصوت لا يتبع Time Remapping"
+  ]
+ },
+ "en": {
+  "t": "Speed: speed ramps and smooth slow motion",
+  "g": "Create smooth acceleration and slow-downs on the beat without stutter.",
+  "p": [
+   "There are two ways: Speed/Duration (Ctrl+R) for constant speed, and Time Remapping for variable speed with keyframes on the clip itself.",
+   "For clean slow motion shoot 50, 60 or 120 fps, then in a 24 or 25 fps timeline: right-click > Modify > Interpret Footage > Assume this frame rate: 25. This is cleaner than any interpolation.",
+   "If it was not shot at high frame rate use Time Interpolation: Optical Flow, but watch for warping around edges."
+  ],
+  "s": [
+   "Right-click the clip > Show Clip Keyframes > Time Remapping > Speed.",
+   "Make the track taller to see the speed line.",
+   "Ctrl+click the line to add a keyframe where the motion starts and another where it ends.",
+   "Drag the middle section up (faster) or down (slower).",
+   "Split the keyframe into two halves by dragging to create a ramp, then drag the blue handle to smooth it.",
+   "For musical timing: put markers on the beats (M while playing) and land the speed peak on them."
+  ],
+  "x": "Take a walking or car shot and build a ramp: 100%, then 400% for 6 frames, then 30% on the music hit.",
+  "w": [
+   "Optical Flow on shots with fog or water, causing artifacts",
+   "Forgetting that audio does not follow Time Remapping"
+  ]
+ },
+ "keys": [
+  [
+   "Ctrl+R",
+   "Speed/Duration",
+   "Speed/Duration"
+  ],
+  [
+   "R",
+   "Rate Stretch",
+   "Rate Stretch"
+  ],
+  [
+   "Shift+R",
+   "Frame Hold (حسب إعدادك)",
+   "Frame Hold (depends on setup)"
+  ]
+ ],
+ "diagram": null,
+ "media": []
+}

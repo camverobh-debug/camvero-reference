@@ -1,0 +1,52 @@
+{
+ "id": "skin",
+ "prog": "pr",
+ "topic": "color",
+ "level": 3,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "البشرة Skin Tones",
+  "g": "بشرة طبيعية حية لكل الألوان والأعراق تحت أي لوك.",
+  "p": [
+   "البشرة تقع على Skin Tone Line في الـ Vectorscope. ما يختلف بين الأعراق هو السطوع والتشبع، وليس الاتجاه. إذا مالت للأخضر أو البنفسجي فالعين ستلاحظ فوراً.",
+   "السطوع المرجعي في الـ Waveform تقريبي: بشرة فاتحة 60 إلى 75 IRE، متوسطة 45 إلى 65، داكنة 30 إلى 50. هذا مرجع وليس قانوناً، المهم الاتساق والقصة.",
+   "حماية البشرة من اللوك: اعزل البشرة بـ HSL Secondary أو Object Mask، وطبّق اللوك على الباقي، أو استخدم Hue vs Hue لإرجاع البشرة نحو الخط."
+  ],
+  "s": [
+   "ضع ماسك على الوجه في نسخة Lumetri مؤقتة لترى البشرة وحدها في الـ Vectorscope.",
+   "HSL Secondary: القطارة على الخد، Hue ضيق، Sat و Luma أوسع، Denoise 20.",
+   "صحح بعجلة Midtones نحو الخط.",
+   "للتنعيم: Lumetri Sharpen سالب (-15) داخل ماسك الوجه، أو Texture السالب في Color Mode.",
+   "Hue vs Hue: اسحب الأحمر والأخضر المحيط بالبشرة نحو البرتقالي قليلاً."
+  ],
+  "x": "لوّن لقطة فيها شخصين بلونين مختلفين للبشرة، واجعل الاثنين على الخط بسطوع مناسب.",
+  "w": [
+   "تشبع البشرة الزائد فيبدو الوجه برتقالياً",
+   "نسيان أن اللوك البارد يقتل البشرة"
+  ]
+ },
+ "en": {
+  "t": "Skin tones",
+  "g": "Natural, living skin for every skin color under any look.",
+  "p": [
+   "Skin sits on the Skin Tone Line in the vectorscope. What differs between ethnicities is brightness and saturation, not direction. If it leans green or magenta, the eye notices immediately.",
+   "Approximate waveform reference: light skin 60 to 75 IRE, medium 45 to 65, dark 30 to 50. This is a reference, not a law: consistency and story matter.",
+   "Protecting skin from the look: isolate skin with HSL Secondary or Object Mask and apply the look to the rest, or use Hue vs Hue to bring skin back to the line."
+  ],
+  "s": [
+   "Mask the face in a temporary Lumetri instance to see skin alone in the vectorscope.",
+   "HSL Secondary: eyedropper on the cheek, narrow Hue, wider Sat and Luma, Denoise 20.",
+   "Correct with the Midtones wheel toward the line.",
+   "For smoothing: negative Lumetri Sharpen (-15) inside the face mask, or negative Texture in Color Mode.",
+   "Hue vs Hue: pull the red and green around skin slightly toward orange."
+  ],
+  "x": "Grade a shot with two people of different skin tones and put both on the line with suitable brightness.",
+  "w": [
+   "Over-saturated skin so faces look orange",
+   "Forgetting that a cold look kills skin"
+  ]
+ },
+ "keys": [],
+ "diagram": "vector",
+ "media": []
+}

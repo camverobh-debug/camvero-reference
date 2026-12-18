@@ -1,0 +1,77 @@
+{
+ "id": "setup",
+ "prog": "pr",
+ "topic": "base",
+ "level": 1,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "إعداد المشروع وهيكل المجلدات",
+  "g": "مشروع يفتح بسرعة، لا تضيع فيه ملفات، ويمكن تسليمه لزميل دون أن ينكسر.",
+  "p": [
+   "المحترف لا يبدأ من التايملاين، يبدأ من المجلدات. أي مشروع يتجاوز دقيقتين يحتاج هيكلاً ثابتاً على القرص وفي لوحة Project بنفس الترتيب. هذا ما يجعل الـ Relink وتسليم المشروع والأرشفة عمليات لا تأخذ أكثر من دقيقة.",
+   "استخدم Productions إذا كان المشروع طويلاً أو فيه أكثر من مونتير: كل حلقة أو قسم مشروع مستقل، والمواد مشتركة بينهم دون تكرار."
+  ],
+  "s": [
+   "أنشئ مجلد المشروع بالهيكل الموجود في قسم القوالب (01_PROJECT ، 02_FOOTAGE ، 03_AUDIO ...).",
+   "File > Project Settings > General: فعّل محرك العرض Mercury Playback Engine GPU Acceleration (CUDA أو Metal).",
+   "Project Settings > Scratch Disks: اجعل Captured و Preview و Auto Save داخل مجلد المشروع (Same as Project).",
+   "Preferences > Auto Save: كل 5 دقائق، احتفظ بـ 20 نسخة، وفعّل Automatically save to Creative Cloud إن توفّر.",
+   "Preferences > Media Cache: ضع الكاش على أسرع قرص SSD، وفعّل الحذف التلقائي للملفات الأقدم من 30 يوماً.",
+   "في لوحة Project أنشئ Bins بنفس أسماء المجلدات، واستورد كل نوع إلى مكانه. استخدم Ctrl+B لإنشاء Bin جديد.",
+   "فعّل Ingest Settings وأنشئ Proxy بصيغة ProRes Proxy أو H.264 1280×720 لأي لقطات 4K أو LOG ثقيلة. بدّل بينها بزر Toggle Proxies في الشاشة."
+  ],
+  "x": "خذ آخر مشروع عملت عليه، وأعد ترتيبه بهذا الهيكل، ثم أغلق بريمير وانقل المجلد كاملاً لقرص آخر وافتحه. إذا لم يطلب منك Relink فقد نجحت.",
+  "w": [
+   "ترك المواد في مجلد التنزيلات ثم نقلها لاحقاً",
+   "تشغيل لقطات 4K LOG بدون Proxy ثم لوم الجهاز",
+   "عدم تحديد مكان الـ Media Cache فيمتلئ قرص النظام"
+  ]
+ },
+ "en": {
+  "t": "Project setup and folder structure",
+  "g": "A project that opens fast, never loses media, and can be handed to a colleague without breaking.",
+  "p": [
+   "Pros start with folders, not the timeline. Any project longer than two minutes needs a fixed structure on disk and the same one in the Project panel. That turns relinking, handoff and archiving into one-minute jobs.",
+   "Use Productions for long projects or teams: each episode or part is its own project, with media shared and never duplicated."
+  ],
+  "s": [
+   "Create the project folder with the structure from Templates (01_PROJECT, 02_FOOTAGE, 03_AUDIO...).",
+   "File > Project Settings > General: set the renderer to Mercury Playback Engine GPU Acceleration (CUDA or Metal).",
+   "Project Settings > Scratch Disks: put Captured, Preview and Auto Save inside the project folder (Same as Project).",
+   "Preferences > Auto Save: every 5 minutes, keep 20 versions, and enable saving to Creative Cloud if available.",
+   "Preferences > Media Cache: put the cache on your fastest SSD and auto-delete files older than 30 days.",
+   "In the Project panel create bins with the same names as the folders and import each type into its place. Ctrl+B makes a new bin.",
+   "Enable Ingest Settings and create ProRes Proxy or H.264 1280×720 proxies for heavy 4K or LOG footage. Switch with the Toggle Proxies button in the monitor."
+  ],
+  "x": "Take your last project, reorganize it with this structure, then close Premiere, move the whole folder to another drive and open it. If it does not ask you to relink, you succeeded.",
+  "w": [
+   "Leaving media in Downloads and moving it later",
+   "Playing 4K LOG without proxies and blaming the computer",
+   "Not setting the Media Cache location so the system drive fills up"
+  ]
+ },
+ "keys": [
+  [
+   "Ctrl+B",
+   "Bin جديد",
+   "New bin"
+  ],
+  [
+   "Ctrl+I",
+   "استيراد",
+   "Import"
+  ],
+  [
+   "Ctrl+Alt+N",
+   "مشروع جديد",
+   "New project"
+  ],
+  [
+   "Ctrl+S",
+   "حفظ",
+   "Save"
+  ]
+ ],
+ "diagram": "folders",
+ "media": []
+}

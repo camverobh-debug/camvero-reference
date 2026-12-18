@@ -1,0 +1,67 @@
+{
+ "id": "dv-flash",
+ "prog": "dv",
+ "topic": "fx",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "مؤثر الفلاش على شخص أو شيء في دافنشي",
+  "g": "ومضة وتوهج على الشخص فقط بخلفية ثابتة، بثلاث طرق.",
+  "p": [
+   "الطريقة الأقوى في صفحة Color: عقدة فيها Magic Mask على الشخص (الإصدار 20 جعله موحداً بخطوط رسم بسيطة، و 21 أضاف Render in Place لتثبيت النتيجة)، ثم Offset أو Gain بكي فريمات سريعة.",
+   "للتوهج: عقدة Layer أو Parallel فيها Glow من ResolveFX على نفس الماسك بلون.",
+   "في Fusion: MediaIn > Magic Mask (أو Delta Keyer للشاشة الخضراء) > Brightness Contrast بكي فريمات > Merge مع Glow."
+  ],
+  "s": [
+   "في Color أضف عقدة Serial (Alt+S) وسمّها FLASH.",
+   "Magic Mask: ارسم خطاً على الشخص، ثم Track للأمام والخلف. Refine: Smooth Border 5.",
+   "في نفس العقدة Gain الماستر: كي فريم 1.0 ثم 3.0 بعد إطارين ثم 1.0 بعد 6 إطارات.",
+   "التوهج: عقدة جديدة بنفس الماسك (اربطها بـ Key Input) وأضف Glow بلون وShine Threshold منخفض.",
+   "ضع الذروة على ضربة الموسيقى (Marker بـ M).",
+   "للفلاش الكامل: Adjustment Clip في Edit مع Lift/Gain أو Fusion Background أبيض بـ Blend."
+  ],
+  "x": "شخص يقفز مع ومضة على كل ضربة، ثم نسخة Glow ملونة.",
+  "w": [
+   "ماسك بلا تتبع",
+   "ومضة أطول من 8 إطارات",
+   "قص البياض على البشرة"
+  ]
+ },
+ "en": {
+  "t": "Flash effect on a person or object in DaVinci",
+  "g": "A flash and glow on the subject only with a still background, three ways.",
+  "p": [
+   "The strongest way is on the Color page: a node with a Magic Mask on the person (version 20 unified it with simple paint strokes, and 21 added Render in Place to lock the result), then keyframed Offset or Gain.",
+   "For the glow: a Layer or Parallel node with ResolveFX Glow on the same mask, tinted.",
+   "In Fusion: MediaIn > Magic Mask (or Delta Keyer for green screen) > Brightness Contrast with keyframes > Merge with Glow."
+  ],
+  "s": [
+   "In Color add a Serial node (Alt+S) and name it FLASH.",
+   "Magic Mask: draw a stroke on the person, then Track forward and backward. Refine: Smooth Border 5.",
+   "In the same node master Gain: keyframe 1.0, then 3.0 two frames later, then 1.0 six frames later.",
+   "The glow: a new node with the same mask (connect it to the Key Input) and add a tinted Glow with a low Shine Threshold.",
+   "Put the peak on the music hit (marker with M).",
+   "For a full flash: an Adjustment Clip in Edit with Lift/Gain, or a white Fusion Background with blend."
+  ],
+  "x": "A person jumping with a flash on every beat, then a colored glow version.",
+  "w": [
+   "A mask without tracking",
+   "A flash longer than 8 frames",
+   "Clipping white on skin"
+  ]
+ },
+ "keys": [
+  [
+   "Alt+S",
+   "عقدة Serial",
+   "Serial node"
+  ],
+  [
+   "M",
+   "Marker",
+   "Marker"
+  ]
+ ],
+ "diagram": "flash",
+ "media": []
+}

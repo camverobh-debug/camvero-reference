@@ -1,0 +1,50 @@
+{
+ "id": "fl-ai",
+ "prog": "dv",
+ "topic": "audio",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "أدوات الصوت الذكية وتصميم الصوت",
+  "g": "تستخدم AI Audio Assistant و Music Remixer، وتضيف Whoosh و Riser.",
+  "p": [
+   "AI Audio Assistant (الإصدار 20، Studio) يحلل التايملاين ويعمل Mix أولي بمستويات مناسبة. Music Remixer يفصل الموسيقى إلى طبقات (Vocals، Drums، Bass، Other). AI Music Editor يطيل أو يقصّر الموسيقى.",
+   "تصميم الصوت: Whoosh مع كل Whip، Hit مع الفلاش، Riser قبل الذروة، وأجواء مستمرة تحت الحوار."
+  ],
+  "s": [
+   "جرّب AI Audio Assistant كنقطة بداية.",
+   "Music Remixer: اخفض Vocals في الأغنية تحت الكلام.",
+   "Whoosh: ذروته على القطع.",
+   "Ambience: -24 dB مع Cross Fade بين المشاهد.",
+   "J-Cut: اسحب طرف الصوت قبل الصورة."
+  ],
+  "x": "أضف صوتاً لكل انتقال في مونتاج اليوم الثالث.",
+  "w": [
+   "Whoosh بعد القطع",
+   "المؤثرات أعلى من الحوار"
+  ]
+ },
+ "en": {
+  "t": "Smart audio tools and sound design",
+  "g": "Use the AI Audio Assistant and Music Remixer, and add whooshes and risers.",
+  "p": [
+   "The AI Audio Assistant (version 20, Studio) analyzes the timeline and makes a first mix with sensible levels. Music Remixer splits music into stems (Vocals, Drums, Bass, Other). The AI Music Editor lengthens or shortens music.",
+   "Sound design: a whoosh with every whip, a hit with the flash, a riser before the peak, and continuous ambience under dialogue."
+  ],
+  "s": [
+   "Try the AI Audio Assistant as a starting point.",
+   "Music Remixer: lower Vocals in the song under speech.",
+   "Whoosh: peak on the cut.",
+   "Ambience: -24 dB with cross fades between scenes.",
+   "J-cut: drag the audio edge before the picture."
+  ],
+  "x": "Add a sound to every transition in the day-three edit.",
+  "w": [
+   "A whoosh after the cut",
+   "Effects louder than dialogue"
+  ]
+ },
+ "keys": [],
+ "diagram": "loud",
+ "media": []
+}

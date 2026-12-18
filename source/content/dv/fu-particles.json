@@ -1,0 +1,46 @@
+{
+ "id": "fu-particles",
+ "prog": "dv",
+ "topic": "fusion",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "الجزيئات والحركة بالصوت",
+  "g": "غبار، شرارات، ثلج، وعناصر تتحرك مع الموسيقى.",
+  "p": [
+   "Particles: pEmitter يطلق الجزيئات، و pRender يعرضها، وبينهما pDirectionalForce و pTurbulence. الإصدار 21 أضاف Audio Driven Fusion Animation لربط الحركة بالصوت."
+  ],
+  "s": [
+   "pEmitter > pRender > Merge فوق اللقطة.",
+   "Number 50، Lifespan 60، Velocity 0.05.",
+   "أضف pTurbulence للحركة العضوية.",
+   "Style: Blob بحجم صغير ولون دافئ للشرارات.",
+   "اربط Size بالصوت في الإصدارات الحديثة لتنبض مع الإيقاع."
+  ],
+  "x": "شرارات تنبض مع الموسيقى فوق مشهد ليلي.",
+  "w": [
+   "عدد جزيئات كبير يبطئ التشغيل"
+  ]
+ },
+ "en": {
+  "t": "Particles and audio-driven motion",
+  "g": "Dust, sparks, snow, and elements that move with the music.",
+  "p": [
+   "Particles: pEmitter emits, pRender renders, with pDirectionalForce and pTurbulence in between. Version 21 added audio-driven Fusion animation to tie motion to sound."
+  ],
+  "s": [
+   "pEmitter > pRender > Merge over the shot.",
+   "Number 50, Lifespan 60, Velocity 0.05.",
+   "Add pTurbulence for organic motion.",
+   "Style: small Blob with a warm color for sparks.",
+   "Link Size to audio in recent versions so it pulses with the beat."
+  ],
+  "x": "Sparks pulsing with the music over a night scene.",
+  "w": [
+   "Too many particles slow playback"
+  ]
+ },
+ "keys": [],
+ "diagram": null,
+ "media": []
+}

@@ -1,0 +1,56 @@
+{
+ "id": "scopes",
+ "prog": "pr",
+ "topic": "color",
+ "level": 2,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "قراءة السكوبات: Waveform و Parade و Vectorscope و Histogram",
+  "g": "تقرأ الصورة بالأرقام، فتصحح بثقة على أي شاشة.",
+  "p": [
+   "Waveform: يرسم سطوع كل عمود من الصورة. اليسار يسار والأعلى أفتح. المقياس من 0 إلى 100 IRE. الأسود العميق قرب 0 إلى 5، البشرة بين 50 و 75 تقريباً حسب لون البشرة، الأبيض الهام حتى 90 إلى 100.",
+   "RGB Parade: نفس الفكرة لكن لكل قناة منفصلة. إذا كانت أسفل القنوات الثلاث على نفس المستوى فالظلال محايدة. إذا ارتفع الأزرق في الأعلى فالإضاءات زرقاء.",
+   "Vectorscope YUV: يرسم اللون والتشبع. المركز رمادي، والبعد عن المركز تشبع، والاتجاه نوع اللون. خط البشرة Skin Tone Line بين الأحمر والأصفر: كل البشر من كل الأعراق تقع قريبة منه، يختلف السطوع فقط.",
+   "Histogram: توزيع الإضاءة. مفيد لرؤية القص (Clipping) عند الطرفين.",
+   "افتح السكوبات: Window > Lumetri Scopes (أو داخل Color Mode حيث تظهر السكوبات في الـ HUD عند كل أداة). كليك يمين على السكوب لاختيار النوع، وفعّل Clamp Signal وتحقق من 8-bit أو Float."
+  ],
+  "s": [
+   "افتح Lumetri Scopes واختر Waveform Luma و Parade RGB و Vectorscope YUV معاً.",
+   "جرّب محاكي التلوين في قسم الأدوات: حرّك Lift وشاهد أسفل الـ Waveform يتحرك.",
+   "في Vectorscope فعّل Skin Tone Line إن لم تظهر.",
+   "على لقطة شخص: ضع ماسك على الوجه وشاهد أين تقع البشرة."
+  ],
+  "x": "خذ 5 لقطات مختلفة، واكتب لكل واحدة: مستوى الأسود، مستوى الأبيض، ميلان اللون، وموقع البشرة. ثم صححها بالأرقام فقط دون النظر للصورة.",
+  "w": [
+   "التصحيح بالعين على شاشة غير معايرة",
+   "رفع الأبيض حتى يقص البياض في السماء",
+   "الخلط بين التشبع والسطوع في الـ Vectorscope"
+  ]
+ },
+ "en": {
+  "t": "Reading scopes: waveform, parade, vectorscope and histogram",
+  "g": "Read the image in numbers, so you can correct confidently on any screen.",
+  "p": [
+   "Waveform: plots the brightness of every column of the image. Left is left and up is brighter. The scale is 0 to 100 IRE. Deep blacks near 0 to 5, skin roughly 50 to 75 depending on skin tone, important whites up to 90 to 100.",
+   "RGB Parade: the same idea but per channel. If the bottoms of the three channels align, shadows are neutral. If blue rises at the top, highlights are blue.",
+   "Vectorscope YUV: plots hue and saturation. The center is gray, distance from center is saturation, and direction is hue. The Skin Tone Line sits between red and yellow: people of every ethnicity fall close to it, only brightness differs.",
+   "Histogram: the distribution of brightness. Useful to see clipping at both ends.",
+   "Open the scopes: Window > Lumetri Scopes (or inside Color Mode, where scopes appear in the HUD of each tool). Right-click a scope to choose its type."
+  ],
+  "s": [
+   "Open Lumetri Scopes and show Waveform Luma, Parade RGB and Vectorscope YUV together.",
+   "Try the color simulator in Tools: move Lift and watch the bottom of the waveform move.",
+   "In the vectorscope enable the Skin Tone Line if it is not shown.",
+   "On a shot of a person: mask the face and see where skin lands."
+  ],
+  "x": "Take 5 different shots and write for each: black level, white level, color cast and skin position. Then correct them by the numbers only, without looking at the image.",
+  "w": [
+   "Correcting by eye on an uncalibrated screen",
+   "Raising whites until the sky clips",
+   "Confusing saturation and brightness in the vectorscope"
+  ]
+ },
+ "keys": [],
+ "diagram": "scopes",
+ "media": []
+}

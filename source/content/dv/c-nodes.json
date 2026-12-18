@@ -1,0 +1,78 @@
+{
+ "id": "c-nodes",
+ "prog": "dv",
+ "topic": "color",
+ "level": 3,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "شجرة العقد: Serial و Parallel و Layer والمجموعات",
+  "g": "تبني شجرة عقد ثابتة ومنظمة لكل مشروع.",
+  "p": [
+   "Serial (Alt+S): كل عقدة تستقبل ناتج السابقة. Parallel (Alt+P): عقد تعمل على نفس المدخل وتُدمج بالتساوي، مناسبة للتصحيحات المستقلة. Layer (Alt+L): مثل Parallel لكن السفلى لها الأولوية، ويمكن تغيير Composite Mode.",
+   "Shared Nodes تنسخ عقدة لعدة لقطات وتتحدث معاً. Groups: Pre-Clip (لكل لقطات المجموعة قبل التلوين الفردي)، Post-Clip (لوك المشهد)، و Timeline (لوك التسلسل كله). الإصدار 21 أضاف Layer List View في Node Editor لعرض العقد كقائمة.",
+   "الشجرة المعتمدة: NR > CST in > Balance > Exposure > Curves > (Parallel: Skin + Sky) > Windows > Look > CST out > Grain."
+  ],
+  "s": [
+   "ابنِ الشجرة المعتمدة على لقطة وسمّ كل عقدة (كليك يمين > Node Label).",
+   "احفظها: Gallery > Grab Still (Ctrl+Alt+G) ثم PowerGrade.",
+   "طبّقها على لقطة أخرى بسحب الـ Still أو Middle Click.",
+   "أنشئ Group للمشهد، وضع اللوك في Post-Clip.",
+   "ضع Film Grain في Timeline node."
+  ],
+  "x": "شجرة عقد كاملة محفوظة كـ PowerGrade ومطبقة على مشهد.",
+  "w": [
+   "كل شيء في عقدة واحدة",
+   "اللوك في كل لقطة بدل Group"
+  ]
+ },
+ "en": {
+  "t": "The node tree: Serial, Parallel, Layer and groups",
+  "g": "Build a fixed, organized node tree for every project.",
+  "p": [
+   "Serial (Alt+S): each node receives the output of the previous one. Parallel (Alt+P): nodes work on the same input and are mixed equally, good for independent corrections. Layer (Alt+L): like Parallel but the lower node has priority, and the Composite Mode can change.",
+   "Shared Nodes copy one node to many clips and update together. Groups: Pre-Clip (for all clips in the group before individual grading), Post-Clip (the scene look), and Timeline (the look of the whole sequence). Version 21 added a Layer List View in the Node Editor to show nodes as a list.",
+   "The approved tree: NR > CST in > Balance > Exposure > Curves > (Parallel: Skin + Sky) > Windows > Look > CST out > Grain."
+  ],
+  "s": [
+   "Build the approved tree on a clip and label every node (right-click > Node Label).",
+   "Save it: Gallery > Grab Still (Ctrl+Alt+G), then a PowerGrade.",
+   "Apply it to another clip by dragging the still or middle-clicking.",
+   "Create a Group for the scene, and put the look in Post-Clip.",
+   "Put film grain in the Timeline node."
+  ],
+  "x": "A full node tree saved as a PowerGrade and applied to a scene.",
+  "w": [
+   "Everything in one node",
+   "The look on every clip instead of a group"
+  ]
+ },
+ "keys": [
+  [
+   "Alt+S",
+   "Serial",
+   "Serial"
+  ],
+  [
+   "Alt+P",
+   "Parallel",
+   "Parallel"
+  ],
+  [
+   "Alt+L",
+   "Layer",
+   "Layer"
+  ],
+  [
+   "Ctrl+Alt+G",
+   "Grab Still",
+   "Grab Still"
+  ],
+  [
+   "Middle click",
+   "نسخ التلوين من لقطة",
+   "Copy grade from a clip"
+  ]
+ ],
+ "diagram": "tree",
+ "media": []
+}

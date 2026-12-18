@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<meta name="theme-color" content="#0c0d13">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>CAMVERO Remote</title>
+<meta name="description" content="واجهة CAMVERO Remote للتحكم الكامل بكمبيوتر ويندوز من الجوال أو من كمبيوتر آخر عبر الإنترنت: بث الشاشة، ماوس وكيبورد، ولوحة اختصارات أدوبي بريمير برو.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-512.png">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cairo:wght@700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<!-- ============ CONNECT VIEW ============ -->
+<div id="vConnect">
+  <header class="top">
+    <a class="brand"><span class="mark"><svg viewBox="0 0 44 44" width="44" height="44" aria-hidden="true"><path d="M30 13a11 11 0 1 0 0 18" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M20 16v12l10-6z" fill="var(--ac)"/></svg></span><span><b>CAMVERO.BH</b><span class="sig">Remote</span></span></a>
+    <div class="tb"><button class="pill sm" id="installBtn" hidden>تثبيت التطبيق</button></div>
+  </header>
+  <main class="cw">
+    <section class="hero">
+      <div class="heroTxt">
+        <h1>تحكّم بكمبيوترك<br>من أي مكان</h1>
+        <p>شاشة الكمبيوتر على جوالك، ماوس وكيبورد كامل، ولوحة اختصارات بريمير برو بلمسة واحدة. الاتصال مشفّر من طرف لطرف.</p>
+      </div>
+      <form class="card connect" id="fConnect" autocomplete="off">
+        <h2>اتصال جديد</h2>
+        <label class="fld"><span>رقم الجهاز</span><input id="inId" inputmode="text" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XX" dir="ltr" required></label>
+        <label class="fld"><span>رمز الدخول</span><input id="inPin" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="••••••" dir="ltr" required type="password"></label>
+        <label class="chk"><input type="checkbox" id="inSave" checked> احفظ هذا الجهاز للمرة القادمة</label>
+        <div class="acts"><button class="pill p big" type="submit" id="btnGo">اتصال</button><button class="pill big" type="button" id="btnScan" hidden>مسح كود QR</button></div>
+        <p class="msg" id="cMsg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <section class="saved" id="savedWrap" hidden>
+      <h3>أجهزتي</h3>
+      <div class="savedList" id="savedList"></div>
+    </section>
+    <section class="how">
+      <div><b>١</b><h3>ثبّت البرنامج على الكمبيوتر</h3><p>شغّل CAMVERO Remote على ويندوز، يظهر لك كود QR ورقم الجهاز ورمز الدخول.</p></div>
+      <div><b>٢</b><h3>امسح الكود</h3><p>امسح الكود بكاميرا الجوال أو اكتب الرقم والرمز هنا. يتم حفظ الجهاز للمرات القادمة.</p></div>
+      <div><b>٣</b><h3>تحكّم وعدّل</h3><p>حرّك الماوس كلوحة لمس، اكتب بالكيبورد، واستخدم لوحة بريمير للقص والتشغيل والتصدير.</p></div>
+    </section>
+    <details class="card prefs">
+      <summary>الإعدادات</summary>
+      <label class="opt"><div>الجودة الافتراضية<small>«تلقائي» مناسب لمعظم الشبكات.</small></div><select id="pQuality"><option value="saver">توفير البيانات</option><option value="auto">تلقائي</option><option value="high">أعلى جودة (60 إطار)</option></select></label>
+      <label class="opt"><div>سرعة مؤشر لوحة اللمس</div><input type="range" id="pSpeed" min="1" max="5" step="0.25"></label>
+      <label class="opt"><div>خادم الإشارة (اختياري)<small>اتركه فارغاً إلا إذا وضعت خادماً خاصاً في برنامج الكمبيوتر.</small><input id="pServer" dir="ltr" placeholder="https://peer.example.com/" class="tin"></div></label>
+      <label class="opt"><div>خوادم TURN (اختياري)<small>سطر لكل خادم: turn:host:port|username|password</small><textarea id="pTurn" dir="ltr"></textarea></div></label>
+    </details>
+  </main>
+</div>
+
+<!-- ============ SCANNER ============ -->
+<div id="vScan" class="scan" hidden>
+  <video id="scanVid" playsinline muted></video>
+  <div class="scanFrame"></div>
+  <p>وجّه الكاميرا على كود QR في برنامج الكمبيوتر</p>
+  <button class="pill" id="scanClose">إلغاء</button>
+</div>
+
+<!-- ============ SESSION VIEW ============ -->
+<div id="vSession" hidden>
+  <div id="stage">
+    <div id="frame"><video id="vid" playsinline autoplay muted></video><div id="cur"></div></div>
+    <div class="rot" id="rot">أدر الجوال للعرض الأفقي لرؤية أوضح</div>
+    <div id="loading"><div class="spin"></div><p id="loadTxt">جاري الاتصال…</p></div>
+  </div>
+  <div class="hud" id="hud">
+    <button class="ib" id="bExit" title="قطع الاتصال" aria-label="قطع الاتصال"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="hname"><b id="hName">—</b><small id="hStat">—</small></div>
+    <button class="ib" id="bScreens" title="الشاشات" aria-label="الشاشات" hidden><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></button>
+    <button class="ib" id="bQual" title="الجودة" aria-label="الجودة"><svg viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></button>
+    <button class="ib" id="bSound" title="الصوت" aria-label="الصوت"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10z"/><path class="on" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/><path class="off" d="M16 9l5 6M21 9l-5 6"/></svg></button>
+    <button class="ib" id="bFull" title="ملء الشاشة" aria-label="ملء الشاشة"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    <button class="ib" id="bHide" title="إخفاء الأدوات" aria-label="إخفاء الأدوات"><svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg></button>
+  </div>
+  <button id="bShow" class="ib floatShow" hidden aria-label="إظهار الأدوات"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+
+  <nav class="dock" id="dock">
+    <button id="dMode" class="dk"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="12" rx="3"/><path d="M12 17v3"/></svg><span id="dModeTxt">لوحة لمس</span></button>
+    <button id="dKb" class="dk"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h0M10 10h0M14 10h0M18 10h0M7 14h10"/></svg><span>كيبورد</span></button>
+    <button id="dKeys" class="dk" data-sheet="sKeys"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg><span>مفاتيح</span></button>
+    <button id="dPr" class="dk pr" data-sheet="sPr"><span class="prl">Pr</span><span>بريمير</span></button>
+    <button id="dClip" class="dk" data-sheet="sClip"><svg viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4V3h6v1"/></svg><span>حافظة</span></button>
+  </nav>
+  <div class="mods" id="modBar" hidden></div>
+
+  <!-- keys sheet -->
+  <section class="sheet" id="sKeys" hidden>
+    <div class="sh"><h3>مفاتيح خاصة</h3><button class="ib sm" data-close>✕</button></div>
+    <div class="modsRow" id="modsRow"></div>
+    <div class="kgrid" id="kgrid"></div>
+  </section>
+  <!-- premiere sheet -->
+  <section class="sheet tall" id="sPr" hidden>
+    <div class="sh"><h3><span class="prl">Pr</span> لوحة بريمير برو</h3><button class="pill sm" id="prEdit">تخصيص</button><button class="ib sm" data-close>✕</button></div>
+    <div class="jog" id="jog" aria-label="عجلة التنقل إطار بإطار"><div class="jogTicks"></div><span>اسحب للتنقل إطار بإطار</span></div>
+    <div class="shuttle" id="shuttle"></div>
+    <div id="prGroups"></div>
+  </section>
+  <!-- clipboard sheet -->
+  <section class="sheet" id="sClip" hidden>
+    <div class="sh"><h3>الحافظة المشتركة</h3><button class="ib sm" data-close>✕</button></div>
+    <textarea id="clipTxt" placeholder="اكتب أو الصق نصاً هنا…"></textarea>
+    <div class="acts"><button class="pill p" id="clipSend">إرسال للكمبيوتر</button><button class="pill" id="clipGet">جلب حافظة الكمبيوتر</button><button class="pill" id="clipType">اكتب النص مباشرة</button></div>
+    <p class="msg" id="clipMsg"></p>
+  </section>
+  <!-- choice sheet (screens / quality) -->
+  <section class="sheet" id="sPick" hidden>
+    <div class="sh"><h3 id="pickTitle">—</h3><button class="ib sm" data-close>✕</button></div>
+    <div class="pick" id="pickList"></div>
+  </section>
+  <!-- custom button editor -->
+  <section class="sheet" id="sCustom" hidden>
+    <div class="sh"><h3>زر اختصار جديد</h3><button class="ib sm" data-close>✕</button></div>
+    <label class="fld"><span>اسم الزر</span><input id="cuName" maxlength="24" placeholder="مثال: تصحيح ألوان"></label>
+    <div class="fld"><span>المفاتيح</span>
+      <div class="modsRow" id="cuMods"></div>
+      <select id="cuKey"></select>
+      <small class="hint">من الكمبيوتر يمكنك الضغط على الاختصار مباشرة وهو يُسجَّل.</small>
+    </div>
+    <div class="acts"><button class="pill p" id="cuSave">حفظ الزر</button></div>
+  </section>
+
+  <textarea id="kbIn" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="إدخال الكيبورد"></textarea>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+
+<script src="peerjs.min.js"></script>
+<script src="premiere.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

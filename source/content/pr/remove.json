@@ -1,0 +1,48 @@
+{
+ "id": "remove",
+ "prog": "pr",
+ "topic": "mask",
+ "level": 2,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "الإزالة والتنظيف: Generative Remove والاستنساخ",
+  "g": "تزيل المايك أو الشعار أو الشخص غير المرغوب، وتستنسخ الشخص في المشهد.",
+  "p": [
+   "Generative Remove (بيتا في نوفمبر 2026): ارسم وتتبع ماسك حول الشيء، والبرنامج يملأ المكان. ممتاز للمايك والشعارات واللافتات.",
+   "الطريقة الكلاسيكية: لقطة نظيفة من نفس الكاميرا (Clean Plate) على مسار أعلى مع ماسك على المكان فقط. هذه طريقة الاستنساخ أيضاً: صوّر نفسك في مكانين بكاميرا ثابتة، وضع اللقطتين فوق بعض بماسك يفصل بينهما."
+  ],
+  "s": [
+   "للاستنساخ: الكاميرا على حامل، لا تغيّر التعريض، صوّر الموقع A ثم B.",
+   "ضع B على V2، وارسم Pen Mask يغطي نصف الكادر حيث أنت، Feather 30.",
+   "للإزالة: Clean Plate على V2 مع ماسك صغير على الشيء ومتابعة.",
+   "تأكد من تطابق الإضاءة: إذا تغيرت الشمس بين اللقطتين صحّح بـ Lumetri."
+  ],
+  "x": "اصنع فيديو تتحاور فيه مع نسختك.",
+  "w": [
+   "تحريك الكاميرا بين اللقطتين",
+   "عبور الشخصين لخط الماسك"
+  ]
+ },
+ "en": {
+  "t": "Removal and cleanup: Generative Remove and cloning",
+  "g": "Remove a mic, logo or unwanted person, and clone a person in the scene.",
+  "p": [
+   "Generative Remove (beta in November 2026): draw and track a mask around the object, and Premiere fills the area. Great for mics, logos and signs.",
+   "The classic method: a clean plate from the same camera on a higher track with a mask over the spot only. Cloning works the same way: film yourself in two places with a locked camera, and stack both shots with a mask dividing them."
+  ],
+  "s": [
+   "For cloning: camera on a tripod, do not change exposure, film position A then B.",
+   "Put B on V2 and draw a Pen Mask covering your half of the frame, Feather 30.",
+   "For removal: clean plate on V2 with a small mask over the object, tracked.",
+   "Match lighting: if the sun changed between takes, correct with Lumetri."
+  ],
+  "x": "Make a video where you talk with your clone.",
+  "w": [
+   "Moving the camera between takes",
+   "The two people crossing the mask line"
+  ]
+ },
+ "keys": [],
+ "diagram": null,
+ "media": []
+}

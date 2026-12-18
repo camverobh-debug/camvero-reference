@@ -1,0 +1,58 @@
+{
+ "id": "dv-deliver",
+ "prog": "dv",
+ "topic": "out",
+ "level": 3,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "صفحة Deliver: التصدير لكل منصة",
+  "g": "أفضل جودة بأصغر حجم لكل وجهة.",
+  "p": [
+   "Deliver (Shift+8): اختر Preset (YouTube، Vimeo، TikTok، ProRes) أو Custom Export، اضبط ثم Add to Render Queue ثم Render All. الإصدار 21 أضاف ترميز MainConcept H.265 و MV-HEVC، والرفع المباشر للسوشال.",
+   "الماستر أولاً: ProRes 422 HQ أو DNxHR HQX، ثم نسخ المنصات. Advanced Settings: Data Levels Auto، و Color Space Tag حسب المخرج."
+  ],
+  "s": [
+   "Shift+8، Render Settings > Custom Export.",
+   "Video: MP4، H.264 أو H.265، Quality: Restrict to 45000 Kb/s للـ 4K.",
+   "Audio: AAC 320 kbps.",
+   "Normalize Audio Levels: -14 LUFS في الإصدارات الحديثة.",
+   "Add to Render Queue، ثم Render All.",
+   "احفظ الإعداد كـ Preset."
+  ],
+  "x": "يوتيوب 4K، ريلز 1080×1920، وماستر ProRes.",
+  "w": [
+   "ريلز أفقي بحواف سوداء",
+   "Bitrate منخفض"
+  ]
+ },
+ "en": {
+  "t": "The Deliver page: export for every platform",
+  "g": "The best quality at the smallest size for each destination.",
+  "p": [
+   "Deliver (Shift+8): pick a preset (YouTube, Vimeo, TikTok, ProRes) or Custom Export, adjust, then Add to Render Queue and Render All. Version 21 added MainConcept H.265 and MV-HEVC encoding, and direct social uploads.",
+   "Master first: ProRes 422 HQ or DNxHR HQX, then platform versions. Advanced Settings: Data Levels Auto, and the Color Space Tag per output."
+  ],
+  "s": [
+   "Shift+8, Render Settings > Custom Export.",
+   "Video: MP4, H.264 or H.265, Quality: Restrict to 45000 Kb/s for 4K.",
+   "Audio: AAC 320 kbps.",
+   "Normalize Audio Levels: -14 LUFS in recent versions.",
+   "Add to Render Queue, then Render All.",
+   "Save the setup as a preset."
+  ],
+  "x": "YouTube 4K, a 1080×1920 Reel, and a ProRes master.",
+  "w": [
+   "A horizontal Reel with black bars",
+   "Bitrate too low"
+  ]
+ },
+ "keys": [
+  [
+   "Shift+8",
+   "صفحة Deliver",
+   "Deliver page"
+  ]
+ ],
+ "diagram": null,
+ "media": []
+}

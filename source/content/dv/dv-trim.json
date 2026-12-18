@@ -1,0 +1,92 @@
+{
+ "id": "dv-trim",
+ "prog": "dv",
+ "topic": "edit",
+ "level": 1,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "التشذيب الاحترافي: Trim Mode و Ripple و Roll و Slip و Slide",
+  "g": "تعدل أي قطع بسرعة دون فراغات ودون كسر التزامن.",
+  "p": [
+   "في دافنشي Trim Mode (T) أداة واحدة ذكية: مكان النقر يحدد الوظيفة. على طرف اللقطة = Ripple، على نقطة القطع بين لقطتين = Roll، على منتصف اللقطة من الأعلى = Slip، وعلى اسم اللقطة = Slide.",
+   "الاختصارات السريعة: ضع الرأس واضغط Ctrl+Shift+[ لقص البداية حتى الرأس مع إغلاق الفراغ، و Ctrl+Shift+] للنهاية. وأداة Blade (B) أو Ctrl+B للقطع عند الرأس.",
+   "Dynamic Trim (W) يتيح التشذيب أثناء التشغيل بـ J و K و L."
+  ],
+  "s": [
+   "اضغط T لتفعيل Trim Mode.",
+   "انقر على طرف لقطة واسحب: Ripple يدفع ما بعدها.",
+   "انقر على نقطة القطع: Roll.",
+   "انقر على وسط اللقطة: Slip، وتظهر شاشتان لبداية ونهاية المحتوى.",
+   "ضع الرأس على كلمة زائدة واضغط Ctrl+Shift+[ أو ].",
+   "للإطار الواحد: حدد القطع واضغط , أو . للتحريك إطاراً.",
+   "فعّل الربط Linked Selection، أو Alt+نقر لتحديد الصورة وحدها لعمل J-Cut."
+  ],
+  "x": "قلّص مقابلة 3 دقائق إلى 60 ثانية بـ Ctrl+Shift+[ و ] فقط، وحسّن الإيقاع بـ Roll.",
+  "w": [
+   "Blade ثم Delete ثم سحب يدوي",
+   "نسيان أن Delete يحذف مع إغلاق الفراغ بينما Backspace يترك فراغاً"
+  ]
+ },
+ "en": {
+  "t": "Pro trimming: Trim Mode, Ripple, Roll, Slip and Slide",
+  "g": "Adjust any cut fast without gaps and without breaking sync.",
+  "p": [
+   "In Resolve, Trim Mode (T) is one smart tool: where you click decides the function. On a clip edge = Ripple, on the edit point between two clips = Roll, on the upper middle of a clip = Slip, and on the clip name = Slide.",
+   "Fast shortcuts: put the playhead and press Ctrl+Shift+[ to cut the start up to the playhead and close the gap, and Ctrl+Shift+] for the end. The Blade tool (B) or Ctrl+B cuts at the playhead.",
+   "Dynamic Trim (W) lets you trim while playing with J, K and L."
+  ],
+  "s": [
+   "Press T to enable Trim Mode.",
+   "Click a clip edge and drag: Ripple pushes what follows.",
+   "Click the edit point: Roll.",
+   "Click the middle of a clip: Slip, with two viewers for the start and end of the content.",
+   "Put the playhead on an extra word and press Ctrl+Shift+[ or ].",
+   "For one frame: select the edit and press , or . to nudge a frame.",
+   "Use Linked Selection, or Alt+click to select video only for a J-cut."
+  ],
+  "x": "Cut a 3-minute interview to 60 seconds with Ctrl+Shift+[ and ] only, and improve the rhythm with Roll.",
+  "w": [
+   "Blade, Delete, then dragging by hand",
+   "Forgetting that Delete closes the gap while Backspace leaves one"
+  ]
+ },
+ "keys": [
+  [
+   "T",
+   "Trim Mode",
+   "Trim Mode"
+  ],
+  [
+   "W",
+   "Dynamic Trim",
+   "Dynamic Trim"
+  ],
+  [
+   "B",
+   "أداة Blade",
+   "Blade tool"
+  ],
+  [
+   "Ctrl+B",
+   "قطع عند الرأس",
+   "Razor at playhead"
+  ],
+  [
+   "Ctrl+Shift+[",
+   "قص البداية حتى الرأس",
+   "Ripple start to playhead"
+  ],
+  [
+   "Ctrl+Shift+]",
+   "قص النهاية من الرأس",
+   "Ripple end to playhead"
+  ],
+  [
+   ", / .",
+   "تحريك إطار",
+   "Nudge one frame"
+  ]
+ ],
+ "diagram": "trim",
+ "media": []
+}

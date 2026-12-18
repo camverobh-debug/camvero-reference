@@ -1,0 +1,56 @@
+{
+ "id": "dv-trans",
+ "prog": "dv",
+ "topic": "trans",
+ "level": 1,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "الانتقالات: متى ولماذا، و Smooth Cut",
+  "g": "تعرف معنى كل انتقال، وتخفي القفزات في المقابلات.",
+  "p": [
+   "القطع المباشر هو الأساس. Cross Dissolve لمرور الزمن، Dip to Color للنهايات، و Smooth Cut يخفي Jump Cut في المقابلات (مدته 4 إلى 8 إطارات) بشرط ثبات الخلفية.",
+   "Effects Library > Video Transitions فيها مجموعات: Dissolve، Iris، Motion، Shape، Wipe، و Fusion Transitions الجاهزة. Ctrl+T يضيف الانتقال الافتراضي."
+  ],
+  "s": [
+   "حدد نقطة القطع واضغط Ctrl+T.",
+   "غيّر الافتراضي: كليك يمين على الانتقال > Set as Standard Transition.",
+   "Preferences > User > Editing > Standard Transition Duration = 12 frames.",
+   "على قفزة في مقابلة: Smooth Cut بمدة 6 إطارات.",
+   "للصوت: Cross Fade +3 dB بين المقاطع."
+  ],
+  "x": "احذف كل الانتقالات من مونتاج قديم وأعد ثلاثة فقط بمعنى.",
+  "w": [
+   "نفس الانتقال المبهرج في كل مكان",
+   "لقطة بلا إطارات إضافية"
+  ]
+ },
+ "en": {
+  "t": "Transitions: when and why, and Smooth Cut",
+  "g": "Know the meaning of each transition, and hide jumps in interviews.",
+  "p": [
+   "The straight cut is the foundation. Cross Dissolve for time passing, Dip to Color for endings, and Smooth Cut hides jump cuts in interviews (4 to 8 frames) if the background is static.",
+   "Effects Library > Video Transitions has groups: Dissolve, Iris, Motion, Shape, Wipe, and ready Fusion Transitions. Ctrl+T adds the standard transition."
+  ],
+  "s": [
+   "Select the edit point and press Ctrl+T.",
+   "Change the default: right-click a transition > Set as Standard Transition.",
+   "Preferences > User > Editing > Standard Transition Duration = 12 frames.",
+   "On an interview jump: Smooth Cut at 6 frames.",
+   "For audio: Cross Fade +3 dB between clips."
+  ],
+  "x": "Remove every transition from an old edit and add back only three with meaning.",
+  "w": [
+   "The same flashy transition everywhere",
+   "A clip without handles"
+  ]
+ },
+ "keys": [
+  [
+   "Ctrl+T",
+   "الانتقال الافتراضي",
+   "Standard transition"
+  ]
+ ],
+ "diagram": "xfade",
+ "media": []
+}

@@ -1,0 +1,62 @@
+{
+ "id": "c-cm",
+ "prog": "dv",
+ "topic": "color",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "إدارة الألوان: DaVinci Wide Gamut و ACES و CST",
+  "g": "مسار ألوان صحيح من الكاميرا إلى الشاشة، مضبوط مرة واحدة.",
+  "p": [
+   "دافنشي يوفر ثلاث طرق: (1) DaVinci YRGB العادي مع تحويل يدوي بعقدة Color Space Transform (CST)، (2) DaVinci YRGB Color Managed (RCM) الذي يحوّل تلقائياً، (3) ACES (ACEScct للتلوين).",
+   "الإعداد الموصى به: Color Science: DaVinci YRGB Color Managed، Color Processing Mode: Custom، Timeline Color Space: DaVinci WG/Intermediate، Output: Rec.709 Gamma 2.4 للشاشات والبث، مع Input DRT: DaVinci وتفعيل Use inverse DRT for SDR to HDR conversion حسب الحاجة.",
+   "لكل لقطة: كليك يمين > Input Color Space لتحديد نوع LOG (S-Log3، V-Log، Apple Log...). مشكلة الماك: Output Color Space Tag أو اختر Rec.709-A ليتطابق QuickTime ومتصفحات الماك."
+  ],
+  "s": [
+   "Shift+9 > Color Management.",
+   "Color Science: DaVinci YRGB Color Managed، Processing Mode: Custom.",
+   "Input: حسب الكاميرا أو Rec.709 Gamma 2.4.",
+   "Timeline: DaVinci WG/Intermediate.",
+   "Output: Rec.709 Gamma 2.4.",
+   "في Media Pool حدد اللقطات > Input Color Space > نوع الكاميرا.",
+   "بديل يدوي: عقدة CST من LOG إلى DaVinci WG/Intermediate في البداية، وأخرى إلى Rec.709 في النهاية."
+  ],
+  "x": "لقطة LOG بثلاث طرق: RCM، CST يدوي، و LUT الشركة. قارن الإضاءات العالية.",
+  "w": [
+   "RCM مفعّل مع LUT تحويل إضافي",
+   "تلوين على شاشة غير معايرة"
+  ]
+ },
+ "en": {
+  "t": "Color management: DaVinci Wide Gamut, ACES and CST",
+  "g": "A correct color pipeline from camera to screen, set once.",
+  "p": [
+   "Resolve offers three ways: (1) plain DaVinci YRGB with manual conversion via a Color Space Transform (CST) node, (2) DaVinci YRGB Color Managed (RCM), which converts automatically, (3) ACES (ACEScct for grading).",
+   "The recommended setup: Color Science: DaVinci YRGB Color Managed, Color Processing Mode: Custom, Timeline Color Space: DaVinci WG/Intermediate, Output: Rec.709 Gamma 2.4 for displays and broadcast, with Input DRT: DaVinci and inverse DRT options as needed.",
+   "Per clip: right-click > Input Color Space to set the LOG type (S-Log3, V-Log, Apple Log...). The Mac issue: the Output Color Space Tag, or choose Rec.709-A so QuickTime and Mac browsers match."
+  ],
+  "s": [
+   "Shift+9 > Color Management.",
+   "Color Science: DaVinci YRGB Color Managed, Processing Mode: Custom.",
+   "Input: by camera, or Rec.709 Gamma 2.4.",
+   "Timeline: DaVinci WG/Intermediate.",
+   "Output: Rec.709 Gamma 2.4.",
+   "In the Media Pool select clips > Input Color Space > camera type.",
+   "Manual alternative: a CST node from LOG to DaVinci WG/Intermediate at the start, and another to Rec.709 at the end."
+  ],
+  "x": "A LOG clip three ways: RCM, manual CST, and the manufacturer LUT. Compare the highlights.",
+  "w": [
+   "RCM on plus an extra conversion LUT",
+   "Grading on an uncalibrated screen"
+  ]
+ },
+ "keys": [
+  [
+   "Shift+9",
+   "إعدادات المشروع",
+   "Project Settings"
+  ]
+ ],
+ "diagram": "cm",
+ "media": []
+}

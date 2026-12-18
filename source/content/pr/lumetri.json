@@ -1,0 +1,77 @@
+{
+ "id": "lumetri",
+ "prog": "pr",
+ "topic": "color",
+ "level": 2,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "مؤثر Lumetri Color بالتفصيل الكامل",
+  "g": "تستخدم كل قسم في Lumetri بدقة: Basic، Creative، Curves، Wheels، HSL، Vignette.",
+  "p": [
+   "Lumetri Color مؤثر يمكن تكديسه أكثر من مرة على نفس اللقطة، وكل نسخة تعمل كعقدة (Node) في دافنشي. سمّ كل نسخة بوظيفتها: كليك يمين > Rename.",
+   "Basic Correction: Input LUT، Auto، White Balance Selector (قطارة على شيء رمادي أو أبيض)، Temperature و Tint، ثم Tone: Exposure و Contrast و Highlights و Shadows و Whites و Blacks، ثم Saturation و Vibrance. Vibrance يرفع الألوان الباهتة ويحمي البشرة.",
+   "Creative: Look (LUT إبداعي) و Intensity، Faded Film (رفع الأسود)، Sharpen، Vibrance، Saturation، و Shadow Tint و Highlight Tint مع Tint Balance. هنا يُصنع Split Toning.",
+   "Curves: RGB Curves (منحنى أبيض للسطوع وثلاثة للقنوات)، ثم Hue Saturation Curves الخمسة: Hue vs Sat (تشبع لون معين)، Hue vs Hue (تغيير لون إلى آخر)، Hue vs Luma (سطوع لون معين)، Luma vs Sat (تشبع حسب السطوع، مثلاً تقليل تشبع الظلال)، Sat vs Sat (ضغط التشبعات العالية). استخدم القطارة لتحديد اللون مباشرة من الصورة.",
+   "Color Wheels & Match: عجلات Shadows و Midtones و Highlights مع منزلق سطوع لكل واحدة. Color Match يطابق لقطة على مرجع مع Face Detection. Comparison View يعرض المرجع جنباً إلى جنب.",
+   "HSL Secondary: اختر لوناً بالقطارة، اضبط منزلقات H و S و L، فعّل Color/Gray لترى التحديد، ثم Refine (Denoise و Blur) ثم عجلة تصحيح للمنطقة فقط.",
+   "Vignette: Amount و Midpoint و Roundness و Feather."
+  ],
+  "s": [
+   "أضف Lumetri Color من Effects، سمّها 01 Balance، واستخدم القطارة على ورقة بيضاء أو جدار رمادي.",
+   "أضف نسخة ثانية 02 Exposure للتعريض والتباين بالمنحنى الأبيض: نقطة في الظلال للأسفل وفي الإضاءات للأعلى (S-Curve خفيف).",
+   "نسخة 03 Secondary: HSL على السماء، Hue Shift نحو السماوي وتشبع أقل قليلاً.",
+   "نسخة 04 Look: Shadow Tint سماوي و Highlight Tint برتقالي بنسبة 15 إلى 25.",
+   "نسخة 05 Finishing: Vignette -0.6 و Feather 3.",
+   "قارن مع Bypass لكل نسخة (زر fx بجانب الاسم).",
+   "Export: من قائمة Lumetri (أعلى المؤثر في Effect Controls أو قائمة النسخة) يمكن تصدير التصحيح كملف .cube لاستخدامه في الكاميرا أو برامج أخرى."
+  ],
+  "x": "لوّن لقطة واحدة بخمس نسخ Lumetri مسماة. صدّر لقطة قبل وبعد لكل خطوة.",
+  "w": [
+   "كل شيء في نسخة واحدة فلا تعرف أين المشكلة",
+   "Saturation بدل Vibrance على الوجوه",
+   "LUT إبداعي في Basic كـ Input LUT"
+  ]
+ },
+ "en": {
+  "t": "The Lumetri Color effect in full detail",
+  "g": "Use every Lumetri section precisely: Basic, Creative, Curves, Wheels, HSL, Vignette.",
+  "p": [
+   "Lumetri Color is an effect you can stack several times on one clip, and each instance works like a node in DaVinci. Name each instance by its job: right-click > Rename.",
+   "Basic Correction: Input LUT, Auto, White Balance Selector (eyedropper on something gray or white), Temperature and Tint, then Tone: Exposure, Contrast, Highlights, Shadows, Whites, Blacks, then Saturation and Vibrance. Vibrance lifts dull colors and protects skin.",
+   "Creative: Look (creative LUT) and Intensity, Faded Film (lifted blacks), Sharpen, Vibrance, Saturation, and Shadow Tint and Highlight Tint with Tint Balance. Split toning lives here.",
+   "Curves: RGB Curves (a white curve for luma and three for channels), then the five Hue Saturation Curves: Hue vs Sat (saturation of one hue), Hue vs Hue (shift one hue to another), Hue vs Luma (brightness of one hue), Luma vs Sat (saturation by brightness, e.g. lower shadow saturation), Sat vs Sat (compress high saturation). Use the eyedropper to pick the color from the image.",
+   "Color Wheels & Match: Shadows, Midtones and Highlights wheels with a brightness slider each. Color Match matches a shot to a reference with Face Detection. Comparison View shows the reference side by side.",
+   "HSL Secondary: pick a color with the eyedropper, adjust the H, S and L sliders, enable Color/Gray to see the selection, then Refine (Denoise and Blur), then a correction wheel for that area only.",
+   "Vignette: Amount, Midpoint, Roundness and Feather."
+  ],
+  "s": [
+   "Add Lumetri Color from Effects, name it 01 Balance, and use the eyedropper on white paper or a gray wall.",
+   "Add a second instance 02 Exposure for exposure and contrast with the white curve: a point in the shadows down and one in the highlights up (a light S-curve).",
+   "Instance 03 Secondary: HSL on the sky, shift the hue toward cyan and slightly lower saturation.",
+   "Instance 04 Look: Shadow Tint cyan and Highlight Tint orange at 15 to 25.",
+   "Instance 05 Finishing: Vignette -0.6 and Feather 3.",
+   "Compare with bypass for each instance (the fx toggle next to its name).",
+   "Export: from the Lumetri menu you can export the grade as a .cube file to use in a camera or other software."
+  ],
+  "x": "Grade one shot with five named Lumetri instances. Export a before and after still for each step.",
+  "w": [
+   "Everything in one instance so you cannot find the problem",
+   "Saturation instead of Vibrance on faces",
+   "A creative LUT in Basic as an Input LUT"
+  ]
+ },
+ "keys": [
+  [
+   "Ctrl+Alt+V",
+   "لصق خصائص Lumetri",
+   "Paste Lumetri attributes"
+  ],
+  [
+   "Alt+كليك على المنحنى",
+   "إعادة ضبط في بعض الحقول",
+   "Reset in some fields"
+  ]
+ ],
+ "diagram": "curves",
+ "media": []
+}

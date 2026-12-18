@@ -1,0 +1,46 @@
+{
+ "id": "qc",
+ "prog": "pr",
+ "topic": "out",
+ "level": 3,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "الفحص النهائي QC والمشروع النهائي",
+  "g": "تسلّم عملاً بلا أخطاء، وتنهي مشروع التخرج.",
+  "p": [
+   "قبل التسليم شاهد الفيديو كاملاً مرة بالصوت فقط (عيون مغلقة)، ومرة بالصورة فقط (بلا صوت)، ومرة على الجوال. كل مرة تكشف أخطاء مختلفة.",
+   "المشروع النهائي: فيديو 60 إلى 90 ثانية لعلامة تجارية أو قصة قصيرة، يحتوي: مونتاج بإيقاع، J-Cut، انتقال مخصص، مؤثر فلاش، مؤثر مائي أو تشويه، ماسك متتبع، عنوان متحرك، ترجمة، صوت -14 LUFS، وتلوين كامل بالقالب. ثم سلّمه لنفسك كأنك العميل وراجع بالقائمة."
+  ],
+  "s": [
+   "استخدم قائمة الفحص في الأدوات.",
+   "صدّر وأرسل نسخة مراجعة عبر Frame.io أو رابط.",
+   "أرشف: Project Manager > Collect Files and Copy to New Location."
+  ],
+  "x": "المشروع النهائي، ثم راجعه بعيون الفريق الأربعة: القصة (فيصل)، الإيقاع (ريم)، اللون والأرقام (يوسف)، والجمهور (لمى).",
+  "w": [
+   "المراجعة على شاشة المونتاج فقط",
+   "نسيان كلمة خاطئة في الترجمة"
+  ]
+ },
+ "en": {
+  "t": "Final QC and the graduation project",
+  "g": "Deliver error-free work, and finish your graduation project.",
+  "p": [
+   "Before delivery watch the video once with sound only (eyes closed), once with picture only (muted), and once on a phone. Each pass reveals different mistakes.",
+   "Final project: a 60 to 90 second video for a brand or a short story, containing: rhythmic editing, a J-cut, a custom transition, a flash effect, a water or distortion effect, a tracked mask, an animated title, captions, audio at -14 LUFS, and a full grade with the template. Then deliver it to yourself as the client and review it with the checklist."
+  ],
+  "s": [
+   "Use the QC checklist in Tools.",
+   "Export and send a review copy via Frame.io or a link.",
+   "Archive: Project Manager > Collect Files and Copy to New Location."
+  ],
+  "x": "The final project, then review it through the eyes of the four team members: story (Faisal), rhythm (Reem), color and numbers (Yousef), and audience (Lama).",
+  "w": [
+   "Reviewing only on the editing screen",
+   "Missing a typo in the captions"
+  ]
+ },
+ "keys": [],
+ "diagram": null,
+ "media": []
+}

@@ -1,0 +1,69 @@
+{
+ "id": "audio",
+ "prog": "pr",
+ "topic": "audio",
+ "level": 2,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "الصوت الاحترافي: نظافة، توازن، ومعايير",
+  "g": "حوار واضح وموسيقى متوازنة وصوت بمعيار المنصة.",
+  "p": [
+   "نصف الإحساس بالجودة صوت. الترتيب: تنظيف (Enhance Speech أو DeNoise) ثم EQ ثم Compressor ثم Limiter على الماستر.",
+   "Essential Sound: صنّف كل مقطع: Dialogue أو Music أو SFX أو Ambience. للموسيقى فعّل Ducking ليخفضها تلقائياً تحت الكلام. والأدوات الحديثة تفصل الصوت إلى Stems (حوار، موسيقى، مؤثرات) وتفصل الأصوات المتداخلة.",
+   "المعايير: يوتيوب وإنستغرام وتيك توك حوالي -14 LUFS مدمج وذروة -1 dBTP. البث التلفزيوني -23 LUFS (EBU R128) أو -24 LKFS (ATSC). البودكاست -16 LUFS."
+  ],
+  "s": [
+   "حدد الحوار > Essential Sound > Dialogue > Enhance Speech بنسبة 40 إلى 70% (100% يجعل الصوت صناعياً).",
+   "EQ: Low Cut عند 80 Hz للرجال و 100 Hz للنساء.",
+   "Dynamics أو Compressor: Ratio 3:1 و Threshold حتى يخفض 4 إلى 6 dB.",
+   "Music > Ducking: Sensitivity 6، Reduce by -18 dB، Fades 800 ms.",
+   "على الماستر: Hard Limiter بـ Maximum Amplitude -1 dB.",
+   "قِس: Loudness Meter أو Loudness Radar على الماستر، أو استخدم Loudness Normalization في التصدير.",
+   "Remix: يطيل أو يقصر الموسيقى تلقائياً لتطابق مدة الفيديو."
+  ],
+  "x": "خذ تسجيل جوال لكلام في مكان صاخب، نظّفه، أضف موسيقى بـ Ducking، وصدّر بـ -14 LUFS.",
+  "w": [
+   "Enhance Speech على 100% فيصبح الصوت معدنياً",
+   "الموسيقى أعلى من الكلام",
+   "الذروة تصل 0 dB فيحدث تشويه بعد ضغط المنصة"
+  ]
+ },
+ "en": {
+  "t": "Pro audio: clean, balanced, to standard",
+  "g": "Clear dialogue, balanced music, and loudness that meets the platform standard.",
+  "p": [
+   "Half the feeling of quality is audio. The order: cleanup (Enhance Speech or DeNoise), then EQ, then Compressor, then a Limiter on the master.",
+   "Essential Sound: tag every clip as Dialogue, Music, SFX or Ambience. For music enable Ducking to lower it automatically under speech. Newer tools also split audio into stems (dialogue, music, effects) and separate overlapping voices.",
+   "Standards: YouTube, Instagram and TikTok around -14 LUFS integrated with -1 dBTP peak. Broadcast -23 LUFS (EBU R128) or -24 LKFS (ATSC). Podcasts -16 LUFS."
+  ],
+  "s": [
+   "Select dialogue > Essential Sound > Dialogue > Enhance Speech at 40 to 70% (100% sounds synthetic).",
+   "EQ: Low Cut at 80 Hz for men and 100 Hz for women.",
+   "Dynamics or Compressor: Ratio 3:1 and Threshold until it reduces 4 to 6 dB.",
+   "Music > Ducking: Sensitivity 6, Reduce by -18 dB, Fades 800 ms.",
+   "On the master: Hard Limiter with Maximum Amplitude -1 dB.",
+   "Measure: Loudness Meter or Loudness Radar on the master, or use Loudness Normalization on export.",
+   "Remix stretches or shortens music automatically to fit the video length."
+  ],
+  "x": "Take a phone recording in a noisy place, clean it, add music with ducking, and export at -14 LUFS.",
+  "w": [
+   "Enhance Speech at 100% so the voice sounds metallic",
+   "Music louder than speech",
+   "Peaks hitting 0 dB, distorting after platform compression"
+  ]
+ },
+ "keys": [
+  [
+   "Shift+6",
+   "Audio Track Mixer (حسب إعدادك)",
+   "Audio Track Mixer (depends on setup)"
+  ],
+  [
+   "Ctrl+كليك",
+   "كي فريم صوت",
+   "Audio keyframe"
+  ]
+ ],
+ "diagram": "loud",
+ "media": []
+}

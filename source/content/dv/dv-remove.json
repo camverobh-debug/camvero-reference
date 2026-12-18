@@ -1,0 +1,44 @@
+{
+ "id": "dv-remove",
+ "prog": "dv",
+ "topic": "mask",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "الإزالة والاستنساخ: Object Removal و Patch Replacer",
+  "g": "تزيل الأشياء غير المرغوبة وتستنسخ الشخص.",
+  "p": [
+   "Object Removal (ResolveFX، Studio): ارسم Window حول الشيء وتتبعه، ثم Scene Analysis، فيملأ المكان من الإطارات المجاورة. Patch Replacer للمساحات الثابتة الصغيرة.",
+   "الاستنساخ: لقطتان بكاميرا ثابتة، فوق بعض في Edit، والعليا عليها Window في Color مع Alpha Output."
+  ],
+  "s": [
+   "Color: عقدة بـ Window حول الشيء، Track.",
+   "أضف Object Removal واضغط Scene Analysis.",
+   "للاستنساخ: Window مستطيل بـ Softness 30 ثم Alpha Output."
+  ],
+  "x": "فيديو تحاور فيه نسختك.",
+  "w": [
+   "تحريك الكاميرا بين اللقطتين"
+  ]
+ },
+ "en": {
+  "t": "Removal and cloning: Object Removal and Patch Replacer",
+  "g": "Remove unwanted objects and clone a person.",
+  "p": [
+   "Object Removal (ResolveFX, Studio): draw a window around the object and track it, then Scene Analysis, and it fills the area from neighboring frames. Patch Replacer for small static areas.",
+   "Cloning: two takes with a locked camera, stacked in Edit, and the top one gets a window in Color with Alpha Output."
+  ],
+  "s": [
+   "Color: a node with a window around the object, Track.",
+   "Add Object Removal and press Scene Analysis.",
+   "For cloning: a rectangle window with Softness 30, then Alpha Output."
+  ],
+  "x": "A video where you talk to your clone.",
+  "w": [
+   "Moving the camera between takes"
+  ]
+ },
+ "keys": [],
+ "diagram": null,
+ "media": []
+}

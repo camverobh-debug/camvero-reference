@@ -1,0 +1,68 @@
+{
+ "id": "c-primaries",
+ "prog": "dv",
+ "topic": "color",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "التصحيح الأولي: العجلات و Primaries و HDR Palette",
+  "g": "تضبط التوازن والتعريض والتباين بأدوات دافنشي الأساسية.",
+  "p": [
+   "Primaries Wheels: Lift (الظلال)، Gamma (المتوسطات)، Gain (الإضاءات)، Offset (الكل). كل عجلة لها لون وسطوع. Primaries Bars للتحكم بكل قناة. Log Wheels للتحكم بنطاقات أضيق.",
+   "أعلى العجلات: Temp و Tint و Contrast و Pivot و Mid/Detail و Color Boost و Shadows و Highlights و Saturation و Hue و Lum Mix.",
+   "HDR Palette (Color Warper جانبه) يقسم الصورة لمناطق (Dark، Shadow، Light، Highlight، Specular) بعجلات Exposure لكل منطقة، دقيق جداً حتى في SDR."
+  ],
+  "s": [
+   "عقدة 1 Balance: Offset لتوازن عام، ثم Temp و Tint.",
+   "عقدة 2 Exposure: Lift حتى الأسود 0 إلى 5، Gain حتى الأبيض 90 إلى 95.",
+   "Contrast 1.1 و Pivot على متوسط البشرة.",
+   "Gamma للون المتوسطات.",
+   "جرّب HDR Palette: Highlight -0.3 لاسترجاع السماء."
+  ],
+  "x": "لقطة واحدة في عقدتين: Balance و Exposure.",
+  "w": [
+   "استخدام Gain لتصحيح الأسود",
+   "رفع Saturation بدل Color Boost"
+  ]
+ },
+ "en": {
+  "t": "Primary correction: wheels, Primaries and the HDR palette",
+  "g": "Set balance, exposure and contrast with the core Resolve tools.",
+  "p": [
+   "Primaries Wheels: Lift (shadows), Gamma (mids), Gain (highlights), Offset (everything). Each wheel has color and brightness. Primaries Bars control each channel. Log Wheels control narrower ranges.",
+   "Above the wheels: Temp, Tint, Contrast, Pivot, Mid/Detail, Color Boost, Shadows, Highlights, Saturation, Hue and Lum Mix.",
+   "The HDR Palette splits the image into zones (Dark, Shadow, Light, Highlight, Specular) with exposure wheels per zone, very precise even in SDR."
+  ],
+  "s": [
+   "Node 1 Balance: Offset for overall balance, then Temp and Tint.",
+   "Node 2 Exposure: Lift until black is 0 to 5, Gain until white is 90 to 95.",
+   "Contrast 1.1 and Pivot at average skin.",
+   "Gamma for midtone color.",
+   "Try the HDR Palette: Highlight -0.3 to recover the sky."
+  ],
+  "x": "One shot in two nodes: Balance and Exposure.",
+  "w": [
+   "Using Gain to fix blacks",
+   "Raising Saturation instead of Color Boost"
+  ]
+ },
+ "keys": [
+  [
+   "Alt+S",
+   "عقدة Serial",
+   "Serial node"
+  ],
+  [
+   "Ctrl+D",
+   "تعطيل العقدة",
+   "Disable node"
+  ],
+  [
+   "Shift+D",
+   "تجاوز كل التلوين",
+   "Bypass all grades"
+  ]
+ ],
+ "diagram": "wheel",
+ "media": []
+}

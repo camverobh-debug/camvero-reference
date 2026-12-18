@@ -1,0 +1,30 @@
+/* CAMVERO Remote - shared theme (matches CAMVERO.BH Academy) */
+:root{color-scheme:dark;--bg:#0c0d13;--sd:#11121a;--pn:#171923;--pn2:#21232f;--ink:#ecebf5;--mu:#9d9db8;--ln:#2a2c3a;--pa:#9999ff;--pd:#00005b;--ac:#ff6b4a;--ok:#2fb36b;--bad:#ff4d6d}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.6 "IBM Plex Sans Arabic","Segoe UI",Inter,Tahoma,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{font-family:Cairo,"Segoe UI",Inter,sans-serif;line-height:1.2;margin:0 0 .4em}
+h1{font-size:clamp(28px,6vw,44px);font-weight:800}h2{font-size:clamp(21px,3vw,28px);font-weight:800}h3{font-size:18px;font-weight:700}
+button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln);display:flex;gap:10px;align-items:center;padding:10px 20px;padding-top:max(10px,env(safe-area-inset-top))}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
+.mark{width:44px;height:44px;flex:none;border-radius:12px;background:var(--pd);display:grid;place-items:center}
+.brand b{display:block;font:800 16px/1.1 Inter,sans-serif;letter-spacing:.06em}
+.sig{font-family:Allura,cursive;font-size:24px;line-height:1;color:var(--ac)}
+.tb{display:flex;gap:8px;align-items:center;margin-inline-start:auto}
+.card{background:var(--pn);border:1px solid var(--ln);border-radius:20px}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:6px 16px;border-radius:12px;border:1px solid var(--ln);background:var(--pn2);font-weight:600;font-size:14px;text-decoration:none;color:inherit;white-space:nowrap}
+.pill:hover{border-color:var(--pa)}
+.pill.p{background:var(--ac);border-color:var(--ac);color:#fff}
+.pill.v{background:var(--pa);border-color:var(--pa);color:#0b0b2a}
+.pill.sm{min-height:36px;padding:4px 12px;font-size:13px}
+.pill:disabled{opacity:.5;cursor:default}
+.sw{position:relative;width:48px;height:28px;flex:none}
+.sw input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;z-index:1}
+.sw i{position:absolute;inset:0;border-radius:14px;background:var(--pn2);border:1px solid var(--ln);transition:.2s}
+.sw i::after{content:"";position:absolute;top:3px;inset-inline-start:3px;width:20px;height:20px;border-radius:50%;background:var(--mu);transition:.2s}
+.sw input:checked+i{background:var(--ac);border-color:var(--ac)}
+.sw input:checked+i::after{inset-inline-start:23px;background:#fff}
+.sw input:focus-visible+i{outline:3px solid var(--pa);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

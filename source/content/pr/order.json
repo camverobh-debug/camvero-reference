@@ -1,0 +1,48 @@
+{
+ "id": "order",
+ "prog": "pr",
+ "topic": "color",
+ "level": 2,
+ "ver": "Premiere Pro 2026",
+ "ar": {
+  "t": "ترتيب عمليات التلوين: هيكل العقد في بريمير",
+  "g": "سلسلة ثابتة تكررها في كل مشروع فلا تتوه.",
+  "p": [
+   "الترتيب أهم من الأدوات. القاعدة: صحّح ثم أبدع. أي: إصلاح تقني، ثم توازن وتعريض، ثم مطابقة، ثم ثانويات، ثم لوك، ثم لمسات نهائية.",
+   "بريمير يقرأ المؤثرات من الأعلى للأسفل على الكليب، ثم طبقات التعديل من الأسفل للأعلى. لذلك: تصحيح كل لقطة على الكليب نفسه، واللوك العام على طبقة تعديل أو على مستوى Sequence في Color Mode، والحبيبات و Vignette على طبقة تعديل في الأعلى.",
+   "القالب المعتمد في قسم القوالب: (1) Denoise إن لزم، (2) Input/Transform، (3) Balance، (4) Exposure/Contrast، (5) Secondary، (6) Skin، (7) Look، (8) Grain و Vignette."
+  ],
+  "s": [
+   "انظر رسم شجرة العقد التفاعلي في الأدوات.",
+   "طبّق القالب على مشهد كامل.",
+   "احفظ نسخ Lumetri الفارغة المسماة كـ Preset باسم GRADE STACK."
+  ],
+  "x": "انسخ القالب على 10 لقطات، ولوّنها بنفس الترتيب، ولاحظ كم أصبحت أسرع.",
+  "w": [
+   "وضع اللوك قبل التصحيح فتصحح ضد اللوك",
+   "وضع Vignette على كل كليب بدل طبقة واحدة"
+  ]
+ },
+ "en": {
+  "t": "Grading order: the node structure in Premiere",
+  "g": "A fixed chain you repeat on every project so you never get lost.",
+  "p": [
+   "Order matters more than tools. The rule: correct, then create. Technical fixes, then balance and exposure, then matching, then secondaries, then the look, then finishing.",
+   "Premiere reads effects on a clip top to bottom, then adjustment layers bottom to top. So: per-shot correction on the clip itself, the global look on an adjustment layer or at the Sequence level in Color Mode, and grain and vignette on a top adjustment layer.",
+   "The approved template in Templates: (1) Denoise if needed, (2) Input/Transform, (3) Balance, (4) Exposure/Contrast, (5) Secondary, (6) Skin, (7) Look, (8) Grain and Vignette."
+  ],
+  "s": [
+   "See the interactive node diagram in Tools.",
+   "Apply the template to a full scene.",
+   "Save empty named Lumetri instances as a preset called GRADE STACK."
+  ],
+  "x": "Copy the template to 10 shots, grade them in the same order, and notice how much faster it is.",
+  "w": [
+   "Putting the look before correction so you fight the look",
+   "Vignette on every clip instead of one layer"
+  ]
+ },
+ "keys": [],
+ "diagram": "stack",
+ "media": []
+}

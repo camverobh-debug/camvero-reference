@@ -1,0 +1,106 @@
+{
+ "pr": [
+  {
+   "n": "Denoise",
+   "ar": "إزالة الضوضاء أولاً قبل أي حدة أو تشبع. في بريمير: Neat Video أو Median خفيف مع ماسك. على الكليب.",
+   "en": "Remove noise first, before any sharpening or saturation. In Premiere: Neat Video or light Median with a mask. On the clip."
+  },
+  {
+   "n": "Input",
+   "ar": "تحويل LOG إلى مساحة العمل. غالباً تلقائي عبر إدارة الألوان. لا تضع LUT الشركة إن كان التحويل تلقائياً.",
+   "en": "LOG conversion to the working space. Usually automatic via color management. Do not add the manufacturer LUT if conversion is automatic."
+  },
+  {
+   "n": "Balance",
+   "ar": "White Balance بالقطارة، Temperature و Tint حتى يتساوى الـ Parade في المناطق المحايدة.",
+   "en": "White Balance eyedropper, Temperature and Tint until the parade is equal in neutral areas."
+  },
+  {
+   "n": "Exposure",
+   "ar": "Exposure و Contrast مع Pivot، Highlights و Shadows، Whites و Blacks. الأسود 0 إلى 5 والأبيض حتى 100.",
+   "en": "Exposure and Contrast with Pivot, Highlights and Shadows, Whites and Blacks. Black 0 to 5 and white up to 100."
+  },
+  {
+   "n": "Secondary",
+   "ar": "HSL Secondary أو Hue vs Sat/Hue/Luma: السماء، العشب، لون الملابس.",
+   "en": "HSL Secondary or Hue vs Sat/Hue/Luma: sky, grass, clothing color."
+  },
+  {
+   "n": "Skin",
+   "ar": "Object Mask أو HSL على البشرة، وإرجاعها لخط البشرة. تنعيم خفيف.",
+   "en": "Object Mask or HSL on skin, bring it back to the skin line. Light smoothing."
+  },
+  {
+   "n": "Windows",
+   "ar": "Lumetri بماسك Ellipse أو Pen متتبع: إضاءة الوجه +0.3، تعتيم الخلفية -0.5.",
+   "en": "Lumetri with a tracked ellipse or pen mask: face light +0.3, background dim -0.5."
+  },
+  {
+   "n": "Match",
+   "ar": "مستوى Group في Color Mode أو طبقة تعديل للمشهد: توحيد اللقطات.",
+   "en": "Group level in Color Mode or a scene adjustment layer: unify the shots."
+  },
+  {
+   "n": "Look",
+   "ar": "مستوى Sequence: Style أو Creative Look بشدة 40 إلى 70، Shadow و Highlight Tint.",
+   "en": "Sequence level: a Style or Creative Look at 40 to 70, Shadow and Highlight Tint."
+  },
+  {
+   "n": "Finish",
+   "ar": "طبقة تعديل في الأعلى: Vignette، حبيبات Overlay، حدة خفيفة.",
+   "en": "Top adjustment layer: vignette, grain in Overlay, light sharpening."
+  }
+ ],
+ "dv": [
+  {
+   "n": "NR",
+   "ar": "نويز رداكشن Temporal و Spatial في أول عقدة مع Render Cache.",
+   "en": "Temporal and Spatial NR in the first node with render cache."
+  },
+  {
+   "n": "CST in",
+   "ar": "تحويل LOG إلى DaVinci WG/Intermediate، أو تلقائي بـ RCM.",
+   "en": "LOG to DaVinci WG/Intermediate, or automatic with RCM."
+  },
+  {
+   "n": "Balance",
+   "ar": "Offset و Temp و Tint حتى يتساوى الـ Parade في المحايد.",
+   "en": "Offset, Temp and Tint until the parade is equal on neutrals."
+  },
+  {
+   "n": "Exposure",
+   "ar": "Lift و Gamma و Gain، Contrast و Pivot، HDR Palette.",
+   "en": "Lift, Gamma, Gain, Contrast, Pivot, HDR Palette."
+  },
+  {
+   "n": "Curves",
+   "ar": "Custom و HSL Curves.",
+   "en": "Custom and HSL curves."
+  },
+  {
+   "n": "Skin / Sky",
+   "ar": "عقد Parallel: Qualifier على البشرة وآخر على السماء.",
+   "en": "Parallel nodes: a Qualifier on skin and another on sky."
+  },
+  {
+   "n": "Windows",
+   "ar": "Power Windows متتبعة أو Magic Mask للإضاءة.",
+   "en": "Tracked Power Windows or Magic Mask for lighting."
+  },
+  {
+   "n": "Look",
+   "ar": "Post-Clip Group: Film Look Creator أو LUT إبداعي.",
+   "en": "Post-Clip group: Film Look Creator or a creative LUT."
+  },
+  {
+   "n": "CST out",
+   "ar": "تحويل الإخراج إذا لم تستخدم RCM.",
+   "en": "Output transform if not using RCM."
+  },
+  {
+   "n": "Grain",
+   "ar": "Timeline node: Film Grain و Vignette.",
+   "en": "Timeline node: Film Grain and Vignette."
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "dv-water",
+ "prog": "dv",
+ "topic": "fx",
+ "level": 2,
+ "ver": "DaVinci Resolve 21",
+ "ar": {
+  "t": "المؤثرات المائية في دافنشي: تحت الماء، تموج، انعكاس",
+  "g": "مظهر الماء المقنع بـ ResolveFX و Fusion.",
+  "p": [
+   "ResolveFX Warp فيها Ripple للتموج الدائري و Waviness للتموج الأفقي والحرارة. في Fusion: FastNoise متحرك يغذي Displace لتشويه عضوي حقيقي.",
+   "الماء المقنع = تشويه + خفض الأحمر + ضبابية العمق + ضوء متراقص. نفس منطق بريمير لكن بأدوات أدق."
+  ],
+  "s": [
+   "تحت الماء في Fusion: MediaIn > Displace، و FastNoise (Detail 3، Contrast 1.5، Seethe Rate 0.3) في Foreground للـ Displace، Strength 0.02.",
+   "في Color: عقدة لخفض الأحمر من Offset، وعجلة Gamma نحو السماوي، وتشبع 85.",
+   "عقدة ثالثة: Lens Blur خفيف بماسك Circle معكوس.",
+   "التموج: ResolveFX Ripple: Amplitude 0.2، Wavelength 0.1، Speed 1.",
+   "الانعكاس في Fusion: Transform مع Flip Vertical، ثم Displace خفيف، ثم Merge تحت الأصل بـ Blend 0.6.",
+   "الحرارة: Waviness بـ Amplitude صغير مع Window على المنطقة."
+  ],
+  "x": "نفس اللقطة بثلاث نسخ: تحت الماء، انعكاس، حرارة.",
+  "w": [
+   "تشويه ثابت بلا حركة",
+   "أزرق صافٍ بدل الأخضر المزرق"
+  ]
+ },
+ "en": {
+  "t": "Water effects in DaVinci: underwater, ripple, reflection",
+  "g": "A convincing water look with ResolveFX and Fusion.",
+  "p": [
+   "ResolveFX Warp includes Ripple for circular ripples and Waviness for horizontal waves and heat. In Fusion: an animated FastNoise feeding a Displace gives real organic distortion.",
+   "Convincing water = distortion + less red + depth blur + dancing light. The same logic as in Premiere but with finer tools."
+  ],
+  "s": [
+   "Underwater in Fusion: MediaIn > Displace, with FastNoise (Detail 3, Contrast 1.5, Seethe Rate 0.3) into the Displace foreground, Strength 0.02.",
+   "In Color: a node lowering red with Offset, the Gamma wheel toward cyan, saturation 85.",
+   "A third node: light Lens Blur with an inverted Circle window.",
+   "Ripple: ResolveFX Ripple: Amplitude 0.2, Wavelength 0.1, Speed 1.",
+   "Reflection in Fusion: Transform with Flip Vertical, then a light Displace, then Merge under the original at Blend 0.6.",
+   "Heat: Waviness with a small Amplitude and a window on the area."
+  ],
+  "x": "The same shot in three versions: underwater, reflection, heat.",
+  "w": [
+   "Static distortion with no motion",
+   "Pure blue instead of blue-green"
+  ]
+ },
+ "keys": [
+  [
+   "Shift+Space",
+   "بحث عن أداة في Fusion",
+   "Select Tool in Fusion"
+  ]
+ ],
+ "diagram": "water",
+ "media": []
+}
