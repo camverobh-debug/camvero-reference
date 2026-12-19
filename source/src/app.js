@@ -34,7 +34,7 @@ tplP:['هياكل جاهزة للنسخ أو التنزيل','Ready structures t
 glP:['المصطلحات بالعربية والإنجليزية مع تعريف مختصر','Terms in Arabic and English with short definitions'],
 cmpP:['أين تجد كل شيء في البرنامجين، ومتى تختار كل واحد','Where everything lives in each app, and when to pick each'],
 keysP:['خريطة تفاعلية لاختصارات البرنامج','Interactive map of the app shortcuts'],
-chg:['تغيير الصورة','Change image'],practiceH:['تطبيق حي','Live practice'],labT:['مختبر التلوين','Color lab'],exT:['أمثلة قبل وبعد','Before & after'],toolsT:['أدوات عملية','Practical tools'],drillT:['مدرّب الاختصارات','Shortcut trainer'],
+chg:['تغيير الصورة','Change image'],practiceH:['تطبيق حي','Live practice'],walkT:['شروحات مصوّرة من جهازك','Recorded walkthroughs'],labT:['مختبر التلوين','Color lab'],exT:['أمثلة قبل وبعد','Before & after'],toolsT:['أدوات عملية','Practical tools'],drillT:['مدرّب الاختصارات','Shortcut trainer'],
 rc:['التحكم عن بعد','Remote control'],rcP:['تحكم كامل بالكمبيوتر من الجوال أو الآيباد أو من كمبيوتر آخر، عبر الإنترنت: بث الشاشة، الماوس، لوحة المفاتيح، ولوحات أزرار بريمير ودافنشي.','Full control of your computer from a phone, iPad or another computer, over the internet: live screen, mouse, keyboard, and Premiere and Resolve button panels.'],
 rcOpen:['افتح واجهة التحكم','Open remote control'],rcUrl:['رابط واجهة التحكم','Remote control link'],rcUrlP:['الصق رابط واجهة التحكم هنا مرة واحدة، ويُحفظ على هذا الجهاز.','Paste the remote control link here once; it is saved on this device.'],
 rcSave:['حفظ الرابط','Save link'],rcNoUrl:['أضف رابط واجهة التحكم أولاً','Add the remote control link first'],rcSteps:['طريقة التشغيل','How to start'],
@@ -112,6 +112,7 @@ ${tp.map(t=>`<a class="nav" href="#/t/${t.id}" data-r="/t/${t.id}">${ic(TIC[t.id
 <a class="nav" href="#/tpl" data-r="/tpl">${ic('file')}${u('tpl')}</a>
 <a class="nav" href="#/quiz" data-r="/quiz">${ic('quiz')}${u('quiz')}</a>
 <h6>${u('practiceH')}</h6>
+<a class="nav" href="#/walk" data-r="/walk">${ic('film')}${u('walkT')}</a>
 <a class="nav" href="#/lab" data-r="/lab">${ic('palette')}${u('labT')}</a>
 <a class="nav" href="#/examples" data-r="/examples">${ic('layers')}${u('exT')}</a>
 <a class="nav" href="#/tools" data-r="/tools">${ic('bolt')}${u('toolsT')}</a>

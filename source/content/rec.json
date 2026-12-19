@@ -1,0 +1,175 @@
+{
+"dv-log2709": [
+{
+"img": "media/rec/dv-log2709/01.jpg",
+"ar": "صفحة Color: لقطة S-Log3 خام تبدو باهتة ورمادية. اضغط بالزر الأيمن على العقدة 01.",
+"zoom": "media/rec/dv-log2709/01z.jpg"
+},
+{
+"img": "media/rec/dv-log2709/02.jpg",
+"ar": "من LUT اختر Sony SLog3 to Rec709 (حسب كاميرتك: Sony أو Canon أو Panasonic).",
+"zoom": "media/rec/dv-log2709/02z.jpg"
+},
+{
+"img": "media/rec/dv-log2709/03.jpg",
+"ar": "النتيجة فوراً: ألوان وتباين طبيعي. أيقونة LUT ظهرت على العقدة 01.",
+"zoom": "media/rec/dv-log2709/03z.jpg"
+},
+{
+"img": "media/rec/dv-log2709/04.jpg",
+"ar": "غيّر السكوب إلى Parade: القمم تلامس 1023 يعني السماء محروقة (Clipping).",
+"zoom": "media/rec/dv-log2709/04z.jpg"
+},
+{
+"img": "media/rec/dv-log2709/05.jpg",
+"ar": "حدد العقدة واضغط Shift+S: عقدة جديدة 01 قبل الـLUT. التصحيح يكون قبل التحويل دائماً.",
+"zoom": "media/rec/dv-log2709/05z.jpg"
+},
+{
+"img": "media/rec/dv-log2709/06.jpg",
+"ar": "في العقدة الجديدة: Highlights = -45. لاحظ القمم نزلت تحت 1023 وتفاصيل السماء رجعت.",
+"zoom": "media/rec/dv-log2709/06z.jpg"
+},
+{
+"img": "media/rec/dv-log2709/07.jpg",
+"ar": "Contrast 1.15 و Shadows -10 و Saturation 58: عمق أكثر بدون فقدان التفاصيل. هذا هو التصحيح الأساسي.",
+"zoom": "media/rec/dv-log2709/07z.jpg"
+}
+],
+"dv-nodes": [
+{
+"img": "media/rec/dv-nodes/01.jpg",
+"ar": "كل لقطة تبدأ بعقدة واحدة 01. الزر الأيمن على العقدة يفتح كل خياراتها: Reset و Label و Color و Lock و Add Node و LUT و Color Space.",
+"zoom": "media/rec/dv-nodes/01z.jpg"
+},
+{
+"img": "media/rec/dv-nodes/02.jpg",
+"ar": "بعد وضع LUT تظهر أيقونة صغيرة على العقدة. الخط الأخضر = مسار الصورة RGB، والأزرق = مسار المفتاح Key.",
+"zoom": "media/rec/dv-nodes/02z.jpg"
+},
+{
+"img": "media/rec/dv-nodes/03.jpg",
+"ar": "Shift+S = Add Serial Before: عقدة تسلسلية قبل المحددة. هنا صارت 01 للتصحيح قبل الـLUT (02).",
+"zoom": "media/rec/dv-nodes/03z.jpg"
+},
+{
+"img": "media/rec/dv-nodes/04.jpg",
+"ar": "Alt+S = Add Serial: عقدة بعد المحددة. ثم افتح لوحة Window (الأيقونة المحددة) لإضافة نافذة.",
+"zoom": "media/rec/dv-nodes/04z.jpg"
+},
+{
+"img": "media/rec/dv-nodes/05.jpg",
+"ar": "Circle Window على الشخص: Size 42، Aspect 35، Soft 1 = 18. أيقونة الدائرة ظهرت على العقدة 02.",
+"zoom": "media/rec/dv-nodes/05z.jpg"
+},
+{
+"img": "media/rec/dv-nodes/06.jpg",
+"ar": "قائمة Add Node: Serial (Alt+S)، Serial Before (Shift+S)، Parallel (Alt+P)، Layer (Alt+L)، Outside.",
+"zoom": "media/rec/dv-nodes/06z.jpg"
+},
+{
+"img": "media/rec/dv-nodes/07.jpg",
+"ar": "Add Outside أنشأ 03 تستقبل مفتاح 02 معكوساً (الخط الأزرق). Gain 0.90 و Saturation 42 = الخلفية أهدأ والشخص يبرز.",
+"zoom": "media/rec/dv-nodes/07z.jpg"
+},
+{
+"img": "media/rec/dv-nodes/08.jpg",
+"ar": "Shift+H = Highlight: يعرض فقط المنطقة التي تتأثر بالعقدة والباقي رمادي. أهم أداة لفحص أي ماسك أو Qualifier.",
+"zoom": "media/rec/dv-nodes/08z.jpg"
+},
+{
+"img": "media/rec/dv-nodes/09.jpg",
+"ar": "Alt+P = Parallel: عقدة 04 تأخذ نفس الصورة من 02، وتظهر عقدة Parallel Mixer تجمع النتيجتين.",
+"zoom": "media/rec/dv-nodes/09z.jpg"
+},
+{
+"img": "media/rec/dv-nodes/10.jpg",
+"ar": "زر أيمن في مساحة فارغة > Cleanup Node Graph: يرتب الشجرة. المسار: 01 ثم 02 ثم (03 و04 بالتوازي) ثم المكسر ثم LUT في النهاية.",
+"zoom": "media/rec/dv-nodes/10z.jpg"
+},
+{
+"img": "media/rec/dv-nodes/11.jpg",
+"ar": "سمِّ كل عقدة: زر أيمن > Node Label. المحترفون يسمّون كل عقدة بوظيفتها ليفهم أي شخص الشجرة.",
+"zoom": "media/rec/dv-nodes/11z.jpg"
+},
+{
+"img": "media/rec/dv-nodes/12.jpg",
+"ar": "الشجرة النهائية مسماة: BALANCE ثم WINDOW FACE ثم OUTSIDE BG و PARALLEL ثم LUT S-LOG3 (برتقالي).",
+"zoom": "media/rec/dv-nodes/12z.jpg"
+},
+{
+"img": "media/rec/dv-nodes/13.jpg",
+"ar": "Alt+L = Layer على لقطة جديدة: عقدتان تدخلان Layer Mixer. هنا الأولوية للعقدة السفلية (02).",
+"zoom": "media/rec/dv-nodes/13z.jpg"
+},
+{
+"img": "media/rec/dv-nodes/14.jpg",
+"ar": "Saturation 0 في العقدة السفلية = الصورة كلها أبيض وأسود، لأن السفلية تغطي العلوية مثل طبقات الفوتوشوب.",
+"zoom": "media/rec/dv-nodes/14z.jpg"
+},
+{
+"img": "media/rec/dv-nodes/15.jpg",
+"ar": "أضف Window للعقدة السفلية: الآن الأبيض والأسود داخل الدائرة فقط والباقي من العلوية. هذا هو استخدام Layer.",
+"zoom": "media/rec/dv-nodes/15z.jpg"
+}
+],
+"dv-qual": [
+{
+"img": "media/rec/dv-qual/01.jpg",
+"ar": "لقطة داخلية: أضف عقدة قبل الـLUT (Shift+S). الهدف: تدفئة الأرضية الخشبية وحدها بدون لمس الجدران.",
+"zoom": "media/rec/dv-qual/01z.jpg"
+},
+{
+"img": "media/rec/dv-qual/02.jpg",
+"ar": "افتح Qualifier واسحب القطارة على الأرضية. Shift+H يعرض ما اخترته: الأرضية وأجزاء من الحجر (لأن ألوانهم متقاربة).",
+"zoom": "media/rec/dv-qual/02z.jpg"
+},
+{
+"img": "media/rec/dv-qual/03.jpg",
+"ar": "Matte Finesse: Clean Black 20 يزيل النقاط المتفرقة، و Blur Radius 8 ينعّم حواف الاختيار.",
+"zoom": "media/rec/dv-qual/03z.jpg"
+},
+{
+"img": "media/rec/dv-qual/04.jpg",
+"ar": "أطفئ Highlight وطبّق: Temp 300 و Saturation 80. الأرضية دافئة والجدران بيضاء كما هي.",
+"zoom": "media/rec/dv-qual/04z.jpg"
+}
+],
+"pr-log": [
+{
+"img": "media/rec/pr-log/01.jpg",
+"ar": "New Project: اكتب اسم المشروع واختر مكان الحفظ. اترك Skip import mode مفعلاً لتدخل مباشرة إلى المونتاج.",
+"zoom": "media/rec/pr-log/01z.jpg"
+},
+{
+"img": "media/rec/pr-log/02.jpg",
+"ar": "Ctrl+I للاستيراد: اكتب مسار مجلد Footage ثم أسماء الملفات. الملفات تظهر في Project مع معدل الإطارات 50fps.",
+"zoom": "media/rec/pr-log/02z.jpg"
+},
+{
+"img": "media/rec/pr-log/03.jpg",
+"ar": "اسحب اللقطات إلى Timeline الفارغ: بريمير ينشئ Sequence بنفس إعدادات اللقطة (4K 50fps) تلقائياً. الصورة باهتة لأنها S-Log3.",
+"zoom": "media/rec/pr-log/03z.jpg"
+},
+{
+"img": "media/rec/pr-log/04.jpg",
+"ar": "Lumetri Color > Basic Correction > Input LUT: لا يوجد LUT لسوني هنا. الطريقة الصحيحة في 2026 هي إدارة الألوان من تبويب Settings.",
+"zoom": "media/rec/pr-log/04z.jpg"
+},
+{
+"img": "media/rec/pr-log/05.jpg",
+"ar": "Settings > Source Clip: فعّل Override Media Color Space واختر Sony S-Log3/S-Gamut3.Cine (حسب إعداد كاميرتك).",
+"zoom": "media/rec/pr-log/05z.jpg"
+},
+{
+"img": "media/rec/pr-log/06.jpg",
+"ar": "النتيجة: بريمير حوّل اللقطة إلى Rec.709 بدقة ومن دون LUT. سطر Color Space Input Conversion يؤكد التحويل.",
+"zoom": "media/rec/pr-log/06z.jpg"
+},
+{
+"img": "media/rec/pr-log/07.jpg",
+"ar": "Edit > Basic Correction: Saturation 110 و Contrast 15 و Highlights -35 و Blacks -10. Lumetri ظهر أيضاً في Effect Controls.",
+"zoom": "media/rec/pr-log/07z.jpg"
+}
+]
+}
