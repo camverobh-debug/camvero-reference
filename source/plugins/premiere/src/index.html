@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+  body{margin:0;background:#0b0c10;color:#e8e6e1;font-family:"Segoe UI",Tahoma,sans-serif;font-size:13px;height:100vh;display:flex;flex-direction:column}
+  header{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;border-bottom:1px solid #22252c;flex:none}
+  .brand{display:flex;align-items:center}
+  .brand img{width:26px;height:26px;margin-left:8px}
+  .brand b{font-size:14px;letter-spacing:1px}
+  .brand small{display:block;color:#8a8f99;font-size:10px;letter-spacing:2px}
+  #st{color:#9aa0aa;font-size:11px;text-align:left}
+  #st.ok{color:#7bd88f}
+  nav{display:flex;padding:8px 12px 0;border-bottom:1px solid #22252c;flex:none}
+  nav div{padding:7px 14px;margin-left:4px;border-radius:7px 7px 0 0;color:#9aa0aa;cursor:pointer}
+  nav div.on{background:#1a1d24;color:#fff}
+  #prac{flex:1;overflow-y:scroll;padding:12px}
+  #course{flex:1;display:none}
+  webview{width:100%;height:100%;border:0}
+  .intro{color:#aab0ba;line-height:1.6;margin:0 0 10px}
+  .card{background:#14161c;border:1px solid #262a33;border-radius:10px;padding:12px;margin-bottom:10px}
+  .card h3{margin:0 0 6px;font-size:14px;color:#fff}
+  .card p{margin:0 0 8px;color:#a5abb5;line-height:1.55}
+  .card ol{margin:0 0 8px;padding-right:18px;color:#cfd3da;line-height:1.7}
+  .tag{font-size:10px;color:#f5a524;border:1px solid #5a4210;border-radius:5px;padding:1px 6px;margin-right:6px}
+  .row{display:flex;flex-wrap:wrap}
+  button{background:#1f232b;color:#e8e6e1;border:1px solid #323844;border-radius:7px;padding:7px 11px;margin:0 0 6px 6px;font-size:12px;cursor:pointer}
+  button.p{background:#f5a524;color:#1a1200;border-color:#f5a524;font-weight:bold}
+  #tl{display:flex;flex-wrap:wrap;max-height:180px;overflow-y:scroll;margin-top:6px}
+  #tl button{font-size:11px;padding:5px 8px}
+  #toast{position:fixed;bottom:12px;left:12px;right:12px;background:#22262f;border:1px solid #f5a524;border-radius:8px;padding:9px 12px;display:none;color:#fff}
+  input{background:#0f1116;border:1px solid #323844;color:#fff;border-radius:6px;padding:6px 8px;width:100%;margin-bottom:6px}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="icons/plugin@2x.png"><div><b>CAMVERO</b><small>REFERENCE · PREMIERE</small></div></div>
+  <div id="st">…</div>
+</header>
+<nav><div id="t1" class="on">التطبيق العملي</div><div id="t2">الدورة الكاملة</div></nav>
+<div id="prac"></div>
+<div id="course"><webview id="wv" src="plugin:/course/index.html?host=pr#/t/color"></webview></div>
+<div id="toast"></div>
+<script src="panel.js"></script>
+</body>
+</html>

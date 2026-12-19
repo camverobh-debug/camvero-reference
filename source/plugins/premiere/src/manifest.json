@@ -1,0 +1,30 @@
+{
+  "id": "com.camvero.reference.pr",
+  "name": "CAMVERO Reference",
+  "version": "2.3.0",
+  "main": "index.html",
+  "manifestVersion": 5,
+  "host": { "app": "premierepro", "minVersion": "25.1.0" },
+  "requiredPermissions": {
+    "localFileSystem": "fullAccess",
+    "network": { "domains": ["https://camverobh-debug.github.io"] },
+    "webview": { "allow": "yes", "domains": ["https://camverobh-debug.github.io"], "allowLocalRendering": "yes", "enableMessageBridge": "localAndRemote" }
+  },
+  "entrypoints": [
+    {
+      "id": "camvero",
+      "type": "panel",
+      "label": { "default": "CAMVERO Reference" },
+      "minimumSize": { "width": 360, "height": 420 },
+      "maximumSize": { "width": 2400, "height": 2400 },
+      "preferredDockedSize": { "width": 480, "height": 700 },
+      "preferredFloatingSize": { "width": 1100, "height": 800 },
+      "icons": [
+        { "width": 23, "height": 23, "path": "icons/panel.png", "scale": [1, 2], "theme": ["all"] }
+      ]
+    }
+  ],
+  "icons": [
+    { "width": 48, "height": 48, "path": "icons/plugin.png", "scale": [1, 2], "theme": ["all"], "species": ["pluginList"] }
+  ]
+}

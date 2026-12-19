@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>CAMVERO Reference</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' data: blob:; img-src 'self' data: blob:; frame-src 'self'">
+<style>
+:root{--bg:#0a0b0e;--s1:#111318;--s2:#171a21;--ln:#262b36;--ink:#eceef3;--mu:#8d93a3;--ac:#f2a33c;--acd:#3a2710;--ok:#3ccf8e;--no:#ff7a59}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.8 "Segoe UI",Tahoma,sans-serif;height:100vh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--ln);background:var(--s1)}
+header img{width:30px;height:30px;border-radius:8px}header b{letter-spacing:.12em;font-size:14px}header small{color:var(--mu);display:block;font-size:11px;letter-spacing:.2em}
+.st{margin-inline-start:auto;font-size:12.5px;color:var(--mu);text-align:left;direction:ltr}.st i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--no);margin-inline-end:6px}.st.on i{background:var(--ok)}
+nav{display:flex;gap:4px;padding:8px 16px;border-bottom:1px solid var(--ln)}nav button{background:none;border:1px solid transparent;color:var(--mu);padding:6px 14px;border-radius:8px;cursor:pointer;font:inherit}nav button.on{background:var(--s2);border-color:var(--ln);color:var(--ink)}
+main{flex:1;overflow:auto}#course{width:100%;height:100%;border:0;display:none}
+.wrap{max-width:1000px;margin:0 auto;padding:18px}
+.intro{color:var(--mu);margin:0 0 16px}
+.card{background:var(--s1);border:1px solid var(--ln);border-radius:14px;padding:16px 18px;margin:0 0 14px}
+.card h3{margin:0 0 4px;font-size:17px}.card p{margin:0 0 10px;color:var(--mu)}
+.card ol{margin:0 0 12px;padding-inline-start:22px}.card li{margin:0 0 4px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.btn{background:var(--s2);border:1px solid var(--ln);color:var(--ink);padding:8px 14px;border-radius:9px;cursor:pointer;font:inherit;font-size:14px}.btn:hover{border-color:var(--ac)}.btn.p{background:var(--ac);border-color:var(--ac);color:#1a1205;font-weight:600}
+.tag{display:inline-block;font-size:11.5px;color:var(--ac);background:var(--acd);padding:1px 8px;border-radius:5px;margin-inline-start:6px}
+#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:10px;opacity:0;transition:.25s;max-width:80%;text-align:center}#toast.show{opacity:1}#toast.err{background:var(--no);color:#fff}
+.pages{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
+</style></head><body>
+<header><img src="img/logo.png" alt=""><div><b>CAMVERO</b><small>REFERENCE · DAVINCI</small></div><div class="st" id="st"><i></i>...</div><button class="btn" id="ref">تحديث</button></header>
+<nav><button class="on" data-tab="prac">التطبيق العملي</button><button data-tab="course">الدورة الكاملة</button></nav>
+<main><div class="wrap" id="prac"></div><iframe id="course" src="course/index.html#/t/color"></iframe></main>
+<div id="toast"></div>
+<script src="panel.js"></script></body></html>
