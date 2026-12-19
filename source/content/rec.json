@@ -135,6 +135,43 @@
 "zoom": "media/rec/dv-qual/04z.jpg"
 }
 ],
+"dv-trans": [
+{
+"img": "media/rec/dv-trans/01.jpg",
+"ar": "صفحة Edit > Effects > Toolbox > Video Transitions: كل الانتقالات مرتبة في عائلات: Dissolve و Iris و Motion و Shape و Wipe، وبعدها Fusion Transitions. النجمة الحمراء على Cross Dissolve تعني أنه الانتقال الافتراضي.",
+"zoom": "media/rec/dv-trans/01z.jpg"
+},
+{
+"img": "media/rec/dv-trans/02.jpg",
+"ar": "اسحب Cross Dissolve إلى القطع بين اللقطتين. لاحظ أنه وُضع بعد القطع (Start on Edit) لأن اللقطة الأولى ليس لها إطارات إضافية (Handles). الطريقة الأسرع: اضغط على القطع لتحديده ثم Ctrl+T.",
+"zoom": "media/rec/dv-trans/02z.jpg"
+},
+{
+"img": "media/rec/dv-trans/03.jpg",
+"ar": "اضغط على الانتقال فيظهر تبويب Transition في Inspector: Transition Type لتغيير النوع، و Duration (هنا ثانية = 25 إطاراً)، و Alignment (ثلاثة أزرار)، و Start/End Ratio، و Ease، و Transition Curve.",
+"zoom": "media/rec/dv-trans/03z.jpg"
+},
+{
+"img": "media/rec/dv-trans/04.jpg",
+"ar": "غيّر Transition Type إلى Blur Dissolve بدون حذف الانتقال. ظهرت إعدادات جديدة: Horizontal Strength و Vertical Strength لقوة الضبابية. الصورة في المعاينة صارت ناعمة أثناء الانتقال.",
+"zoom": "media/rec/dv-trans/04z.jpg"
+},
+{
+"img": "media/rec/dv-trans/05.jpg",
+"ar": "انزل في القائمة إلى Fusion Transitions: انتقالات جاهزة بضبابية حركة في دافنشي 21، منها Crash Zoom و Camera Shake و Glitch و Brightness Flash و Flip 3D و Cube و Page Curl. (في جهازك أيضاً حزمة TR_ إضافية تحت القائمة).",
+"zoom": "media/rec/dv-trans/05z.jpg"
+},
+{
+"img": "media/rec/dv-trans/06.jpg",
+"ar": "اسحب Crash Zoom إلى القطع الثاني. في منتصف الانتقال تظهر ضبابية التكبير الحقيقية. في Inspector: Position لمركز التكبير (ضعه على الشخص)، و Zoom Amount للقوة، و Border Type = Reflect لملء الحواف، و Curve = Easing مع In/Out Quad للنعومة.",
+"zoom": "media/rec/dv-trans/06z.jpg"
+},
+{
+"img": "media/rec/dv-trans/07.jpg",
+"ar": "زر أيمن على الانتقال: Center on Edit و End on Edit للمحاذاة، و Change Transition Duration (Ctrl+D)، و Open in Fusion Page لتعديله عقدة بعقدة، و Create Transition Preset لحفظ إعداداتك فيظهر في User Presets.",
+"zoom": "media/rec/dv-trans/07z.jpg"
+}
+],
 "pr-log": [
 {
 "img": "media/rec/pr-log/01.jpg",
@@ -170,6 +207,38 @@
 "img": "media/rec/pr-log/07.jpg",
 "ar": "Edit > Basic Correction: Saturation 110 و Contrast 15 و Highlights -35 و Blacks -10. Lumetri ظهر أيضاً في Effect Controls.",
 "zoom": "media/rec/pr-log/07z.jpg"
+}
+],
+"pr-trans": [
+{
+"img": "media/rec/pr-trans/01.jpg",
+"ar": "بريمير 2026: Effects > Video Transitions. التقسيم الجديد: Animation و Dissolve و Grunge & Distort و Immersive Video و Lights & Blurs و Slide و Smart Tools و Text و Transformers و Wipe. الانتقالات القديمة (Iris و Page Peel وغيرها) نُقلت إلى مجلد Legacy.",
+"zoom": "media/rec/pr-trans/01z.jpg"
+},
+{
+"img": "media/rec/pr-trans/02.jpg",
+"ar": "مجلد Dissolve: Additive و Blur و Burn Alpha و Cross Dissolve (الإطار الأزرق = الافتراضي) و Dip to Black و Dip to Color و Dip to White و Film Dissolve و Luma Fade و Morph Cut و Mosaic. الأيقونتان على اليمين تعنيان أنه يعمل بتسريع GPU ويدعم 32-bit.",
+"zoom": "media/rec/pr-trans/02z.jpg"
+},
+{
+"img": "media/rec/pr-trans/03.jpg",
+"ar": "اسحب Light Leak (من Lights & Blurs) إلى القطع. ظهرت رسالة Insufficient media: اللقطات مستخدمة لآخر إطار ولا توجد Handles، فسيكرر بريمير إطارات ثابتة. اضغط OK ثم الحل: قصّر طرف اللقطتين نصف ثانية، أو غيّر Alignment.",
+"zoom": "media/rec/pr-trans/03z.jpg"
+},
+{
+"img": "media/rec/pr-trans/04.jpg",
+"ar": "اضغط على الانتقال فتظهر إعداداته في Effect Controls: Duration و Alignment (Center at Cut). الانتقالات الجديدة في 2026 فيها Controls كاملة، مثل Light Leak: زر Surprise Me! لتوليد شكل عشوائي، و Color Variant و Position و Feather و Hue و Exposure و Flash. المنطقة المخططة على اليمين = إطارات مكررة لعدم وجود Handles.",
+"zoom": "media/rec/pr-trans/04z.jpg"
+},
+{
+"img": "media/rec/pr-trans/05.jpg",
+"ar": "بعد Surprise Me! تغيّرت القيم كلها و Seed (82436) وصار الضوء مختلفاً في المعاينة. Transition Timing فيه Start و End (من 0% إلى 100%): ابدأ من 20% ليكون الانتقال أقصر أثراً. احفظ الشكل الذي يعجبك بتسجيل رقم Seed.",
+"zoom": "media/rec/pr-trans/05z.jpg"
+},
+{
+"img": "media/rec/pr-trans/06.jpg",
+"ar": "زر أيمن على الانتقال > Set Transition Duration، واكتب 00:00:00:40 (40 إطاراً = 0.8 ثانية لأن اللقطات 50fps). صار الانتقال أطول في التايملاين، وتغيرت المحاذاة إلى Custom Start. للحذف: زر أيمن > Clear.",
+"zoom": "media/rec/pr-trans/06z.jpg"
 }
 ]
 }

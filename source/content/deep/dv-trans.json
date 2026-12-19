@@ -1,0 +1,198 @@
+{
+"id": "dv-trans",
+"rec": [
+"dv-trans"
+],
+"ar": {
+"deep": [
+{
+"h": "نفس القاعدة: القطع أولاً",
+"p": [
+"الانتقال له معنى: مرور وقت، أو تغيير مكان، أو نهاية. في دافنشي كل الانتقالات في Effects > Toolbox > Video Transitions، وهي مرتبة في عائلات."
+]
+},
+{
+"h": "كل عائلات الانتقالات في دافنشي",
+"tbl": [
+[
+"العائلة",
+"الانتقالات",
+"ملاحظة"
+],
+[
+"Dissolve",
+"Additive Dissolve، Blur Dissolve، Cross Dissolve، Dip To Color Dissolve، Non-Additive Dissolve، Smooth Cut",
+"Blur Dissolve جميل للأحلام، و Smooth Cut لإخفاء القفزات"
+],
+[
+"Iris",
+"Arrow، Cross، Diamond، Eye، Hexagon، Oval، Pentagon، Square، Triangle Iris",
+"أشكال تفتح من المركز"
+],
+[
+"Motion",
+"Barndoor، Push، Slide، Split",
+"حركة جانبية"
+],
+[
+"Shape",
+"Box، Heart، Star",
+"نادر"
+],
+[
+"Wipe",
+"Band Wipe، Center Wipe، Clock Wipe، Edge Wipe، Radial Wipe، Spiral Wipe، Venetian Blind Wipe، X Wipe",
+"Edge Wipe مع Feather = مسح ناعم"
+],
+[
+"Fusion Transitions",
+"في دافنشي 21: Block Glitch، Box Twist، Box Wipe، Brightness Flash، Camera Shake، Checker Wipe، Circle Spin، Circles، Crash Zoom، Cross Dissolve، Cube، Detail Dissolve، Disarrange، Drop Warp، Edgy، Elastic Rubber، Fall and Bounce، Film Strip، Flip 3D، Fold، Foreground Wipe، Glitch، Glow، Horizon Reveal، Inverse Flash، Logo Wipe، Luma Wipe، Mosaic، Mosaic Dissolve، Noise Dissolve، Page Curl، Pan Left/Right/Up/Down، Perspective، Projector و غيرها",
+"كل واحد له Controls في Inspector (مثل Crash Zoom: Position و Zoom Amount و Border Type و Curve)، ويفتح في Fusion للتعديل"
+],
+[
+"Resolve FX Transitions",
+"حسب الإصدار، في OpenFX > Transitions",
+"مثل Resolve FX Ripple Dissolve"
+],
+[
+"حزم خارجية",
+"مثل حزمة TR_ الموجودة في جهازك",
+"تظهر أسفل القائمة، وتعمل مثل Fusion Transitions"
+]
+]
+},
+{
+"h": "الاختصارات",
+"tbl": [
+[
+"الأمر",
+"الاختصار"
+],
+[
+"الانتقال الافتراضي (صورة وصوت)",
+"Ctrl+T"
+],
+[
+"صورة فقط",
+"Alt+T"
+],
+[
+"صوت فقط",
+"Shift+T"
+],
+[
+"تغيير الافتراضي",
+"زر أيمن على الانتقال > Set as Standard Transition"
+],
+[
+"المدة الافتراضية",
+"Preferences > User > Editing > Standard Transition Duration"
+],
+[
+"على عدة قطعات",
+"حدد اللقطات ثم Ctrl+T"
+],
+[
+"إضافة Fade in/out",
+"اسحب المقبض الأبيض في زاوية اللقطة"
+],
+[
+"تغيير مدة الانتقال المحدد",
+"Ctrl+D أو زر أيمن > Change Transition Duration"
+]
+]
+},
+{
+"h": "Inspector: كل إعداد",
+"list": [
+"Transition Type: غيّر النوع بدون حذف.",
+"Duration: بالثواني والإطارات.",
+"Alignment: Center on Edit، Start on Edit، End on Edit.",
+"Start Ratio و End Ratio: من أين يبدأ وأين ينتهي.",
+"Reverse: يعكس الاتجاه.",
+"Ease: None و In و Out و In & Out، أو Custom مع منحنى Transition Curve.",
+"Color: في Dip To Color Dissolve.",
+"Border و Feathering: في Wipe و Iris.",
+"Preset: حفظ إعداداتك. زر أيمن على الانتقال > Create Transition Preset، فيظهر في Toolbox > Video Transitions > User."
+]
+},
+{
+"h": "Smooth Cut بالتفصيل",
+"p": [
+"يحلل الوجه (Optical Flow) ليمزج الإطارات بين قفزتين في مقابلة بكاميرا ثابتة. المدة المثالية 2–6 إطارات فقط. يفشل إذا تحرك الشخص كثيراً أو تغيرت الإضاءة. في هذه الحالة استخدم Cutaway."
+]
+},
+{
+"h": "انتقالات الصوت",
+"tbl": [
+[
+"النوع",
+"متى"
+],
+[
+"Cross Fade +3 dB",
+"الافتراضي، لا هبوط في المنتصف"
+],
+[
+"Cross Fade 0 dB",
+"بين لقطتين من نفس المصدر"
+],
+[
+"Cross Fade −3 dB",
+"عند تداخل قوي"
+]
+]
+},
+{
+"h": "شرط المقابض",
+"p": [
+"مثل بريمير: يحتاج إطارات خارج اللقطة. إذا لم توجد، يسألك دافنشي: Trim clips to create the transition؟ اختر Trim ليقص اللقطتين، أو غيّر Alignment."
+]
+}
+],
+"ex": {
+"t": "مثال: تسلسل CAMVERO_Practice",
+"ctx": "التايملاين 01 Practice Edit على جهازك، صفحة Edit.",
+"steps": [
+"حدد كل اللقطات (Ctrl+A) واضغط Ctrl+T: Cross Dissolve بين الكل.",
+"اضغط أول انتقال، وفي Inspector غيّر Transition Type إلى Blur Dissolve، و Ease In & Out.",
+"القطع بين الجامع والدرس: Dip To Color Dissolve، واختر لوناً دافئاً.",
+"على آخر لقطة اسحب مقبض الـ Fade في الزاوية العليا اليمنى ثانية واحدة.",
+"زر أيمن على Blur Dissolve > Create Transition Preset > CAMVERO Soft."
+],
+"res": "تسلسل بانتقالات متناسقة، و Preset خاص بك في قائمة User."
+},
+"dr": [
+{
+"t": "جرّب كل انتقالات Dissolve على قطع واحد.",
+"c": "تشرح الفرق بين Blur Dissolve و Cross Dissolve."
+},
+{
+"t": "أخفِ قفزة في مقابلة الشيخ بـ Smooth Cut.",
+"c": "لا يُرى القطع بمدة 4 إطارات."
+},
+{
+"t": "احفظ 3 Presets.",
+"c": "تظهر في Toolbox > User."
+}
+],
+"fx": [
+[
+"رسالة Insufficient handles",
+"اختر Trim أو غيّر Alignment."
+],
+[
+"Ctrl+T لا يضيف شيئاً",
+"الـ Playhead ليس قرب قطع، أو المسار مغلق (Lock)."
+],
+[
+"Smooth Cut يشوه الوجه",
+"القفزة كبيرة. قلل المدة أو استخدم B-roll."
+],
+[
+"Fusion Transition بطيء",
+"Render Cache > Smart، أو Proxy."
+]
+]
+}
+}

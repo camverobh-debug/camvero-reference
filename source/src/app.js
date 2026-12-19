@@ -2,7 +2,7 @@
 const C=window.CONTENT;const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const st={get:(k,d)=>{try{const v=localStorage.getItem('cv_'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem('cv_'+k,JSON.stringify(v))}catch(e){}}};
-let lang=st.get('lang','ar'),theme=st.get('theme','dark'),prog=st.get('prog','pr');
+let lang=st.get('lang','ar'),theme=st.get('theme','dark'),prog=(window.parent!==window||window.uxpHost)?(new URLSearchParams(location.search).get('host')||(window.uxpHost?'pr':'dv')):st.get('prog','pr');
 let favs=new Set(st.get('favs',[])),recent=st.get('recent',[]);
 const en=()=>lang=='en',L=(a)=>Array.isArray(a)?(en()?a[1]??a[0]:a[0]):a;
 const U={

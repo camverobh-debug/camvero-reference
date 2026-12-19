@@ -1,0 +1,118 @@
+{
+"id": "dv-trans-custom",
+"rec": [],
+"ar": {
+"deep": [
+{
+"h": "طريقتان في دافنشي",
+"p": [
+"الطريقة الأولى في صفحة Edit: Adjustment Clip مع Transform و Motion Blur من Inspector. الطريقة الثانية في Fusion: تبني الانتقال كعقد، ثم تحفظه كـ Fusion Transition يظهر في قائمة الانتقالات لكل مشروع."
+]
+},
+{
+"h": "Whip بالـ Adjustment Clip (صفحة Edit)",
+"list": [
+"Effects > Toolbox > Effects > Adjustment Clip على V2 فوق القطع، طوله 12 إطاراً.",
+"Inspector > Transform: Position X بكيفريم من 0 إلى 1920 حتى القطع.",
+"Inspector > Composite و Retime and Scaling: فعّل Motion Blur من Video > Transform > Motion Blur إذا متوفر، أو أضف Resolve FX Directional Blur بكيفريم.",
+"لملء الحواف: Resolve FX Transform > Edge Behavior = Mirror (Studio)، أو Scale 120.",
+"Ease In & Out على الكيفريمات (زر أيمن على الكيفريم في Curves)."
+]
+},
+{
+"h": "Whip في Fusion (الأقوى)",
+"tbl": [
+[
+"العقدة",
+"الإعداد"
+],
+[
+"MediaIn1 و MediaIn2",
+"اللقطتان"
+],
+[
+"Transform1",
+"Center X من 0.5 إلى 1.5، Edges = Mirror، Motion Blur On، Quality 8، Shutter Angle 180–360"
+],
+[
+"Transform2",
+"Center X من −0.5 إلى 0.5"
+],
+[
+"Dissolve",
+"Background = الأولى، Foreground = الثانية، Mix من 0 إلى 1 عند القطع"
+],
+[
+"MediaOut1",
+"النتيجة"
+]
+]
+},
+{
+"h": "حفظه كانتقال دائم",
+"list": [
+"في Fusion حدد كل العقد عدا MediaIn و MediaOut، زر أيمن > Macro > Create Macro.",
+"اختر المدخلات التي ستظهر في Inspector (مثل Blur و Direction).",
+"احفظ الملف .setting في المجلد: AppData\\Roaming\\Blackmagic Design\\DaVinci Resolve\\Support\\Fusion\\Templates\\Edit\\Transitions.",
+"أعد تشغيل دافنشي: يظهر في Toolbox > Video Transitions > Fusion Transitions."
+]
+},
+{
+"h": "Zoom و Spin و Glitch في Fusion",
+"list": [
+"Zoom: Transform > Size من 1 إلى 3 مع Motion Blur، ثم من 3 إلى 1 على الثانية.",
+"Spin: Transform > Angle من 0 إلى 180.",
+"Glitch: ChannelBooleans لفصل الألوان، و Transform لكل قناة بإزاحة صغيرة، و Merge بـ Screen. أو Fusion Transition > Glitch الجاهز.",
+"Light Leak: لقطة على V2 مع Composite Mode = Screen أو Add."
+]
+},
+{
+"h": "Power Window كانتقال (صفحة Color)",
+"p": [
+"يمكن صنع انتقال ماسك في صفحة Color: نافذة على اللقطة العليا مع Keyframes، و Alpha Output. أو في Fusion بعقدة Polygon مع Tracker. Magic Mask (Studio) يعزل شخصاً يعبر الكادر تلقائياً."
+]
+}
+],
+"ex": {
+"t": "مثال: Whip بين الجامع والدرس في Fusion",
+"ctx": "CAMVERO_Practice، القطع بين C9144 و C7599.",
+"steps": [
+"حدد اللقطتين في Edit، زر أيمن > New Fusion Clip.",
+"افتح Fusion. أضف Transform بعد كل MediaIn.",
+"Transform1: Center X 0.5 → 1.5 على آخر 6 إطارات، Edges = Mirror، Motion Blur On.",
+"Transform2: Center X −0.5 → 0.5 على أول 6 إطارات.",
+"Dissolve يجمعهما، Mix 0 → 1 عند القطع.",
+"احفظه كـ Macro في مجلد Transitions."
+],
+"res": "انتقال Whip حقيقي، محفوظ ويظهر في كل مشاريعك."
+},
+"dr": [
+{
+"t": "اصنع Whip و Zoom في Fusion واحفظهما.",
+"c": "يظهران في Fusion Transitions بعد إعادة التشغيل."
+},
+{
+"t": "جرّب كل Fusion Transitions الجاهزة وغيّر إعداداتها في Inspector.",
+"c": "تعرف ما يناسب الإعلان وما يناسب الوثائقي."
+}
+],
+"fx": [
+[
+"لا تظهر ضبابية حركة",
+"فعّل Motion Blur في Transform وارفع Quality."
+],
+[
+"الحواف سوداء",
+"Edges = Mirror أو Wrap."
+],
+[
+"الماكرو لا يظهر",
+"المجلد خطأ، أو لم تُعِد تشغيل دافنشي."
+],
+[
+"Fusion بطيء جداً",
+"خفّض Proxy في Fusion، أو Render in place."
+]
+]
+}
+}
