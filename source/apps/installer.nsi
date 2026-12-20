@@ -32,6 +32,13 @@ Function .onInit
 FunctionEnd
 Section "Install"
   nsExec::Exec 'taskkill /F /IM "${EXE}"'
+!ifdef OLDNAME
+  ; remove the copy installed under the previous app name
+  nsExec::Exec 'taskkill /F /IM "${OLDNAME}.exe"'
+  Delete "$DESKTOP\${OLDNAME}.lnk"
+  RMDir /r "$SMPROGRAMS\${OLDNAME}"
+  RMDir /r "$LOCALAPPDATA\Programs\${OLDNAME}"
+!endif
   SetOutPath "$INSTDIR"
   File /r "${SRC}/*.*"
   WriteUninstaller "$INSTDIR\Uninstall.exe"
