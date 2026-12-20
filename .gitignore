@@ -1,1 +1,3 @@
 source/plugins/davinci/com.camvero.reference/WorkflowIntegration.node
+source/dist/
+source/apps/out/

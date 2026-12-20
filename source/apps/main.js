@@ -1,7 +1,9 @@
 const {app,BrowserWindow,shell,Menu,session}=require('electron');const path=require('path');
+// keep the data folder of earlier versions (favorites, notes, custom images) after the rename
+app.setPath('userData',path.join(app.getPath('appData'),'CAMVERO Reference'));
 if(!app.requestSingleInstanceLock())app.quit();
 let win;
-function create(){win=new BrowserWindow({width:1440,height:920,minWidth:900,minHeight:600,backgroundColor:'#0a0b0e',title:'CAMVERO Reference',icon:path.join(__dirname,'app/icon.png'),autoHideMenuBar:true,
+function create(){win=new BrowserWindow({width:1440,height:920,minWidth:900,minHeight:600,backgroundColor:'#0a0b0e',title:'المونتاج · CAMVERO Montage',icon:path.join(__dirname,'app/icon.png'),autoHideMenuBar:true,
  webPreferences:{contextIsolation:true,sandbox:true,nodeIntegration:false}});
  Menu.setApplicationMenu(null);
  win.loadFile(path.join(__dirname,'app/index.html'));

@@ -101,7 +101,7 @@ ${BA.length?`<div class="blk"><h4>${t('challenge')}</h4><p style="color:var(--mu
 <div class="blk sls">${SL.map(([k,a,b,s])=>`<label><span>${t(k)}<b class="mono" id="v-${k}">${(+L.p[k]).toFixed(2)}</b></span><input type="range" min="${a}" max="${b}" step="${s}" value="${L.p[k]}" data-sl="${k}"></label>`).join('')}
 <div class="filters" style="margin:12px 0 0"><button class="btn" data-lreset>${t('reset')}</button><button class="btn p" data-lut>${ic('download')} ${t('exportLut')}</button></div></div></div></div>`};
 /* ---------- LUT export ---------- */
-function cube(){const N=33,fn=grade(L.p);let s=`TITLE "CAMVERO ${L.look}"\n# Created with CAMVERO Reference color lab\nLUT_3D_SIZE ${N}\nDOMAIN_MIN 0 0 0\nDOMAIN_MAX 1 1 1\n`;
+function cube(){const N=33,fn=grade(L.p);let s=`TITLE "CAMVERO ${L.look}"\n# Created with CAMVERO Montage color lab\nLUT_3D_SIZE ${N}\nDOMAIN_MIN 0 0 0\nDOMAIN_MAX 1 1 1\n`;
  for(let b=0;b<N;b++)for(let g=0;g<N;g++)for(let r=0;r<N;r++){const o=fn(r/(N-1),g/(N-1),b/(N-1));s+=o.map(v=>v.toFixed(6)).join(' ')+'\n'}return s}
 const dl=(name,text,type='text/plain')=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)};
 /* ---------- before / after ---------- */

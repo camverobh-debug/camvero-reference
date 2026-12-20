@@ -2,8 +2,8 @@
 <BlackmagicDesign>
     <Plugin>
         <Id>com.camvero.reference</Id>
-        <Name>CAMVERO Reference</Name>
-        <Version>2.2</Version>
+        <Name>CAMVERO Montage</Name>
+        <Version>2.4</Version>
         <Description>CAMVERO course inside DaVinci Resolve: lessons, recorded walkthroughs and one-click practical examples</Description>
         <FilePath>main.js</FilePath>
     </Plugin>
