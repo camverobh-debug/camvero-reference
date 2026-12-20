@@ -9,7 +9,7 @@ const PWA=`<link rel="manifest" href="manifest.webmanifest"><link rel="icon" hre
 const M=path.join(O,'mobile');fs.mkdirSync(M,{recursive:true});
 fs.writeFileSync(path.join(M,'index.html'),html.replace('<!--PWA-->',()=>PWA));
 cp(path.join(R,'dist/remote'),path.join(M,'remote'));cp(path.join(__dirname,'icons'),path.join(M,'icons'));
-fs.writeFileSync(path.join(M,'manifest.webmanifest'),JSON.stringify({name:'CAMVERO Reference',short_name:'CAMVERO',description:'مرجع بريمير برو ودافنشي ريزولف',lang:'ar',dir:'rtl',start_url:'./index.html',scope:'./',display:'standalone',orientation:'any',background_color:'#0a0b0e',theme_color:'#0a0b0e',
+fs.writeFileSync(path.join(M,'manifest.webmanifest'),JSON.stringify({name:'المونتاج · CAMVERO Montage',short_name:'المونتاج',description:'مرجع بريمير برو ودافنشي ريزولف',lang:'ar',dir:'rtl',start_url:'./index.html',scope:'./',display:'standalone',orientation:'any',background_color:'#0a0b0e',theme_color:'#0a0b0e',
  icons:[{src:'icons/icon-192.png',sizes:'192x192',type:'image/png'},{src:'icons/icon-512.png',sizes:'512x512',type:'image/png'},{src:'icons/icon-maskable-512.png',sizes:'512x512',type:'image/png',purpose:'maskable'}],
  shortcuts:[{name:'التحكم عن بعد',url:'./index.html#/remote'},{name:'الاختصارات',url:'./index.html#/keys'}]},null,1));
 const files=['./','index.html','manifest.webmanifest',...fs.readdirSync(path.join(M,'icons')).map(f=>'icons/'+f)];
@@ -22,6 +22,6 @@ e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request).then(n=>{const
 const W=path.join(O,'windows-src');fs.mkdirSync(path.join(W,'app'),{recursive:true});
 fs.writeFileSync(path.join(W,'app/index.html'),html.replace('<!--PWA-->','<link rel="icon" href="icon.png">'));
 cp(path.join(R,'dist/remote'),path.join(W,'app/remote'));fs.copyFileSync(path.join(__dirname,'icons/icon-512.png'),path.join(W,'app/icon.png'));
-fs.writeFileSync(path.join(W,'package.json'),JSON.stringify({name:'camvero-reference',productName:'CAMVERO Reference',version:ver,main:'main.js',description:'CAMVERO Reference',author:'CAMVERO.BH'},null,1));
+fs.writeFileSync(path.join(W,'package.json'),JSON.stringify({name:'camvero-reference',productName:'CAMVERO Montage',version:ver,main:'main.js',description:'المونتاج · CAMVERO Montage',author:'CAMVERO.BH'},null,1));
 fs.copyFileSync(path.join(__dirname,'main.js'),path.join(W,'main.js'));
 console.log('apps built',ver);

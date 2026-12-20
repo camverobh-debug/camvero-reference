@@ -1,5 +1,19 @@
 [
  {
+  "v": "2.4.0",
+  "d": "2026-12-20",
+  "ar": [
+   "اسم التطبيق الجديد: «المونتاج» من CAMVERO.",
+   "البحث يفهم أسماء الأدوات المكتوبة بالعربي مثل لوميتري وفيوجن ونودز وكيفريم وماجيك ماسك ولوت وترانزشن.",
+   "إضافتا بريمير ودافنشي محدّثتان بنفس نسخة التطبيق."
+  ],
+  "en": [
+   "New app name: CAMVERO Montage (المونتاج).",
+   "Search understands tool names typed in Arabic letters, such as لوميتري, فيوجن, نودز and كيفريم.",
+   "The Premiere and DaVinci plugins now carry the same app version."
+  ]
+ },
+ {
   "v": "2.3.0",
   "d": "2026-12-19",
   "ar": [

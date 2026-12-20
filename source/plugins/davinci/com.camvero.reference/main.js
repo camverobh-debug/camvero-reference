@@ -69,7 +69,7 @@ const A = {
 };
 
 function createWindow() {
-  win = new BrowserWindow({ width: 1180, height: 860, title: 'CAMVERO Reference', backgroundColor: '#0a0b0e', webPreferences: { preload: path.join(__dirname, 'preload.js') } });
+  win = new BrowserWindow({ width: 1180, height: 860, title: 'المونتاج · CAMVERO Montage', backgroundColor: '#0a0b0e', webPreferences: { preload: path.join(__dirname, 'preload.js') } });
   win.setMenu(null);
   win.webContents.setWindowOpenHandler(({ url }) => { if (/^https?:/.test(url)) shell.openExternal(url); return { action: 'deny' }; });
   win.on('close', () => app.quit());

@@ -1,7 +1,7 @@
 {
   "id": "com.camvero.reference.pr",
-  "name": "CAMVERO Reference",
-  "version": "2.3.0",
+  "name": "CAMVERO Montage",
+  "version": "2.4.0",
   "main": "index.html",
   "manifestVersion": 5,
   "host": { "app": "premierepro", "minVersion": "25.1.0" },
@@ -14,7 +14,7 @@
     {
       "id": "camvero",
       "type": "panel",
-      "label": { "default": "CAMVERO Reference" },
+      "label": { "default": "CAMVERO Montage" },
       "minimumSize": { "width": 360, "height": 420 },
       "maximumSize": { "width": 2400, "height": 2400 },
       "preferredDockedSize": { "width": 480, "height": 700 },
